@@ -3,7 +3,7 @@
 This project analyzes how inflation affects household spending across income groups by merging Consumer Expenditure Survey (CEX) data with Consumer Price Index (CPI) series from the BLS. The analysis pipeline includes data wrangling, CPI cleaning, CEX parsing, category alignment, merging, feature engineering, PCA, clustering, regression, hypothesis testing, bootstrapping, and a comprehensive set of visualizations.
 
 ## Links to key files and functions
-- Notebook: [inflation_analysis.ipynb](inflation_analysis.ipynb) — main analysis and all functions
+- Notebook: [inflation_analysis.ipynb](inflation_analysis.ipynb) -  main analysis and all functions
   - Important functions (defined inside the notebook):
     - [`clean_cex_table_1203_complete`](inflation_analysis.ipynb)
     - [`parse_expenditure_data`](inflation_analysis.ipynb)
@@ -92,23 +92,22 @@ This project analyzes how inflation affects household spending across income gro
     - Notebook sections with narrative, code, and results are in [inflation_analysis.ipynb]
 
 ## Methodology (brief)
-    - Parse CEX Table 1203 (complex multi-row layout) → pivot to wide metrics (Mean, Share, SE, CV) → enrich with income quintiles, income levels, and CPI crosswalk. See parse_expenditure_data and create_wide_format.
-    - Load CPI Excel exports (BLS series) → convert monthly → calculate annual averages and YoY inflation. See load_cpi_file, clean_cpi_data, calculate_annual_cpi, calculate_inflation_rates.
-    - Standardize category names and create a CEX↔CPI crosswalk; align categories and merge on Year + Category. See standardize_cpi_categories and create_category_crosswalk.
-    - Compute real (inflation-adjusted) expenditures using base-year CPI per category. See calculate_real_expenditures.
-    - Feature engineering for PCA, clustering, regression, and hypothesis testing. See add_analysis_features, create_analysis_datasets.
-    - Models and inference: PCA for dimensionality reduction, k-means clustering, linear & random forest regression, logistic classification, bootstrapping and cross-validation. See pca_analysis, clustering_analysis, regression_analysis, bootstrap_analysis.
+- Parse CEX Table 1203 (complex multi-row layout) → pivot to wide metrics (Mean, Share, SE, CV) → enrich with income quintiles, income levels, and CPI crosswalk. See parse_expenditure_data and create_wide_format.
+- Load CPI Excel exports (BLS series) → convert monthly → calculate annual averages and YoY inflation. See load_cpi_file, clean_cpi_data, calculate_annual_cpi, calculate_inflation_rates.
+- Standardize category names and create a CEX↔CPI crosswalk; align categories and merge on Year + Category. See standardize_cpi_categories and create_category_crosswalk.
+- Compute real (inflation-adjusted) expenditures using base-year CPI per category. See calculate_real_expenditures.
+- Feature engineering for PCA, clustering, regression, and hypothesis testing. See add_analysis_features, create_analysis_datasets.
+- Models and inference: PCA for dimensionality reduction, k-means clustering, linear & random forest regression, logistic classification, bootstrapping and cross-validation. See pca_analysis, clustering_analysis, regression_analysis, bootstrap_analysis
 
 ## Reproducibility notes & caveats
-    - File paths in the notebook are absolute. Update path constants in inflation_spending_notebook.py or cells in inflation_analysis.ipynb if you run locally.
-    - Some CPI files in CPI may be missing or have different layouts — error handling prints which files could not be processed. Use the provided file list in the notebook to control which series are processed.
-    - The CEX parsing functions use heuristics to detect header rows and indentation; table variants may require minor adjustments in extract_income_brackets and parse_expenditure_data.
+- File paths in the notebook are absolute. Update path constants in inflation_spending_notebook.py or cells in inflation_analysis.ipynb if you run locally.
+- Some CPI files in CPI may be missing or have different layouts — error handling prints which files could not be processed. Use the provided file list in the notebook to control which series are processed.
+- The CEX parsing functions use heuristics to detect header rows and indentation; table variants may require minor adjustments in extract_income_brackets and parse_expenditure_data.
 
 ## Citation and contact
-
-    Author: Tirus Wagacha
-    Project file to open first: [inflation_analysis.ipynb]
-    For quick runs, inspect: [inflation_spending_notebook.py] and [wrangling_pipeline.py]
+- Author: Tirus Wagacha
+- Project file to open first: [inflation_analysis.ipynb]
+For quick runs, inspect: [inflation_spending_notebook.py] and [wrangling_pipeline.py]
 
 ## License
   This project is licensed under the MIT License.
