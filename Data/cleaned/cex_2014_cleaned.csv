@@ -1,0 +1,1073 @@
+Year,Income_Bracket,Category,Subcategory,Main_Category,CV_Percent,Mean,SE,Share,Income_Quintile,Income_Level,CPI_Category
+2016,100k_to_150k,Number of consumer units (in thousands) > Alcoholic beverages,Alcoholic beverages,Number of consumer units (in thousands),7.43,734,54.5,0.9,4,High,Alcohol
+2016,100k_to_150k,Number of consumer units (in thousands) > All other apparel products and services,All other apparel products and services,Number of consumer units (in thousands),30.16,30,9.19,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > All other gifts,All other gifts,Number of consumer units (in thousands),38.29,179,68.39,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Apparel and services,Apparel and services,Number of consumer units (in thousands),6.47,2456,158.98,2.9,4,High,Apparel
+2016,100k_to_150k,Number of consumer units (in thousands) > Appliances and miscellaneous housewares,Appliances and miscellaneous housewares,Number of consumer units (in thousands),26.11,26,6.73,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Audio and visual equipment and services,Audio and visual equipment and services,Number of consumer units (in thousands),2.88,1422,40.93,1.7,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Average annual expenditures,Average annual expenditures,Number of consumer units (in thousands),0.98,84154,824.3,,4,High,Total
+2016,100k_to_150k,Number of consumer units (in thousands) > Bakery products,Bakery products,Number of consumer units (in thousands),3.95,469,18.5,0.6,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Beef,Beef,Number of consumer units (in thousands),7.22,312,22.5,0.4,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Boys, 2 to 15","Boys, 2 to 15",Number of consumer units (in thousands),17.98,163,29.33,0.2,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Cars and trucks, new","Cars and trucks, new",Number of consumer units (in thousands),12.79,2681,342.96,3.2,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Cars and trucks, used","Cars and trucks, used",Number of consumer units (in thousands),11.82,2985,352.65,3.5,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Cash contributions,Cash contributions,Number of consumer units (in thousands),5.85,2658,155.53,3.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Cellular phone service,Cellular phone service,Number of consumer units (in thousands),1.73,1653,28.61,2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Cereals and bakery products,Cereals and bakery products,Number of consumer units (in thousands),3.62,700,25.37,0.8,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Cereals and cereal products,Cereals and cereal products,Number of consumer units (in thousands),4.8,232,11.12,0.3,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Children under 2,Children under 2,Number of consumer units (in thousands),14.15,122,17.3,0.1,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Dairy products,Dairy products,Number of consumer units (in thousands),2.82,565,15.94,0.7,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Drugs,Drugs,Number of consumer units (in thousands),6.43,590,37.94,0.7,4,High,Medical_Care
+2016,100k_to_150k,Number of consumer units (in thousands) > Education,Education,Number of consumer units (in thousands),10.22,1841,188.25,2.2,4,High,Education
+2016,100k_to_150k,Number of consumer units (in thousands) > Eggs,Eggs,Number of consumer units (in thousands),5.27,79,4.18,0.1,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Electricity,Electricity,Number of consumer units (in thousands),1.69,1707,28.9,2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Entertainment,Entertainment,Number of consumer units (in thousands),5.59,4350,242.98,5.2,4,High,Recreation
+2016,100k_to_150k,Number of consumer units (in thousands) > Estimated market value of owned home,Estimated market value of owned home,Number of consumer units (in thousands),2.81,253007,7105.53,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Number of consumer units (in thousands),1.9,1400,26.54,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Fats and oils,Fats and oils,Number of consumer units (in thousands),6.04,154,9.29,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Federal income taxes,Federal income taxes,Number of consumer units (in thousands),1.04,13108,136.51,10.9,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Fees and admissions,Fees and admissions,Number of consumer units (in thousands),5.31,1079,57.37,1.3,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Females, 2 and over","Females, 2 and over",Number of consumer units (in thousands),24.24,80,19.39,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Fish and seafood,Fish and seafood,Number of consumer units (in thousands),8.85,188,16.64,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Floor coverings,Floor coverings,Number of consumer units (in thousands),19.41,23,4.51,a/,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Food,Food,Number of consumer units (in thousands),2.36,10351,244.55,12.3,4,High,Food
+2016,100k_to_150k,Number of consumer units (in thousands) > Food at home,Food at home,Number of consumer units (in thousands),2.81,5554,156.25,6.6,4,High,Food_at_Home
+2016,100k_to_150k,Number of consumer units (in thousands) > Food away from home,Food away from home,Number of consumer units (in thousands),3.32,4797,159.22,5.7,4,High,Food_Away
+2016,100k_to_150k,Number of consumer units (in thousands) > Food prepared by consumer unit on out-of-town trips,Food prepared by consumer unit on out-of-town trips,Number of consumer units (in thousands),6.39,93,5.95,0.1,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Footwear,Footwear,Number of consumer units (in thousands),11.08,543,60.17,0.6,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Fresh fruits,Fresh fruits,Number of consumer units (in thousands),5.94,417,24.76,0.5,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Fresh milk and cream,Fresh milk and cream,Number of consumer units (in thousands),3.82,174,6.63,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Fresh vegetables,Fresh vegetables,Number of consumer units (in thousands),4.46,371,16.52,0.4,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Fruits and vegetables,Fruits and vegetables,Number of consumer units (in thousands),4.06,1120,45.49,1.3,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Fuel oil and other fuels,Fuel oil and other fuels,Number of consumer units (in thousands),11.72,113,13.29,0.1,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Furniture,Furniture,Number of consumer units (in thousands),9.79,659,64.49,0.8,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Gasoline and motor oil,Gasoline and motor oil,Number of consumer units (in thousands),1.85,2782,51.47,3.3,4,High,Energy
+2016,100k_to_150k,"Number of consumer units (in thousands) > Gifts of goods and services, total","Gifts of goods and services, total",Number of consumer units (in thousands),10.18,1643,167.27,,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Girls, 2 to 15","Girls, 2 to 15",Number of consumer units (in thousands),13.52,140,18.99,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Health insurance,Health insurance,Number of consumer units (in thousands),2.65,4393,116.49,5.2,4,High,Medical_Care
+2016,100k_to_150k,Number of consumer units (in thousands) > Healthcare,Healthcare,Number of consumer units (in thousands),3.14,6560,206.23,7.8,4,High,Medical_Care
+2016,100k_to_150k,Number of consumer units (in thousands) > Household furnishings and equipment,Household furnishings and equipment,Number of consumer units (in thousands),9.25,2927,270.72,3.5,4,High,Housing
+2016,100k_to_150k,Number of consumer units (in thousands) > Household operations,Household operations,Number of consumer units (in thousands),4.73,2116,100.02,2.5,4,High,Housing
+2016,100k_to_150k,Number of consumer units (in thousands) > Household textiles,Household textiles,Number of consumer units (in thousands),11.22,147,16.5,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Housekeeping supplies,Housekeeping supplies,Number of consumer units (in thousands),6.49,979,63.57,1.2,4,High,Housing
+2016,100k_to_150k,Number of consumer units (in thousands) > Housing,Housing,Number of consumer units (in thousands),1.66,26003,431.1,30.9,4,High,Housing
+2016,100k_to_150k,Number of consumer units (in thousands) > Income after taxes,Income after taxes,Number of consumer units (in thousands),0.55,103504,569.32,85.9,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Income before taxes,Income before taxes,Number of consumer units (in thousands),0.49,120512,588.25,,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Interest, dividends, rental income, other property income","Interest, dividends, rental income, other property income",Number of consumer units (in thousands),9.97,2147,214.09,1.8,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Jewelry and watches,Jewelry and watches,Number of consumer units (in thousands),28.48,9,2.6,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Laundry and cleaning supplies,Laundry and cleaning supplies,Number of consumer units (in thousands),6.6,207,13.68,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Life and other personal insurance,Life and other personal insurance,Number of consumer units (in thousands),5.83,511,29.79,0.6,4,High,Insurance
+2016,100k_to_150k,Number of consumer units (in thousands) > Maintenance and repairs,Maintenance and repairs,Number of consumer units (in thousands),4.27,1256,53.62,1.5,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Maintenance, repairs, insurance, other expenses","Maintenance, repairs, insurance, other expenses",Number of consumer units (in thousands),7.31,2148,157.06,2.6,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Major appliances,Major appliances,Number of consumer units (in thousands),11.47,393,45.06,0.5,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Males, 2 and over","Males, 2 and over",Number of consumer units (in thousands),29.21,60,17.58,,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Number of consumer units (in thousands),4.13,1190,49.14,1.4,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Medical services,Medical services,Number of consumer units (in thousands),9.05,1359,123.03,1.6,4,High,Medical_Care
+2016,100k_to_150k,Number of consumer units (in thousands) > Medical supplies,Medical supplies,Number of consumer units (in thousands),6.47,218,14.1,0.3,4,High,Medical_Care
+2016,100k_to_150k,Number of consumer units (in thousands) > Men and boys,Men and boys,Number of consumer units (in thousands),10.73,623,66.88,0.7,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Men, 16 and over","Men, 16 and over",Number of consumer units (in thousands),11.35,460,52.22,0.5,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Miscellaneous,Miscellaneous,Number of consumer units (in thousands),12.89,1420,183.03,1.7,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Miscellaneous foods,Miscellaneous foods,Number of consumer units (in thousands),3.62,1041,37.67,1.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Miscellaneous household equipment,Miscellaneous household equipment,Number of consumer units (in thousands),15.38,1526,234.74,1.8,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Money income before taxes,Money income before taxes,Number of consumer units (in thousands),0.49,120512,588.25,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Mortgage interest and charges,Mortgage interest and charges,Number of consumer units (in thousands),2.5,5299,132.25,6.3,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Number of consumer units (in thousands),-3.45,-3157,108.93,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Natural gas,Natural gas,Number of consumer units (in thousands),2.99,466,13.95,0.6,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Net change in total assets,Net change in total assets,Number of consumer units (in thousands),14.56,25580,3724.57,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Net change in total assets and liabilities,Net change in total assets and liabilities,Number of consumer units (in thousands),33.27,11376,3784.98,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Net change in total liabilities,Net change in total liabilities,Number of consumer units (in thousands),18.86,14204,2678.8,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Nonalcoholic beverages,Nonalcoholic beverages,Number of consumer units (in thousands),4.67,490,22.88,0.6,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other apparel products and services,Other apparel products and services,Number of consumer units (in thousands),8.83,230,20.28,0.3,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other dairy products,Other dairy products,Number of consumer units (in thousands),3.25,392,12.74,0.5,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other entertainment,Other entertainment,Number of consumer units (in thousands),28.83,76,22.03,,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Number of consumer units (in thousands),22.94,711,163,0.8,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other food at home,Other food at home,Number of consumer units (in thousands),3.11,1979,61.59,2.4,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other household expenses,Other household expenses,Number of consumer units (in thousands),2.73,1195,32.66,1.4,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other household products,Other household products,Number of consumer units (in thousands),8.98,580,52.11,0.7,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other housing,Other housing,Number of consumer units (in thousands),24.55,169,41.45,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other income,Other income,Number of consumer units (in thousands),28.03,216,60.69,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other lodging,Other lodging,Number of consumer units (in thousands),5.58,1175,65.55,1.4,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other meats,Other meats,Number of consumer units (in thousands),6.2,164,10.19,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other money receipts,Other money receipts,Number of consumer units (in thousands),23.74,485,115.1,,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other taxes,Other taxes,Number of consumer units (in thousands),31.79,82,26.18,0.1,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other vehicle expenses,Other vehicle expenses,Number of consumer units (in thousands),4.1,4264,174.86,5.1,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Other vehicles,Other vehicles,Number of consumer units (in thousands),55.54,98,54.44,0.1,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Owned dwellings,Owned dwellings,Number of consumer units (in thousands),2.17,10422,226.39,12.4,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Pensions and Social Security,Pensions and Social Security,Number of consumer units (in thousands),2.98,12031,358.21,14.3,4,High,Insurance
+2016,100k_to_150k,Number of consumer units (in thousands) > Personal care products and services,Personal care products and services,Number of consumer units (in thousands),3.09,1058,32.73,1.3,4,High,Personal_Care
+2016,100k_to_150k,Number of consumer units (in thousands) > Personal insurance and pensions,Personal insurance and pensions,Number of consumer units (in thousands),2.95,12543,369.88,14.9,4,High,Insurance
+2016,100k_to_150k,Number of consumer units (in thousands) > Personal services,Personal services,Number of consumer units (in thousands),10.22,921,94.15,1.1,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Personal taxes (contains some imputed values),Personal taxes (contains some imputed values),Number of consumer units (in thousands),1.04,17007,176.03,14.1,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Pets,Pets,Number of consumer units (in thousands),15.45,861,133.11,1,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Number of consumer units (in thousands),12.11,1138,137.85,1.4,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Pork,Pork,Number of consumer units (in thousands),6.26,208,13.04,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Postage and stationery,Postage and stationery,Number of consumer units (in thousands),8.7,191,16.64,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Poultry,Poultry,Number of consumer units (in thousands),6.22,238,14.8,0.3,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Processed fruits,Processed fruits,Number of consumer units (in thousands),4.94,157,7.76,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Processed vegetables,Processed vegetables,Number of consumer units (in thousands),6,175,10.48,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Property taxes,Property taxes,Number of consumer units (in thousands),2.78,2976,82.65,3.5,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Public and other transportation,Public and other transportation,Number of consumer units (in thousands),6.88,848,58.4,1,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Number of consumer units (in thousands),26.95,113,30.44,0.1,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Reading,Reading,Number of consumer units (in thousands),10.83,147,15.93,0.2,4,High,Recreation
+2016,100k_to_150k,Number of consumer units (in thousands) > Rented dwellings,Rented dwellings,Number of consumer units (in thousands),4.61,3365,155.19,4,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Number of consumer units (in thousands),4.16,359,14.92,0.4,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Self-employment income,Self-employment income,Number of consumer units (in thousands),10.64,6161,655.41,5.1,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Shelter,Shelter,Number of consumer units (in thousands),1.61,14962,240.34,17.8,4,High,Housing
+2016,100k_to_150k,Number of consumer units (in thousands) > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Number of consumer units (in thousands),30.72,21,6.31,,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Small appliances, miscellaneous housewares","Small appliances, miscellaneous housewares",Number of consumer units (in thousands),10.74,179,19.27,0.2,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Social Security, private and government retirement","Social Security, private and government retirement",Number of consumer units (in thousands),8.62,6532,562.84,5.4,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > State and local income taxes,State and local income taxes,Number of consumer units (in thousands),3.15,3817,120.29,3.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Sugar and other sweets,Sugar and other sweets,Number of consumer units (in thousands),5.71,202,11.53,0.2,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Telephone services,Telephone services,Number of consumer units (in thousands),1.44,2012,28.9,2.4,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Number of consumer units (in thousands),5.99,376,22.49,0.4,4,High,Tobacco
+2016,100k_to_150k,"Number of consumer units (in thousands) > Toys, games, arts and crafts, and tricycles","Toys, games, arts and crafts, and tricycles",Number of consumer units (in thousands),37.87,104,39.54,,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Number of consumer units (in thousands),17.24,277,47.75,0.3,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Transportation,Transportation,Number of consumer units (in thousands),3.38,13658,461.97,16.2,4,High,Transportation
+2016,100k_to_150k,"Number of consumer units (in thousands) > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Number of consumer units (in thousands),18.85,620,116.83,0.5,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Utilities, fuels, and public services","Utilities, fuels, and public services",Number of consumer units (in thousands),1.1,5019,55.43,6,4,High,Energy
+2016,100k_to_150k,Number of consumer units (in thousands) > Vehicle finance charges,Vehicle finance charges,Number of consumer units (in thousands),4.45,376,16.73,0.4,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Vehicle insurance,Vehicle insurance,Number of consumer units (in thousands),9.64,1559,150.27,1.9,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Number of consumer units (in thousands),8.59,5763,495.33,6.8,4,High,Transportation
+2016,100k_to_150k,"Number of consumer units (in thousands) > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Number of consumer units (in thousands),7.1,1073,76.16,1.3,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Wages and salaries,Wages and salaries,Number of consumer units (in thousands),0.85,104722,886.44,86.9,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Water and other public services,Water and other public services,Number of consumer units (in thousands),2.47,721,17.78,0.9,4,High,Other
+2016,100k_to_150k,Number of consumer units (in thousands) > Women and girls,Women and girls,Number of consumer units (in thousands),8.03,938,75.26,1.1,4,High,Other
+2016,100k_to_150k,"Number of consumer units (in thousands) > Women, 16 and over","Women, 16 and over",Number of consumer units (in thousands),9.31,797,74.19,0.9,4,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Alcoholic beverages,Alcoholic beverages,Number of consumer units (in thousands),8.7,1169,101.72,1.1,5,High,Alcohol
+2016,150k_to_200k,Number of consumer units (in thousands) > All other apparel products and services,All other apparel products and services,Number of consumer units (in thousands),31.58,45,14.36,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > All other gifts,All other gifts,Number of consumer units (in thousands),27.26,114,30.95,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Apparel and services,Apparel and services,Number of consumer units (in thousands),7.16,3691,264.14,3.4,5,High,Apparel
+2016,150k_to_200k,Number of consumer units (in thousands) > Appliances and miscellaneous housewares,Appliances and miscellaneous housewares,Number of consumer units (in thousands),26.7,46,12.24,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Audio and visual equipment and services,Audio and visual equipment and services,Number of consumer units (in thousands),3.9,1566,61.11,1.4,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Average annual expenditures,Average annual expenditures,Number of consumer units (in thousands),1.82,109516,1988.83,,5,High,Total
+2016,150k_to_200k,Number of consumer units (in thousands) > Bakery products,Bakery products,Number of consumer units (in thousands),6.64,577,38.27,0.5,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Beef,Beef,Number of consumer units (in thousands),12.03,386,46.4,0.4,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Boys, 2 to 15","Boys, 2 to 15",Number of consumer units (in thousands),15.84,201,31.91,0.2,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Cars and trucks, new","Cars and trucks, new",Number of consumer units (in thousands),21.51,3020,649.67,2.8,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Cars and trucks, used","Cars and trucks, used",Number of consumer units (in thousands),20.81,3033,631.28,2.8,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Cash contributions,Cash contributions,Number of consumer units (in thousands),6.9,3537,244.02,3.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Cellular phone service,Cellular phone service,Number of consumer units (in thousands),2.37,1725,40.87,1.6,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Cereals and bakery products,Cereals and bakery products,Number of consumer units (in thousands),5.46,828,45.21,0.8,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Cereals and cereal products,Cereals and cereal products,Number of consumer units (in thousands),7.4,251,18.6,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Children under 2,Children under 2,Number of consumer units (in thousands),39.23,134,52.55,0.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Dairy products,Dairy products,Number of consumer units (in thousands),6.03,728,43.91,0.7,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Drugs,Drugs,Number of consumer units (in thousands),9.75,705,68.75,0.6,5,High,Medical_Care
+2016,150k_to_200k,Number of consumer units (in thousands) > Education,Education,Number of consumer units (in thousands),8.33,3015,251.09,2.8,5,High,Education
+2016,150k_to_200k,Number of consumer units (in thousands) > Eggs,Eggs,Number of consumer units (in thousands),5.7,82,4.67,0.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Electricity,Electricity,Number of consumer units (in thousands),2.41,1814,43.79,1.7,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Entertainment,Entertainment,Number of consumer units (in thousands),9.41,5874,552.7,5.4,5,High,Recreation
+2016,150k_to_200k,Number of consumer units (in thousands) > Estimated market value of owned home,Estimated market value of owned home,Number of consumer units (in thousands),5.29,385088,20353.86,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Number of consumer units (in thousands),2.53,1886,47.77,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Fats and oils,Fats and oils,Number of consumer units (in thousands),8.1,182,14.75,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Federal income taxes,Federal income taxes,Number of consumer units (in thousands),0.92,24036,221.63,14.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Fees and admissions,Fees and admissions,Number of consumer units (in thousands),6.2,2001,124.1,1.8,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Females, 2 and over","Females, 2 and over",Number of consumer units (in thousands),21.18,69,14.53,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Fish and seafood,Fish and seafood,Number of consumer units (in thousands),13.14,269,35.3,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Floor coverings,Floor coverings,Number of consumer units (in thousands),26.24,55,14.47,0.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Food,Food,Number of consumer units (in thousands),4.23,13550,573.42,12.4,5,High,Food
+2016,150k_to_200k,Number of consumer units (in thousands) > Food at home,Food at home,Number of consumer units (in thousands),4.27,6718,287.1,6.1,5,High,Food_at_Home
+2016,150k_to_200k,Number of consumer units (in thousands) > Food away from home,Food away from home,Number of consumer units (in thousands),6.22,6832,424.85,6.2,5,High,Food_Away
+2016,150k_to_200k,Number of consumer units (in thousands) > Food prepared by consumer unit on out-of-town trips,Food prepared by consumer unit on out-of-town trips,Number of consumer units (in thousands),9.97,119,11.86,0.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Footwear,Footwear,Number of consumer units (in thousands),11.86,882,104.61,0.8,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Fresh fruits,Fresh fruits,Number of consumer units (in thousands),6.5,499,32.47,0.5,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Fresh milk and cream,Fresh milk and cream,Number of consumer units (in thousands),6.64,215,14.26,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Fresh vegetables,Fresh vegetables,Number of consumer units (in thousands),4.59,465,21.37,0.4,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Fruits and vegetables,Fruits and vegetables,Number of consumer units (in thousands),4.83,1345,64.95,1.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Fuel oil and other fuels,Fuel oil and other fuels,Number of consumer units (in thousands),21.58,137,29.52,0.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Furniture,Furniture,Number of consumer units (in thousands),10.52,1091,114.74,1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Gasoline and motor oil,Gasoline and motor oil,Number of consumer units (in thousands),3.29,2924,96.23,2.7,5,High,Energy
+2016,150k_to_200k,"Number of consumer units (in thousands) > Gifts of goods and services, total","Gifts of goods and services, total",Number of consumer units (in thousands),10.35,2290,237.01,,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Girls, 2 to 15","Girls, 2 to 15",Number of consumer units (in thousands),22.2,170,37.64,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Health insurance,Health insurance,Number of consumer units (in thousands),4.34,5001,217.28,4.6,5,High,Medical_Care
+2016,150k_to_200k,Number of consumer units (in thousands) > Healthcare,Healthcare,Number of consumer units (in thousands),4.23,7769,328.86,7.1,5,High,Medical_Care
+2016,150k_to_200k,Number of consumer units (in thousands) > Household furnishings and equipment,Household furnishings and equipment,Number of consumer units (in thousands),6.65,3772,250.7,3.4,5,High,Housing
+2016,150k_to_200k,Number of consumer units (in thousands) > Household operations,Household operations,Number of consumer units (in thousands),6.32,2870,181.39,2.6,5,High,Housing
+2016,150k_to_200k,Number of consumer units (in thousands) > Household textiles,Household textiles,Number of consumer units (in thousands),16.51,173,28.61,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Housekeeping supplies,Housekeeping supplies,Number of consumer units (in thousands),8.02,1229,98.53,1.1,5,High,Housing
+2016,150k_to_200k,Number of consumer units (in thousands) > Housing,Housing,Number of consumer units (in thousands),2.16,33319,718.17,30.4,5,High,Housing
+2016,150k_to_200k,Number of consumer units (in thousands) > Income after taxes,Income after taxes,Number of consumer units (in thousands),0.71,140130,997.02,82.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Income before taxes,Income before taxes,Number of consumer units (in thousands),0.63,170704,1073.99,,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Interest, dividends, rental income, other property income","Interest, dividends, rental income, other property income",Number of consumer units (in thousands),17.3,4038,698.76,2.4,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Jewelry and watches,Jewelry and watches,Number of consumer units (in thousands),51.44,27,13.93,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Laundry and cleaning supplies,Laundry and cleaning supplies,Number of consumer units (in thousands),9.81,292,28.63,0.3,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Life and other personal insurance,Life and other personal insurance,Number of consumer units (in thousands),8.79,713,62.66,0.7,5,High,Insurance
+2016,150k_to_200k,Number of consumer units (in thousands) > Maintenance and repairs,Maintenance and repairs,Number of consumer units (in thousands),5.11,1455,74.28,1.3,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Maintenance, repairs, insurance, other expenses","Maintenance, repairs, insurance, other expenses",Number of consumer units (in thousands),9.11,2669,243.06,2.4,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Major appliances,Major appliances,Number of consumer units (in thousands),13.07,491,64.22,0.4,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Males, 2 and over","Males, 2 and over",Number of consumer units (in thousands),37.91,71,27.08,,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Number of consumer units (in thousands),6.25,1465,91.52,1.3,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Medical services,Medical services,Number of consumer units (in thousands),9.71,1799,174.68,1.6,5,High,Medical_Care
+2016,150k_to_200k,Number of consumer units (in thousands) > Medical supplies,Medical supplies,Number of consumer units (in thousands),8.45,264,22.31,0.2,5,High,Medical_Care
+2016,150k_to_200k,Number of consumer units (in thousands) > Men and boys,Men and boys,Number of consumer units (in thousands),10.85,881,95.67,0.8,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Men, 16 and over","Men, 16 and over",Number of consumer units (in thousands),13.08,680,88.94,0.6,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Miscellaneous,Miscellaneous,Number of consumer units (in thousands),12.01,1580,189.71,1.4,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Miscellaneous foods,Miscellaneous foods,Number of consumer units (in thousands),5.22,1198,62.58,1.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Miscellaneous household equipment,Miscellaneous household equipment,Number of consumer units (in thousands),9.71,1760,170.9,1.6,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Money income before taxes,Money income before taxes,Number of consumer units (in thousands),0.63,170704,1073.99,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Mortgage interest and charges,Mortgage interest and charges,Number of consumer units (in thousands),3.84,7391,283.68,6.7,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Number of consumer units (in thousands),-4.6,-4373,201.21,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Natural gas,Natural gas,Number of consumer units (in thousands),4.57,540,24.71,0.5,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Net change in total assets,Net change in total assets,Number of consumer units (in thousands),14.25,55475,7906.36,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Net change in total assets and liabilities,Net change in total assets and liabilities,Number of consumer units (in thousands),19.25,42515,8183.71,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Net change in total liabilities,Net change in total liabilities,Number of consumer units (in thousands),24.84,12959,3219.47,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Nonalcoholic beverages,Nonalcoholic beverages,Number of consumer units (in thousands),5.68,571,32.45,0.5,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other apparel products and services,Other apparel products and services,Number of consumer units (in thousands),15.03,470,70.63,0.4,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other dairy products,Other dairy products,Number of consumer units (in thousands),6.52,513,33.47,0.5,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other entertainment,Other entertainment,Number of consumer units (in thousands),14.88,122,18.19,,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Number of consumer units (in thousands),14.68,541,79.45,0.5,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other food at home,Other food at home,Number of consumer units (in thousands),4.26,2352,100.09,2.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other household expenses,Other household expenses,Number of consumer units (in thousands),5.44,1706,92.9,1.6,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other household products,Other household products,Number of consumer units (in thousands),9.31,705,65.62,0.6,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other housing,Other housing,Number of consumer units (in thousands),22.43,239,53.56,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other income,Other income,Number of consumer units (in thousands),34.01,303,103.21,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other lodging,Other lodging,Number of consumer units (in thousands),9.87,2090,206.3,1.9,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other meats,Other meats,Number of consumer units (in thousands),10.88,217,23.64,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other money receipts,Other money receipts,Number of consumer units (in thousands),38.05,480,182.62,,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other taxes,Other taxes,Number of consumer units (in thousands),42.89,146,62.82,0.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other vehicle expenses,Other vehicle expenses,Number of consumer units (in thousands),8.11,5732,464.82,5.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Other vehicles,Other vehicles,Number of consumer units (in thousands),75.14,190,143.13,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Owned dwellings,Owned dwellings,Number of consumer units (in thousands),2.83,14290,404.7,13,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Pensions and Social Security,Pensions and Social Security,Number of consumer units (in thousands),2.54,16896,428.53,15.4,5,High,Insurance
+2016,150k_to_200k,Number of consumer units (in thousands) > Personal care products and services,Personal care products and services,Number of consumer units (in thousands),5.64,1443,81.34,1.3,5,High,Personal_Care
+2016,150k_to_200k,Number of consumer units (in thousands) > Personal insurance and pensions,Personal insurance and pensions,Number of consumer units (in thousands),2.44,17609,430.1,16.1,5,High,Insurance
+2016,150k_to_200k,Number of consumer units (in thousands) > Personal services,Personal services,Number of consumer units (in thousands),13.89,1164,161.67,1.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Personal taxes (contains some imputed values),Personal taxes (contains some imputed values),Number of consumer units (in thousands),1.05,30574,320.56,17.9,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Pets,Pets,Number of consumer units (in thousands),31.09,1484,461.3,1.4,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Number of consumer units (in thousands),28.44,1766,502.14,1.6,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Pork,Pork,Number of consumer units (in thousands),8.84,227,20.1,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Postage and stationery,Postage and stationery,Number of consumer units (in thousands),18.96,233,44.12,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Poultry,Poultry,Number of consumer units (in thousands),7.71,284,21.93,0.3,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Processed fruits,Processed fruits,Number of consumer units (in thousands),8.48,168,14.22,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Processed vegetables,Processed vegetables,Number of consumer units (in thousands),8.86,213,18.85,0.2,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Property taxes,Property taxes,Number of consumer units (in thousands),3.59,4230,151.72,3.9,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Public and other transportation,Public and other transportation,Number of consumer units (in thousands),9.3,1555,144.54,1.4,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Number of consumer units (in thousands),73.24,53,39.12,a/,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Reading,Reading,Number of consumer units (in thousands),13.84,251,34.71,0.2,5,High,Recreation
+2016,150k_to_200k,Number of consumer units (in thousands) > Rented dwellings,Rented dwellings,Number of consumer units (in thousands),10.25,3562,365.11,3.3,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Number of consumer units (in thousands),7.66,402,30.79,0.4,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Self-employment income,Self-employment income,Number of consumer units (in thousands),10.79,12028,1297.77,7,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Shelter,Shelter,Number of consumer units (in thousands),2.76,19942,549.83,18.2,5,High,Housing
+2016,150k_to_200k,Number of consumer units (in thousands) > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Number of consumer units (in thousands),40.08,17,6.65,,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Small appliances, miscellaneous housewares","Small appliances, miscellaneous housewares",Number of consumer units (in thousands),11.03,201,22.2,0.2,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Social Security, private and government retirement","Social Security, private and government retirement",Number of consumer units (in thousands),11.6,6809,789.72,4,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > State and local income taxes,State and local income taxes,Number of consumer units (in thousands),3.13,6392,200.03,3.7,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Sugar and other sweets,Sugar and other sweets,Number of consumer units (in thousands),12.78,281,35.95,0.3,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Telephone services,Telephone services,Number of consumer units (in thousands),2.65,2127,56.34,1.9,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Number of consumer units (in thousands),15.23,254,38.68,0.2,5,High,Tobacco
+2016,150k_to_200k,"Number of consumer units (in thousands) > Toys, games, arts and crafts, and tricycles","Toys, games, arts and crafts, and tricycles",Number of consumer units (in thousands),33.55,46,15.49,,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Number of consumer units (in thousands),21.15,282,59.69,0.3,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Transportation,Transportation,Number of consumer units (in thousands),6.64,16455,1091.95,15,5,High,Transportation
+2016,150k_to_200k,"Number of consumer units (in thousands) > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Number of consumer units (in thousands),26.53,649,172.03,0.4,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Utilities, fuels, and public services","Utilities, fuels, and public services",Number of consumer units (in thousands),2.54,5506,140.09,5,5,High,Energy
+2016,150k_to_200k,Number of consumer units (in thousands) > Vehicle finance charges,Vehicle finance charges,Number of consumer units (in thousands),6.76,388,26.24,0.4,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Vehicle insurance,Vehicle insurance,Number of consumer units (in thousands),18.11,2329,421.82,2.1,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Number of consumer units (in thousands),13.54,6244,845.23,5.7,5,High,Transportation
+2016,150k_to_200k,"Number of consumer units (in thousands) > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Number of consumer units (in thousands),6.18,1560,96.48,1.4,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Wages and salaries,Wages and salaries,Number of consumer units (in thousands),1.16,146824,1706.87,86,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Water and other public services,Water and other public services,Number of consumer units (in thousands),9.32,888,82.81,0.8,5,High,Other
+2016,150k_to_200k,Number of consumer units (in thousands) > Women and girls,Women and girls,Number of consumer units (in thousands),10.13,1324,134.02,1.2,5,High,Other
+2016,150k_to_200k,"Number of consumer units (in thousands) > Women, 16 and over","Women, 16 and over",Number of consumer units (in thousands),10.86,1154,125.38,1.1,5,High,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Alcoholic beverages,Alcoholic beverages,Number of consumer units (in thousands),11.43,215,24.62,0.7,1,Low,Alcohol
+2016,15k_to_30k,Number of consumer units (in thousands) > All other apparel products and services,All other apparel products and services,Number of consumer units (in thousands),28.66,28,8.04,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > All other gifts,All other gifts,Number of consumer units (in thousands),20.4,45,9.08,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Apparel and services,Apparel and services,Number of consumer units (in thousands),9.2,968,89.07,3,1,Low,Apparel
+2016,15k_to_30k,Number of consumer units (in thousands) > Appliances and miscellaneous housewares,Appliances and miscellaneous housewares,Number of consumer units (in thousands),30.56,14,4.39,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Audio and visual equipment and services,Audio and visual equipment and services,Number of consumer units (in thousands),2.33,795,18.5,2.5,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Average annual expenditures,Average annual expenditures,Number of consumer units (in thousands),2.47,31913,787.33,,1,Low,Total
+2016,15k_to_30k,Number of consumer units (in thousands) > Bakery products,Bakery products,Number of consumer units (in thousands),4.26,253,10.78,0.8,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Beef,Beef,Number of consumer units (in thousands),9.56,195,18.65,0.6,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Boys, 2 to 15","Boys, 2 to 15",Number of consumer units (in thousands),16.34,49,8,0.2,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Cars and trucks, new","Cars and trucks, new",Number of consumer units (in thousands),17.98,870,156.49,2.7,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Cars and trucks, used","Cars and trucks, used",Number of consumer units (in thousands),12.44,977,121.56,3.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Cash contributions,Cash contributions,Number of consumer units (in thousands),26.89,1275,342.96,4,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Cellular phone service,Cellular phone service,Number of consumer units (in thousands),2.6,636,16.53,2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Cereals and bakery products,Cereals and bakery products,Number of consumer units (in thousands),4.08,374,15.25,1.2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Cereals and cereal products,Cereals and cereal products,Number of consumer units (in thousands),5.46,121,6.59,0.4,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Children under 2,Children under 2,Number of consumer units (in thousands),19.85,41,8.22,0.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Dairy products,Dairy products,Number of consumer units (in thousands),4.22,298,12.54,0.9,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Drugs,Drugs,Number of consumer units (in thousands),4.51,384,17.32,1.2,1,Low,Medical_Care
+2016,15k_to_30k,Number of consumer units (in thousands) > Education,Education,Number of consumer units (in thousands),31.08,789,245.33,2.5,1,Low,Education
+2016,15k_to_30k,Number of consumer units (in thousands) > Eggs,Eggs,Number of consumer units (in thousands),10.94,48,5.22,0.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Electricity,Electricity,Number of consumer units (in thousands),1.66,1193,19.84,3.7,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Entertainment,Entertainment,Number of consumer units (in thousands),4.42,1526,67.51,4.8,1,Low,Recreation
+2016,15k_to_30k,Number of consumer units (in thousands) > Estimated market value of owned home,Estimated market value of owned home,Number of consumer units (in thousands),3.57,86157,3078.11,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Number of consumer units (in thousands),2.78,564,15.65,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Fats and oils,Fats and oils,Number of consumer units (in thousands),5.51,78,4.3,0.2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Federal income taxes,Federal income taxes,Number of consumer units (in thousands),-7.65,-906,69.34,-4.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Fees and admissions,Fees and admissions,Number of consumer units (in thousands),7.98,204,16.24,0.6,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Females, 2 and over","Females, 2 and over",Number of consumer units (in thousands),29.31,43,12.49,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Fish and seafood,Fish and seafood,Number of consumer units (in thousands),10.85,83,9.02,0.3,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Floor coverings,Floor coverings,Number of consumer units (in thousands),25.79,12,3.17,a/,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Food,Food,Number of consumer units (in thousands),3.16,4437,140.01,13.9,1,Low,Food
+2016,15k_to_30k,Number of consumer units (in thousands) > Food at home,Food at home,Number of consumer units (in thousands),3.33,2904,96.64,9.1,1,Low,Food_at_Home
+2016,15k_to_30k,Number of consumer units (in thousands) > Food away from home,Food away from home,Number of consumer units (in thousands),5.27,1533,80.76,4.8,1,Low,Food_Away
+2016,15k_to_30k,Number of consumer units (in thousands) > Food prepared by consumer unit on out-of-town trips,Food prepared by consumer unit on out-of-town trips,Number of consumer units (in thousands),15.74,24,3.74,0.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Footwear,Footwear,Number of consumer units (in thousands),15.24,233,35.52,0.7,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Fresh fruits,Fresh fruits,Number of consumer units (in thousands),5.07,200,10.13,0.6,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Fresh milk and cream,Fresh milk and cream,Number of consumer units (in thousands),4.7,113,5.33,0.4,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Fresh vegetables,Fresh vegetables,Number of consumer units (in thousands),6.13,170,10.44,0.5,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Fruits and vegetables,Fruits and vegetables,Number of consumer units (in thousands),4.21,549,23.08,1.7,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Fuel oil and other fuels,Fuel oil and other fuels,Number of consumer units (in thousands),10.43,71,7.44,0.2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Furniture,Furniture,Number of consumer units (in thousands),9.6,227,21.82,0.7,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Gasoline and motor oil,Gasoline and motor oil,Number of consumer units (in thousands),1.97,1178,23.15,3.7,1,Low,Energy
+2016,15k_to_30k,"Number of consumer units (in thousands) > Gifts of goods and services, total","Gifts of goods and services, total",Number of consumer units (in thousands),10.07,615,61.93,,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Girls, 2 to 15","Girls, 2 to 15",Number of consumer units (in thousands),14.12,40,5.63,0.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Health insurance,Health insurance,Number of consumer units (in thousands),2.09,2095,43.72,6.6,1,Low,Medical_Care
+2016,15k_to_30k,Number of consumer units (in thousands) > Healthcare,Healthcare,Number of consumer units (in thousands),2.74,3049,83.59,9.6,1,Low,Medical_Care
+2016,15k_to_30k,Number of consumer units (in thousands) > Household furnishings and equipment,Household furnishings and equipment,Number of consumer units (in thousands),4.93,889,43.86,2.8,1,Low,Housing
+2016,15k_to_30k,Number of consumer units (in thousands) > Household operations,Household operations,Number of consumer units (in thousands),8.27,742,61.36,2.3,1,Low,Housing
+2016,15k_to_30k,Number of consumer units (in thousands) > Household textiles,Household textiles,Number of consumer units (in thousands),17.17,46,7.91,0.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Housekeeping supplies,Housekeeping supplies,Number of consumer units (in thousands),5.78,426,24.61,1.3,1,Low,Housing
+2016,15k_to_30k,Number of consumer units (in thousands) > Housing,Housing,Number of consumer units (in thousands),1.68,12268,205.51,38.4,1,Low,Housing
+2016,15k_to_30k,Number of consumer units (in thousands) > Income after taxes,Income after taxes,Number of consumer units (in thousands),0.75,23012,172.98,103.8,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Income before taxes,Income before taxes,Number of consumer units (in thousands),0.71,22167,158.39,,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Interest, dividends, rental income, other property income","Interest, dividends, rental income, other property income",Number of consumer units (in thousands),15.25,248,37.89,1.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Jewelry and watches,Jewelry and watches,Number of consumer units (in thousands),46.49,20,9.2,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Laundry and cleaning supplies,Laundry and cleaning supplies,Number of consumer units (in thousands),12.85,128,16.43,0.4,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Life and other personal insurance,Life and other personal insurance,Number of consumer units (in thousands),8.88,128,11.33,0.4,1,Low,Insurance
+2016,15k_to_30k,Number of consumer units (in thousands) > Maintenance and repairs,Maintenance and repairs,Number of consumer units (in thousands),5.03,483,24.31,1.5,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Maintenance, repairs, insurance, other expenses","Maintenance, repairs, insurance, other expenses",Number of consumer units (in thousands),8.69,837,72.74,2.6,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Major appliances,Major appliances,Number of consumer units (in thousands),9.26,169,15.65,0.5,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Males, 2 and over","Males, 2 and over",Number of consumer units (in thousands),21.33,31,6.6,,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Number of consumer units (in thousands),5.82,667,38.8,2.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Medical services,Medical services,Number of consumer units (in thousands),10,477,47.7,1.5,1,Low,Medical_Care
+2016,15k_to_30k,Number of consumer units (in thousands) > Medical supplies,Medical supplies,Number of consumer units (in thousands),11.7,93,10.9,0.3,1,Low,Medical_Care
+2016,15k_to_30k,Number of consumer units (in thousands) > Men and boys,Men and boys,Number of consumer units (in thousands),12.86,214,27.51,0.7,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Men, 16 and over","Men, 16 and over",Number of consumer units (in thousands),15.13,165,24.94,0.5,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Miscellaneous,Miscellaneous,Number of consumer units (in thousands),11.54,482,55.58,1.5,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Miscellaneous foods,Miscellaneous foods,Number of consumer units (in thousands),3.79,498,18.84,1.6,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Miscellaneous household equipment,Miscellaneous household equipment,Number of consumer units (in thousands),9.76,356,34.71,1.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Money income before taxes,Money income before taxes,Number of consumer units (in thousands),0.71,22167,158.39,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Mortgage interest and charges,Mortgage interest and charges,Number of consumer units (in thousands),6.67,678,45.22,2.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Number of consumer units (in thousands),-7.54,-512,38.56,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Natural gas,Natural gas,Number of consumer units (in thousands),5.52,278,15.36,0.9,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Net change in total assets,Net change in total assets,Number of consumer units (in thousands),33.7,3539,1192.54,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Net change in total assets and liabilities,Net change in total assets and liabilities,Number of consumer units (in thousands),90.25,1364,1231.19,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Net change in total liabilities,Net change in total liabilities,Number of consumer units (in thousands),23.72,2175,515.84,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Nonalcoholic beverages,Nonalcoholic beverages,Number of consumer units (in thousands),5.01,314,15.72,1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other apparel products and services,Other apparel products and services,Number of consumer units (in thousands),9.01,122,11.01,0.4,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other dairy products,Other dairy products,Number of consumer units (in thousands),5.11,184,9.42,0.6,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other entertainment,Other entertainment,Number of consumer units (in thousands),25.72,21,5.48,,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Number of consumer units (in thousands),31.08,142,44.06,0.4,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other food at home,Other food at home,Number of consumer units (in thousands),3.28,1017,33.31,3.2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other household expenses,Other household expenses,Number of consumer units (in thousands),4.01,566,22.69,1.8,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other household products,Other household products,Number of consumer units (in thousands),5.52,223,12.31,0.7,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other housing,Other housing,Number of consumer units (in thousands),15.77,90,14.21,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other income,Other income,Number of consumer units (in thousands),15.01,456,68.36,2.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other lodging,Other lodging,Number of consumer units (in thousands),13.92,302,42.05,0.9,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other meats,Other meats,Number of consumer units (in thousands),9.89,90,8.95,0.3,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other money receipts,Other money receipts,Number of consumer units (in thousands),19.63,541,106.11,,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other taxes,Other taxes,Number of consumer units (in thousands),52.22,46,24.23,0.2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other vehicle expenses,Other vehicle expenses,Number of consumer units (in thousands),6.59,1629,107.37,5.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Other vehicles,Other vehicles,Number of consumer units (in thousands),51.6,36,18.34,0.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Owned dwellings,Owned dwellings,Number of consumer units (in thousands),4.36,2524,110.11,7.9,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Pensions and Social Security,Pensions and Social Security,Number of consumer units (in thousands),7.13,1034,73.72,3.2,1,Low,Insurance
+2016,15k_to_30k,Number of consumer units (in thousands) > Personal care products and services,Personal care products and services,Number of consumer units (in thousands),6.6,407,26.87,1.3,1,Low,Personal_Care
+2016,15k_to_30k,Number of consumer units (in thousands) > Personal insurance and pensions,Personal insurance and pensions,Number of consumer units (in thousands),6.45,1161,74.86,3.6,1,Low,Insurance
+2016,15k_to_30k,Number of consumer units (in thousands) > Personal services,Personal services,Number of consumer units (in thousands),29.9,176,52.55,0.6,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Personal taxes (contains some imputed values),Personal taxes (contains some imputed values),Number of consumer units (in thousands),-10.17,-845,85.87,-3.8,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Pets,Pets,Number of consumer units (in thousands),7.61,310,23.57,1,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Number of consumer units (in thousands),8.5,386,32.79,1.2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Pork,Pork,Number of consumer units (in thousands),8.35,126,10.52,0.4,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Postage and stationery,Postage and stationery,Number of consumer units (in thousands),10.92,75,8.2,0.2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Poultry,Poultry,Number of consumer units (in thousands),5.39,125,6.72,0.4,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Processed fruits,Processed fruits,Number of consumer units (in thousands),5.93,82,4.88,0.3,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Processed vegetables,Processed vegetables,Number of consumer units (in thousands),6.39,96,6.13,0.3,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Property taxes,Property taxes,Number of consumer units (in thousands),4.17,1009,42.05,3.2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Public and other transportation,Public and other transportation,Number of consumer units (in thousands),8.37,259,21.68,0.8,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Number of consumer units (in thousands),6.16,834,51.43,3.8,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Reading,Reading,Number of consumer units (in thousands),11.77,73,8.6,0.2,1,Low,Recreation
+2016,15k_to_30k,Number of consumer units (in thousands) > Rented dwellings,Rented dwellings,Number of consumer units (in thousands),2.67,4516,120.74,14.2,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Number of consumer units (in thousands),4.43,281,12.46,0.9,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Self-employment income,Self-employment income,Number of consumer units (in thousands),16.56,444,73.56,2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Shelter,Shelter,Number of consumer units (in thousands),2.37,7343,173.91,23,1,Low,Housing
+2016,15k_to_30k,Number of consumer units (in thousands) > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Number of consumer units (in thousands),32.18,7,2.22,,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Small appliances, miscellaneous housewares","Small appliances, miscellaneous housewares",Number of consumer units (in thousands),12.48,79,9.84,0.2,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Social Security, private and government retirement","Social Security, private and government retirement",Number of consumer units (in thousands),2.6,10245,266.58,46.2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > State and local income taxes,State and local income taxes,Number of consumer units (in thousands),167.64,15,24.96,0.1,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Sugar and other sweets,Sugar and other sweets,Number of consumer units (in thousands),7.06,104,7.33,0.3,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Telephone services,Telephone services,Number of consumer units (in thousands),1.89,917,17.34,2.9,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Number of consumer units (in thousands),6.55,313,20.52,1,1,Low,Tobacco
+2016,15k_to_30k,"Number of consumer units (in thousands) > Toys, games, arts and crafts, and tricycles","Toys, games, arts and crafts, and tricycles",Number of consumer units (in thousands),46.68,24,11.37,,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Number of consumer units (in thousands),23.18,76,17.6,0.2,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Transportation,Transportation,Number of consumer units (in thousands),5.42,4949,268.29,15.5,1,Low,Transportation
+2016,15k_to_30k,"Number of consumer units (in thousands) > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Number of consumer units (in thousands),10.5,283,29.68,1.3,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Utilities, fuels, and public services","Utilities, fuels, and public services",Number of consumer units (in thousands),1.26,2868,36.27,9,1,Low,Energy
+2016,15k_to_30k,Number of consumer units (in thousands) > Vehicle finance charges,Vehicle finance charges,Number of consumer units (in thousands),6.01,96,5.79,0.3,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Vehicle insurance,Vehicle insurance,Number of consumer units (in thousands),12.71,780,99.16,2.4,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Number of consumer units (in thousands),11.45,1883,215.66,5.9,1,Low,Transportation
+2016,15k_to_30k,"Number of consumer units (in thousands) > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Number of consumer units (in thousands),6.91,269,18.61,0.8,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Wages and salaries,Wages and salaries,Number of consumer units (in thousands),2.76,9658,266.88,43.6,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Water and other public services,Water and other public services,Number of consumer units (in thousands),3.42,408,13.95,1.3,1,Low,Other
+2016,15k_to_30k,Number of consumer units (in thousands) > Women and girls,Women and girls,Number of consumer units (in thousands),13.69,357,48.92,1.1,1,Low,Other
+2016,15k_to_30k,"Number of consumer units (in thousands) > Women, 16 and over","Women, 16 and over",Number of consumer units (in thousands),15.23,317,48.33,1,1,Low,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Alcoholic beverages,Alcoholic beverages,Number of consumer units (in thousands),9.87,280,27.6,0.7,2,Lower_Middle,Alcohol
+2016,30k_to_40k,Number of consumer units (in thousands) > All other apparel products and services,All other apparel products and services,Number of consumer units (in thousands),34.46,37,12.64,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > All other gifts,All other gifts,Number of consumer units (in thousands),33.54,65,21.67,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Apparel and services,Apparel and services,Number of consumer units (in thousands),6.95,1313,91.27,3.3,2,Lower_Middle,Apparel
+2016,30k_to_40k,Number of consumer units (in thousands) > Appliances and miscellaneous housewares,Appliances and miscellaneous housewares,Number of consumer units (in thousands),34.74,13,4.36,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Audio and visual equipment and services,Audio and visual equipment and services,Number of consumer units (in thousands),3.12,976,30.4,2.4,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Average annual expenditures,Average annual expenditures,Number of consumer units (in thousands),2.21,40144,888.77,,2,Lower_Middle,Total
+2016,30k_to_40k,Number of consumer units (in thousands) > Bakery products,Bakery products,Number of consumer units (in thousands),5.24,281,14.69,0.7,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Beef,Beef,Number of consumer units (in thousands),7.47,198,14.78,0.5,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Boys, 2 to 15","Boys, 2 to 15",Number of consumer units (in thousands),21.91,78,17.13,0.2,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Cars and trucks, new","Cars and trucks, new",Number of consumer units (in thousands),22.06,1227,270.75,3.1,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Cars and trucks, used","Cars and trucks, used",Number of consumer units (in thousands),15.59,1760,274.5,4.4,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Cash contributions,Cash contributions,Number of consumer units (in thousands),8.97,1289,115.7,3.2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Cellular phone service,Cellular phone service,Number of consumer units (in thousands),3.14,912,28.64,2.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Cereals and bakery products,Cereals and bakery products,Number of consumer units (in thousands),4.45,416,18.52,1,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Cereals and cereal products,Cereals and cereal products,Number of consumer units (in thousands),5.7,135,7.72,0.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Children under 2,Children under 2,Number of consumer units (in thousands),24.16,42,10.11,0.1,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Dairy products,Dairy products,Number of consumer units (in thousands),4.13,312,12.89,0.8,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Drugs,Drugs,Number of consumer units (in thousands),6.02,441,26.54,1.1,2,Lower_Middle,Medical_Care
+2016,30k_to_40k,Number of consumer units (in thousands) > Education,Education,Number of consumer units (in thousands),19.05,519,98.93,1.3,2,Lower_Middle,Education
+2016,30k_to_40k,Number of consumer units (in thousands) > Eggs,Eggs,Number of consumer units (in thousands),5.02,46,2.3,0.1,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Electricity,Electricity,Number of consumer units (in thousands),2.1,1416,29.68,3.5,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Entertainment,Entertainment,Number of consumer units (in thousands),5.46,1989,108.51,5,2,Lower_Middle,Recreation
+2016,30k_to_40k,Number of consumer units (in thousands) > Estimated market value of owned home,Estimated market value of owned home,Number of consumer units (in thousands),3.66,120898,4423.05,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Number of consumer units (in thousands),2.84,742,21.09,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Fats and oils,Fats and oils,Number of consumer units (in thousands),7.26,81,5.88,0.2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Federal income taxes,Federal income taxes,Number of consumer units (in thousands),-145.09,-96,138.91,-0.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Fees and admissions,Fees and admissions,Number of consumer units (in thousands),8.54,292,24.98,0.7,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Females, 2 and over","Females, 2 and over",Number of consumer units (in thousands),19.49,42,8.16,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Fish and seafood,Fish and seafood,Number of consumer units (in thousands),11.23,84,9.48,0.2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Floor coverings,Floor coverings,Number of consumer units (in thousands),24.88,12,3.09,a/,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Food,Food,Number of consumer units (in thousands),2.88,5221,150.42,13,2,Lower_Middle,Food
+2016,30k_to_40k,Number of consumer units (in thousands) > Food at home,Food at home,Number of consumer units (in thousands),3.53,3064,108.15,7.6,2,Lower_Middle,Food_at_Home
+2016,30k_to_40k,Number of consumer units (in thousands) > Food away from home,Food away from home,Number of consumer units (in thousands),4.26,2157,91.9,5.4,2,Lower_Middle,Food_Away
+2016,30k_to_40k,Number of consumer units (in thousands) > Food prepared by consumer unit on out-of-town trips,Food prepared by consumer unit on out-of-town trips,Number of consumer units (in thousands),14.56,40,5.85,0.1,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Footwear,Footwear,Number of consumer units (in thousands),12.59,323,40.73,0.8,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Fresh fruits,Fresh fruits,Number of consumer units (in thousands),6.17,208,12.85,0.5,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Fresh milk and cream,Fresh milk and cream,Number of consumer units (in thousands),5.39,112,6.02,0.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Fresh vegetables,Fresh vegetables,Number of consumer units (in thousands),5.39,182,9.82,0.5,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Fruits and vegetables,Fruits and vegetables,Number of consumer units (in thousands),4.43,570,25.25,1.4,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Fuel oil and other fuels,Fuel oil and other fuels,Number of consumer units (in thousands),13.29,74,9.9,0.2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Furniture,Furniture,Number of consumer units (in thousands),16.32,358,58.52,0.9,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Gasoline and motor oil,Gasoline and motor oil,Number of consumer units (in thousands),2.3,1587,36.51,4,2,Lower_Middle,Energy
+2016,30k_to_40k,"Number of consumer units (in thousands) > Gifts of goods and services, total","Gifts of goods and services, total",Number of consumer units (in thousands),10.03,656,65.83,,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Girls, 2 to 15","Girls, 2 to 15",Number of consumer units (in thousands),13.13,62,8.16,0.2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Health insurance,Health insurance,Number of consumer units (in thousands),3.23,2918,94.18,7.3,2,Lower_Middle,Medical_Care
+2016,30k_to_40k,Number of consumer units (in thousands) > Healthcare,Healthcare,Number of consumer units (in thousands),3.11,4128,128.49,10.3,2,Lower_Middle,Medical_Care
+2016,30k_to_40k,Number of consumer units (in thousands) > Household furnishings and equipment,Household furnishings and equipment,Number of consumer units (in thousands),7.16,1258,90.06,3.1,2,Lower_Middle,Housing
+2016,30k_to_40k,Number of consumer units (in thousands) > Household operations,Household operations,Number of consumer units (in thousands),6.12,851,52.08,2.1,2,Lower_Middle,Housing
+2016,30k_to_40k,Number of consumer units (in thousands) > Household textiles,Household textiles,Number of consumer units (in thousands),20.98,107,22.4,0.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Housekeeping supplies,Housekeeping supplies,Number of consumer units (in thousands),7.73,573,44.25,1.4,2,Lower_Middle,Housing
+2016,30k_to_40k,Number of consumer units (in thousands) > Housing,Housing,Number of consumer units (in thousands),1.57,14533,227.46,36.2,2,Lower_Middle,Housing
+2016,30k_to_40k,Number of consumer units (in thousands) > Income after taxes,Income after taxes,Number of consumer units (in thousands),0.9,34381,309.55,99.1,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Income before taxes,Income before taxes,Number of consumer units (in thousands),0.77,34703,266.93,,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Interest, dividends, rental income, other property income","Interest, dividends, rental income, other property income",Number of consumer units (in thousands),13.42,547,73.49,1.6,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Jewelry and watches,Jewelry and watches,Number of consumer units (in thousands),47.58,3,1.56,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Laundry and cleaning supplies,Laundry and cleaning supplies,Number of consumer units (in thousands),9.91,148,14.63,0.4,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Life and other personal insurance,Life and other personal insurance,Number of consumer units (in thousands),12.2,225,27.5,0.6,2,Lower_Middle,Insurance
+2016,30k_to_40k,Number of consumer units (in thousands) > Maintenance and repairs,Maintenance and repairs,Number of consumer units (in thousands),5.43,635,34.46,1.6,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Maintenance, repairs, insurance, other expenses","Maintenance, repairs, insurance, other expenses",Number of consumer units (in thousands),7.85,1167,91.57,2.9,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Major appliances,Major appliances,Number of consumer units (in thousands),9.37,224,20.94,0.6,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Males, 2 and over","Males, 2 and over",Number of consumer units (in thousands),23.38,33,7.7,,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Number of consumer units (in thousands),4.92,690,33.96,1.7,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Medical services,Medical services,Number of consumer units (in thousands),9.9,644,63.78,1.6,2,Lower_Middle,Medical_Care
+2016,30k_to_40k,Number of consumer units (in thousands) > Medical supplies,Medical supplies,Number of consumer units (in thousands),13.38,124,16.56,0.3,2,Lower_Middle,Medical_Care
+2016,30k_to_40k,Number of consumer units (in thousands) > Men and boys,Men and boys,Number of consumer units (in thousands),12.19,328,40.03,0.8,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Men, 16 and over","Men, 16 and over",Number of consumer units (in thousands),14.57,250,36.45,0.6,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Miscellaneous,Miscellaneous,Number of consumer units (in thousands),21.5,798,171.6,2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Miscellaneous foods,Miscellaneous foods,Number of consumer units (in thousands),4.3,534,22.96,1.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Miscellaneous household equipment,Miscellaneous household equipment,Number of consumer units (in thousands),9.44,479,45.23,1.2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Money income before taxes,Money income before taxes,Number of consumer units (in thousands),0.77,34703,266.93,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Mortgage interest and charges,Mortgage interest and charges,Number of consumer units (in thousands),5.37,1274,68.36,3.2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Number of consumer units (in thousands),-4.75,-800,38,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Natural gas,Natural gas,Number of consumer units (in thousands),5.2,296,15.41,0.7,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Net change in total assets,Net change in total assets,Number of consumer units (in thousands),37.8,6046,2285.49,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Net change in total assets and liabilities,Net change in total assets and liabilities,Number of consumer units (in thousands),102.86,2277,2342.6,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Net change in total liabilities,Net change in total liabilities,Number of consumer units (in thousands),21.86,3768,823.7,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Nonalcoholic beverages,Nonalcoholic beverages,Number of consumer units (in thousands),5.71,315,18.01,0.8,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other apparel products and services,Other apparel products and services,Number of consumer units (in thousands),10.18,148,15.05,0.4,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other dairy products,Other dairy products,Number of consumer units (in thousands),4.68,201,9.39,0.5,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other entertainment,Other entertainment,Number of consumer units (in thousands),22.76,32,7.24,,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Number of consumer units (in thousands),26.09,210,54.66,0.5,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other food at home,Other food at home,Number of consumer units (in thousands),3.93,1076,42.33,2.7,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other household expenses,Other household expenses,Number of consumer units (in thousands),3.32,706,23.45,1.8,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other household products,Other household products,Number of consumer units (in thousands),9.87,299,29.54,0.7,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other housing,Other housing,Number of consumer units (in thousands),29.27,95,27.85,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other income,Other income,Number of consumer units (in thousands),23.71,361,85.5,1,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other lodging,Other lodging,Number of consumer units (in thousands),12.07,364,43.99,0.9,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other meats,Other meats,Number of consumer units (in thousands),6.56,88,5.79,0.2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other money receipts,Other money receipts,Number of consumer units (in thousands),42.7,1027,438.71,,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other taxes,Other taxes,Number of consumer units (in thousands),57.37,153,87.53,0.4,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other vehicle expenses,Other vehicle expenses,Number of consumer units (in thousands),5.87,1925,112.89,4.8,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Other vehicles,Other vehicles,Number of consumer units (in thousands),47.14,45,21.03,0.1,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Owned dwellings,Owned dwellings,Number of consumer units (in thousands),3.47,3799,131.92,9.5,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Pensions and Social Security,Pensions and Social Security,Number of consumer units (in thousands),3.46,1997,69,5,2,Lower_Middle,Insurance
+2016,30k_to_40k,Number of consumer units (in thousands) > Personal care products and services,Personal care products and services,Number of consumer units (in thousands),4.85,554,26.84,1.4,2,Lower_Middle,Personal_Care
+2016,30k_to_40k,Number of consumer units (in thousands) > Personal insurance and pensions,Personal insurance and pensions,Number of consumer units (in thousands),3.52,2222,78.11,5.5,2,Lower_Middle,Insurance
+2016,30k_to_40k,Number of consumer units (in thousands) > Personal services,Personal services,Number of consumer units (in thousands),30.95,145,44.88,0.4,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Personal taxes (contains some imputed values),Personal taxes (contains some imputed values),Number of consumer units (in thousands),47.24,322,151.96,0.9,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Pets,Pets,Number of consumer units (in thousands),14.55,381,55.47,0.9,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Number of consumer units (in thousands),14.53,511,74.29,1.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Pork,Pork,Number of consumer units (in thousands),7.87,143,11.27,0.4,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Postage and stationery,Postage and stationery,Number of consumer units (in thousands),15.85,126,19.93,0.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Poultry,Poultry,Number of consumer units (in thousands),8.71,130,11.36,0.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Processed fruits,Processed fruits,Number of consumer units (in thousands),7.25,80,5.78,0.2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Processed vegetables,Processed vegetables,Number of consumer units (in thousands),6.16,99,6.12,0.2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Property taxes,Property taxes,Number of consumer units (in thousands),3.86,1358,52.46,3.4,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Public and other transportation,Public and other transportation,Number of consumer units (in thousands),5.17,306,15.78,0.8,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Number of consumer units (in thousands),9.72,596,57.87,1.7,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Reading,Reading,Number of consumer units (in thousands),24.97,94,23.35,0.2,2,Lower_Middle,Recreation
+2016,30k_to_40k,Number of consumer units (in thousands) > Rented dwellings,Rented dwellings,Number of consumer units (in thousands),3.66,4162,152.51,10.4,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Number of consumer units (in thousands),4.71,321,15.12,0.8,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Self-employment income,Self-employment income,Number of consumer units (in thousands),17.32,1100,190.56,3.2,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Shelter,Shelter,Number of consumer units (in thousands),2.09,8326,174.41,20.7,2,Lower_Middle,Housing
+2016,30k_to_40k,Number of consumer units (in thousands) > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Number of consumer units (in thousands),38.99,9,3.6,,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Small appliances, miscellaneous housewares","Small appliances, miscellaneous housewares",Number of consumer units (in thousands),14.64,77,11.3,0.2,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Social Security, private and government retirement","Social Security, private and government retirement",Number of consumer units (in thousands),3.79,11905,451.2,34.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > State and local income taxes,State and local income taxes,Number of consumer units (in thousands),11.7,265,30.98,0.8,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Sugar and other sweets,Sugar and other sweets,Number of consumer units (in thousands),7.98,106,8.44,0.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Telephone services,Telephone services,Number of consumer units (in thousands),2.05,1234,25.26,3.1,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Number of consumer units (in thousands),7.79,356,27.69,0.9,2,Lower_Middle,Tobacco
+2016,30k_to_40k,"Number of consumer units (in thousands) > Toys, games, arts and crafts, and tricycles","Toys, games, arts and crafts, and tricycles",Number of consumer units (in thousands),34.69,51,17.59,,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Number of consumer units (in thousands),24.78,130,32.22,0.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Transportation,Transportation,Number of consumer units (in thousands),6.97,6850,477.11,17.1,2,Lower_Middle,Transportation
+2016,30k_to_40k,"Number of consumer units (in thousands) > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Number of consumer units (in thousands),17.4,507,88.15,1.5,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Utilities, fuels, and public services","Utilities, fuels, and public services",Number of consumer units (in thousands),1.57,3526,55.37,8.8,2,Lower_Middle,Energy
+2016,30k_to_40k,Number of consumer units (in thousands) > Vehicle finance charges,Vehicle finance charges,Number of consumer units (in thousands),6.28,160,10.05,0.4,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Vehicle insurance,Vehicle insurance,Number of consumer units (in thousands),12.34,704,86.82,1.8,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Number of consumer units (in thousands),14.31,3032,433.91,7.6,2,Lower_Middle,Transportation
+2016,30k_to_40k,"Number of consumer units (in thousands) > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Number of consumer units (in thousands),8.85,426,37.71,1.1,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Wages and salaries,Wages and salaries,Number of consumer units (in thousands),2.58,19688,507.49,56.7,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Water and other public services,Water and other public services,Number of consumer units (in thousands),4.2,505,21.22,1.3,2,Lower_Middle,Other
+2016,30k_to_40k,Number of consumer units (in thousands) > Women and girls,Women and girls,Number of consumer units (in thousands),12.55,471,59.15,1.2,2,Lower_Middle,Other
+2016,30k_to_40k,"Number of consumer units (in thousands) > Women, 16 and over","Women, 16 and over",Number of consumer units (in thousands),13.46,409,55.05,1,2,Lower_Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Alcoholic beverages,Alcoholic beverages,Number of consumer units (in thousands),13.81,320,44.22,0.7,2,Middle,Alcohol
+2016,40k_to_50k,Number of consumer units (in thousands) > All other apparel products and services,All other apparel products and services,Number of consumer units (in thousands),35.37,51,18.1,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > All other gifts,All other gifts,Number of consumer units (in thousands),35.38,48,17.15,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Apparel and services,Apparel and services,Number of consumer units (in thousands),6.5,1414,91.93,3.2,2,Middle,Apparel
+2016,40k_to_50k,Number of consumer units (in thousands) > Appliances and miscellaneous housewares,Appliances and miscellaneous housewares,Number of consumer units (in thousands),36.66,35,12.9,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Audio and visual equipment and services,Audio and visual equipment and services,Number of consumer units (in thousands),3.36,984,33.05,2.2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Average annual expenditures,Average annual expenditures,Number of consumer units (in thousands),1.78,44150,785.1,,2,Middle,Total
+2016,40k_to_50k,Number of consumer units (in thousands) > Bakery products,Bakery products,Number of consumer units (in thousands),7.25,343,24.85,0.8,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Beef,Beef,Number of consumer units (in thousands),9.35,221,20.7,0.5,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Boys, 2 to 15","Boys, 2 to 15",Number of consumer units (in thousands),22.91,105,23.97,0.2,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Cars and trucks, new","Cars and trucks, new",Number of consumer units (in thousands),21.21,1260,267.35,2.9,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Cars and trucks, used","Cars and trucks, used",Number of consumer units (in thousands),18.34,1817,333.27,4.1,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Cash contributions,Cash contributions,Number of consumer units (in thousands),8.61,1251,107.71,2.8,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Cellular phone service,Cellular phone service,Number of consumer units (in thousands),2.32,1038,24.12,2.4,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Cereals and bakery products,Cereals and bakery products,Number of consumer units (in thousands),5.62,521,29.31,1.2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Cereals and cereal products,Cereals and cereal products,Number of consumer units (in thousands),6.87,178,12.23,0.4,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Children under 2,Children under 2,Number of consumer units (in thousands),25.31,36,9.2,0.1,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Dairy products,Dairy products,Number of consumer units (in thousands),5.54,384,21.29,0.9,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Drugs,Drugs,Number of consumer units (in thousands),5.99,441,26.4,1,2,Middle,Medical_Care
+2016,40k_to_50k,Number of consumer units (in thousands) > Education,Education,Number of consumer units (in thousands),16.11,484,77.87,1.1,2,Middle,Education
+2016,40k_to_50k,Number of consumer units (in thousands) > Eggs,Eggs,Number of consumer units (in thousands),6.5,49,3.16,0.1,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Electricity,Electricity,Number of consumer units (in thousands),2.03,1424,28.98,3.2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Entertainment,Entertainment,Number of consumer units (in thousands),4.37,1978,86.41,4.5,2,Middle,Recreation
+2016,40k_to_50k,Number of consumer units (in thousands) > Estimated market value of owned home,Estimated market value of owned home,Number of consumer units (in thousands),4.2,115376,4840.25,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Number of consumer units (in thousands),3.29,720,23.71,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Fats and oils,Fats and oils,Number of consumer units (in thousands),9.26,103,9.55,0.2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Federal income taxes,Federal income taxes,Number of consumer units (in thousands),10.99,912,100.26,2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Fees and admissions,Fees and admissions,Number of consumer units (in thousands),9.06,304,27.52,0.7,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Females, 2 and over","Females, 2 and over",Number of consumer units (in thousands),32.63,83,27.08,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Fish and seafood,Fish and seafood,Number of consumer units (in thousands),7.54,95,7.2,0.2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Floor coverings,Floor coverings,Number of consumer units (in thousands),14.31,13,1.93,a/,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Food,Food,Number of consumer units (in thousands),2.86,6028,172.39,13.7,2,Middle,Food
+2016,40k_to_50k,Number of consumer units (in thousands) > Food at home,Food at home,Number of consumer units (in thousands),3.69,3656,135,8.3,2,Middle,Food_at_Home
+2016,40k_to_50k,Number of consumer units (in thousands) > Food away from home,Food away from home,Number of consumer units (in thousands),5.34,2371,126.52,5.4,2,Middle,Food_Away
+2016,40k_to_50k,Number of consumer units (in thousands) > Food prepared by consumer unit on out-of-town trips,Food prepared by consumer unit on out-of-town trips,Number of consumer units (in thousands),13.47,28,3.76,0.1,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Footwear,Footwear,Number of consumer units (in thousands),11.65,356,41.46,0.8,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Fresh fruits,Fresh fruits,Number of consumer units (in thousands),6.36,272,17.27,0.6,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Fresh milk and cream,Fresh milk and cream,Number of consumer units (in thousands),6.56,133,8.7,0.3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Fresh vegetables,Fresh vegetables,Number of consumer units (in thousands),5.1,224,11.43,0.5,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Fruits and vegetables,Fruits and vegetables,Number of consumer units (in thousands),5.16,704,36.27,1.6,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Fuel oil and other fuels,Fuel oil and other fuels,Number of consumer units (in thousands),12.05,85,10.22,0.2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Furniture,Furniture,Number of consumer units (in thousands),13.73,335,45.96,0.8,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Gasoline and motor oil,Gasoline and motor oil,Number of consumer units (in thousands),1.64,1822,29.94,4.1,2,Middle,Energy
+2016,40k_to_50k,"Number of consumer units (in thousands) > Gifts of goods and services, total","Gifts of goods and services, total",Number of consumer units (in thousands),15.52,854,132.5,,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Girls, 2 to 15","Girls, 2 to 15",Number of consumer units (in thousands),18.68,106,19.73,0.2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Health insurance,Health insurance,Number of consumer units (in thousands),2.89,2736,79.16,6.2,2,Middle,Medical_Care
+2016,40k_to_50k,Number of consumer units (in thousands) > Healthcare,Healthcare,Number of consumer units (in thousands),3.34,3931,131.22,8.9,2,Middle,Medical_Care
+2016,40k_to_50k,Number of consumer units (in thousands) > Household furnishings and equipment,Household furnishings and equipment,Number of consumer units (in thousands),5.74,1402,80.45,3.2,2,Middle,Housing
+2016,40k_to_50k,Number of consumer units (in thousands) > Household operations,Household operations,Number of consumer units (in thousands),6.02,914,55.04,2.1,2,Middle,Housing
+2016,40k_to_50k,Number of consumer units (in thousands) > Household textiles,Household textiles,Number of consumer units (in thousands),22.92,85,19.45,0.2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Housekeeping supplies,Housekeeping supplies,Number of consumer units (in thousands),8.83,597,52.71,1.4,2,Middle,Housing
+2016,40k_to_50k,Number of consumer units (in thousands) > Housing,Housing,Number of consumer units (in thousands),1.59,15575,248.16,35.3,2,Middle,Housing
+2016,40k_to_50k,Number of consumer units (in thousands) > Income after taxes,Income after taxes,Number of consumer units (in thousands),1.04,43047,446.84,96.5,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Income before taxes,Income before taxes,Number of consumer units (in thousands),0.96,44589,426.16,,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Interest, dividends, rental income, other property income","Interest, dividends, rental income, other property income",Number of consumer units (in thousands),18.6,782,145.47,1.8,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Jewelry and watches,Jewelry and watches,Number of consumer units (in thousands),38.93,11,4.42,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Laundry and cleaning supplies,Laundry and cleaning supplies,Number of consumer units (in thousands),8.48,132,11.17,0.3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Life and other personal insurance,Life and other personal insurance,Number of consumer units (in thousands),13.3,209,27.84,0.5,2,Middle,Insurance
+2016,40k_to_50k,Number of consumer units (in thousands) > Maintenance and repairs,Maintenance and repairs,Number of consumer units (in thousands),6.54,724,47.38,1.6,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Maintenance, repairs, insurance, other expenses","Maintenance, repairs, insurance, other expenses",Number of consumer units (in thousands),10.77,1135,122.16,2.6,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Major appliances,Major appliances,Number of consumer units (in thousands),11.31,240,27.1,0.5,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Males, 2 and over","Males, 2 and over",Number of consumer units (in thousands),31.08,55,17.19,,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Number of consumer units (in thousands),4.85,773,37.49,1.8,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Medical services,Medical services,Number of consumer units (in thousands),12.07,656,79.16,1.5,2,Middle,Medical_Care
+2016,40k_to_50k,Number of consumer units (in thousands) > Medical supplies,Medical supplies,Number of consumer units (in thousands),8.57,99,8.5,0.2,2,Middle,Medical_Care
+2016,40k_to_50k,Number of consumer units (in thousands) > Men and boys,Men and boys,Number of consumer units (in thousands),13.18,313,41.28,0.7,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Men, 16 and over","Men, 16 and over",Number of consumer units (in thousands),15.31,209,31.96,0.5,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Miscellaneous,Miscellaneous,Number of consumer units (in thousands),22.16,1016,225.24,2.3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Miscellaneous foods,Miscellaneous foods,Number of consumer units (in thousands),5.12,655,33.53,1.5,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Miscellaneous household equipment,Miscellaneous household equipment,Number of consumer units (in thousands),9.19,627,57.61,1.4,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Money income before taxes,Money income before taxes,Number of consumer units (in thousands),0.96,44589,426.16,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Mortgage interest and charges,Mortgage interest and charges,Number of consumer units (in thousands),7.03,1554,109.28,3.5,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Number of consumer units (in thousands),-49.91,-1837,916.71,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Natural gas,Natural gas,Number of consumer units (in thousands),4.71,313,14.74,0.7,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Net change in total assets,Net change in total assets,Number of consumer units (in thousands),25.35,10814,2740.78,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Net change in total assets and liabilities,Net change in total assets and liabilities,Number of consumer units (in thousands),45.26,6163,2789.65,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Net change in total liabilities,Net change in total liabilities,Number of consumer units (in thousands),32.97,4650,1533.21,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Nonalcoholic beverages,Nonalcoholic beverages,Number of consumer units (in thousands),5.25,349,18.29,0.8,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other apparel products and services,Other apparel products and services,Number of consumer units (in thousands),9.79,156,15.23,0.4,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other dairy products,Other dairy products,Number of consumer units (in thousands),6.17,251,15.51,0.6,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other entertainment,Other entertainment,Number of consumer units (in thousands),41.54,53,22.14,,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Number of consumer units (in thousands),19.66,179,35.1,0.4,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other food at home,Other food at home,Number of consumer units (in thousands),3.95,1274,50.37,2.9,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other household expenses,Other household expenses,Number of consumer units (in thousands),4.4,708,31.17,1.6,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other household products,Other household products,Number of consumer units (in thousands),7.25,324,23.49,0.7,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other housing,Other housing,Number of consumer units (in thousands),27.11,100,27.07,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other income,Other income,Number of consumer units (in thousands),21.02,225,47.25,0.5,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other lodging,Other lodging,Number of consumer units (in thousands),9.34,272,25.39,0.6,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other meats,Other meats,Number of consumer units (in thousands),7.95,103,8.22,0.2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other money receipts,Other money receipts,Number of consumer units (in thousands),42.62,623,265.63,,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other taxes,Other taxes,Number of consumer units (in thousands),25.27,31,7.92,0.1,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other vehicle expenses,Other vehicle expenses,Number of consumer units (in thousands),5.65,2484,140.31,5.6,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Other vehicles,Other vehicles,Number of consumer units (in thousands),73.91,23,16.94,0.1,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Owned dwellings,Owned dwellings,Number of consumer units (in thousands),4.79,4003,191.79,9.1,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Pensions and Social Security,Pensions and Social Security,Number of consumer units (in thousands),3.17,3191,101.27,7.2,2,Middle,Insurance
+2016,40k_to_50k,Number of consumer units (in thousands) > Personal care products and services,Personal care products and services,Number of consumer units (in thousands),4.42,533,23.56,1.2,2,Middle,Personal_Care
+2016,40k_to_50k,Number of consumer units (in thousands) > Personal insurance and pensions,Personal insurance and pensions,Number of consumer units (in thousands),3.09,3400,104.94,7.7,2,Middle,Insurance
+2016,40k_to_50k,Number of consumer units (in thousands) > Personal services,Personal services,Number of consumer units (in thousands),25.14,206,51.67,0.5,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Personal taxes (contains some imputed values),Personal taxes (contains some imputed values),Number of consumer units (in thousands),8.36,1541,128.84,3.5,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Pets,Pets,Number of consumer units (in thousands),12.42,367,45.63,0.8,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Number of consumer units (in thousands),11.67,512,59.77,1.2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Pork,Pork,Number of consumer units (in thousands),7.23,151,10.89,0.3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Postage and stationery,Postage and stationery,Number of consumer units (in thousands),27.81,142,39.36,0.3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Poultry,Poultry,Number of consumer units (in thousands),7.75,154,11.9,0.3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Processed fruits,Processed fruits,Number of consumer units (in thousands),8.59,96,8.24,0.2,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Processed vegetables,Processed vegetables,Number of consumer units (in thousands),8.43,112,9.42,0.3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Property taxes,Property taxes,Number of consumer units (in thousands),3.68,1314,48.34,3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Public and other transportation,Public and other transportation,Number of consumer units (in thousands),10.67,337,35.94,0.8,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Number of consumer units (in thousands),10.79,465,50.19,1,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Reading,Reading,Number of consumer units (in thousands),13.94,105,14.64,0.2,2,Middle,Recreation
+2016,40k_to_50k,Number of consumer units (in thousands) > Rented dwellings,Rented dwellings,Number of consumer units (in thousands),2.95,4759,140.57,10.8,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Number of consumer units (in thousands),4.02,275,11.03,0.6,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Self-employment income,Self-employment income,Number of consumer units (in thousands),16.61,1518,252.08,3.4,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Shelter,Shelter,Number of consumer units (in thousands),2.13,9033,192.79,20.5,2,Middle,Housing
+2016,40k_to_50k,Number of consumer units (in thousands) > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Number of consumer units (in thousands),47,21,9.81,,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Small appliances, miscellaneous housewares","Small appliances, miscellaneous housewares",Number of consumer units (in thousands),14.63,102,14.96,0.2,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Social Security, private and government retirement","Social Security, private and government retirement",Number of consumer units (in thousands),4.81,9566,460.51,21.5,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > State and local income taxes,State and local income taxes,Number of consumer units (in thousands),7.02,598,41.98,1.3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Sugar and other sweets,Sugar and other sweets,Number of consumer units (in thousands),12.45,140,17.41,0.3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Telephone services,Telephone services,Number of consumer units (in thousands),1.79,1313,23.47,3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Number of consumer units (in thousands),6.69,371,24.84,0.8,2,Middle,Tobacco
+2016,40k_to_50k,"Number of consumer units (in thousands) > Toys, games, arts and crafts, and tricycles","Toys, games, arts and crafts, and tricycles",Number of consumer units (in thousands),38.6,40,15.51,,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Number of consumer units (in thousands),21.24,145,30.73,0.3,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Transportation,Transportation,Number of consumer units (in thousands),6.15,7744,476.12,17.5,2,Middle,Transportation
+2016,40k_to_50k,"Number of consumer units (in thousands) > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Number of consumer units (in thousands),22.29,475,105.83,1.1,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Utilities, fuels, and public services","Utilities, fuels, and public services",Number of consumer units (in thousands),1.61,3629,58.52,8.2,2,Middle,Energy
+2016,40k_to_50k,Number of consumer units (in thousands) > Vehicle finance charges,Vehicle finance charges,Number of consumer units (in thousands),4.27,176,7.53,0.4,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Vehicle insurance,Vehicle insurance,Number of consumer units (in thousands),10.52,1137,119.56,2.6,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Number of consumer units (in thousands),15.08,3100,467.39,7,2,Middle,Transportation
+2016,40k_to_50k,"Number of consumer units (in thousands) > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Number of consumer units (in thousands),9.34,447,41.74,1,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Wages and salaries,Wages and salaries,Number of consumer units (in thousands),1.9,31558,598.63,70.8,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Water and other public services,Water and other public services,Number of consumer units (in thousands),4.35,494,21.51,1.1,2,Middle,Other
+2016,40k_to_50k,Number of consumer units (in thousands) > Women and girls,Women and girls,Number of consumer units (in thousands),9.07,553,50.17,1.3,2,Middle,Other
+2016,40k_to_50k,"Number of consumer units (in thousands) > Women, 16 and over","Women, 16 and over",Number of consumer units (in thousands),11.32,447,50.66,1,2,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Alcoholic beverages,Alcoholic beverages,Number of consumer units (in thousands),8.33,420,35.03,0.8,3,Middle,Alcohol
+2016,50k_to_70k,Number of consumer units (in thousands) > All other apparel products and services,All other apparel products and services,Number of consumer units (in thousands),34.36,33,11.47,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > All other gifts,All other gifts,Number of consumer units (in thousands),26.94,77,20.87,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Apparel and services,Apparel and services,Number of consumer units (in thousands),7.36,1622,119.38,3.1,3,Middle,Apparel
+2016,50k_to_70k,Number of consumer units (in thousands) > Appliances and miscellaneous housewares,Appliances and miscellaneous housewares,Number of consumer units (in thousands),36.35,12,4.46,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Audio and visual equipment and services,Audio and visual equipment and services,Number of consumer units (in thousands),2.14,1096,23.48,2.1,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Average annual expenditures,Average annual expenditures,Number of consumer units (in thousands),1.3,52088,679.56,,3,Middle,Total
+2016,50k_to_70k,Number of consumer units (in thousands) > Bakery products,Bakery products,Number of consumer units (in thousands),5.2,345,17.95,0.7,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Beef,Beef,Number of consumer units (in thousands),7.59,227,17.26,0.4,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Boys, 2 to 15","Boys, 2 to 15",Number of consumer units (in thousands),11.13,83,9.27,0.2,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Cars and trucks, new","Cars and trucks, new",Number of consumer units (in thousands),17.48,1332,232.7,2.6,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Cars and trucks, used","Cars and trucks, used",Number of consumer units (in thousands),12.99,2342,304.15,4.5,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Cash contributions,Cash contributions,Number of consumer units (in thousands),5.58,1428,79.64,2.7,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Cellular phone service,Cellular phone service,Number of consumer units (in thousands),1.99,1255,24.99,2.4,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Cereals and bakery products,Cereals and bakery products,Number of consumer units (in thousands),5.35,524,28.02,1,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Cereals and cereal products,Cereals and cereal products,Number of consumer units (in thousands),10.46,179,18.72,0.3,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Children under 2,Children under 2,Number of consumer units (in thousands),22.51,72,16.13,0.1,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Dairy products,Dairy products,Number of consumer units (in thousands),4.67,393,18.35,0.8,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Drugs,Drugs,Number of consumer units (in thousands),7.09,464,32.9,0.9,3,Middle,Medical_Care
+2016,50k_to_70k,Number of consumer units (in thousands) > Education,Education,Number of consumer units (in thousands),15.54,739,114.88,1.4,3,Middle,Education
+2016,50k_to_70k,Number of consumer units (in thousands) > Eggs,Eggs,Number of consumer units (in thousands),5.09,52,2.65,0.1,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Electricity,Electricity,Number of consumer units (in thousands),1.92,1459,28.04,2.8,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Entertainment,Entertainment,Number of consumer units (in thousands),5.42,2756,149.36,5.3,3,Middle,Recreation
+2016,50k_to_70k,Number of consumer units (in thousands) > Estimated market value of owned home,Estimated market value of owned home,Number of consumer units (in thousands),5.25,144410,7574.78,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Number of consumer units (in thousands),2.98,878,26.15,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Fats and oils,Fats and oils,Number of consumer units (in thousands),7.21,108,7.8,0.2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Federal income taxes,Federal income taxes,Number of consumer units (in thousands),2.41,3337,80.46,5.6,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Fees and admissions,Fees and admissions,Number of consumer units (in thousands),7.34,460,33.77,0.9,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Females, 2 and over","Females, 2 and over",Number of consumer units (in thousands),28.9,45,12.99,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Fish and seafood,Fish and seafood,Number of consumer units (in thousands),8.99,124,11.14,0.2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Floor coverings,Floor coverings,Number of consumer units (in thousands),21.31,19,4,a/,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Food,Food,Number of consumer units (in thousands),3.42,6739,230.39,12.9,3,Middle,Food
+2016,50k_to_70k,Number of consumer units (in thousands) > Food at home,Food at home,Number of consumer units (in thousands),4.23,3893,164.84,7.5,3,Middle,Food_at_Home
+2016,50k_to_70k,Number of consumer units (in thousands) > Food away from home,Food away from home,Number of consumer units (in thousands),3.94,2847,112.09,5.5,3,Middle,Food_Away
+2016,50k_to_70k,Number of consumer units (in thousands) > Food prepared by consumer unit on out-of-town trips,Food prepared by consumer unit on out-of-town trips,Number of consumer units (in thousands),10.29,49,5.07,0.1,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Footwear,Footwear,Number of consumer units (in thousands),11.67,324,37.74,0.6,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Fresh fruits,Fresh fruits,Number of consumer units (in thousands),6.6,262,17.32,0.5,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Fresh milk and cream,Fresh milk and cream,Number of consumer units (in thousands),5.46,137,7.47,0.3,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Fresh vegetables,Fresh vegetables,Number of consumer units (in thousands),4.89,237,11.56,0.5,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Fruits and vegetables,Fruits and vegetables,Number of consumer units (in thousands),4.86,738,35.87,1.4,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Fuel oil and other fuels,Fuel oil and other fuels,Number of consumer units (in thousands),13.26,83,11.01,0.2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Furniture,Furniture,Number of consumer units (in thousands),9.04,333,30.09,0.6,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Gasoline and motor oil,Gasoline and motor oil,Number of consumer units (in thousands),2.03,2069,41.95,4,3,Middle,Energy
+2016,50k_to_70k,"Number of consumer units (in thousands) > Gifts of goods and services, total","Gifts of goods and services, total",Number of consumer units (in thousands),11.75,814,95.59,,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Girls, 2 to 15","Girls, 2 to 15",Number of consumer units (in thousands),11.84,69,8.18,0.1,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Health insurance,Health insurance,Number of consumer units (in thousands),2.34,3171,74.31,6.1,3,Middle,Medical_Care
+2016,50k_to_70k,Number of consumer units (in thousands) > Healthcare,Healthcare,Number of consumer units (in thousands),2.55,4498,114.56,8.6,3,Middle,Medical_Care
+2016,50k_to_70k,Number of consumer units (in thousands) > Household furnishings and equipment,Household furnishings and equipment,Number of consumer units (in thousands),6.38,1628,103.94,3.1,3,Middle,Housing
+2016,50k_to_70k,Number of consumer units (in thousands) > Household operations,Household operations,Number of consumer units (in thousands),4.53,1090,49.4,2.1,3,Middle,Housing
+2016,50k_to_70k,Number of consumer units (in thousands) > Household textiles,Household textiles,Number of consumer units (in thousands),14.86,92,13.65,0.2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Housekeeping supplies,Housekeeping supplies,Number of consumer units (in thousands),6.98,620,43.24,1.2,3,Middle,Housing
+2016,50k_to_70k,Number of consumer units (in thousands) > Housing,Housing,Number of consumer units (in thousands),1.33,17331,231.29,33.3,3,Middle,Housing
+2016,50k_to_70k,Number of consumer units (in thousands) > Income after taxes,Income after taxes,Number of consumer units (in thousands),0.76,54782,416.68,92.3,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Income before taxes,Income before taxes,Number of consumer units (in thousands),0.67,59369,399.92,,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Interest, dividends, rental income, other property income","Interest, dividends, rental income, other property income",Number of consumer units (in thousands),14.03,1027,144.14,1.7,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Jewelry and watches,Jewelry and watches,Number of consumer units (in thousands),58.73,21,12.57,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Laundry and cleaning supplies,Laundry and cleaning supplies,Number of consumer units (in thousands),7.87,155,12.17,0.3,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Life and other personal insurance,Life and other personal insurance,Number of consumer units (in thousands),8.24,260,21.45,0.5,3,Middle,Insurance
+2016,50k_to_70k,Number of consumer units (in thousands) > Maintenance and repairs,Maintenance and repairs,Number of consumer units (in thousands),5.17,910,47.1,1.7,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Maintenance, repairs, insurance, other expenses","Maintenance, repairs, insurance, other expenses",Number of consumer units (in thousands),6.04,1228,74.17,2.4,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Major appliances,Major appliances,Number of consumer units (in thousands),7.13,280,19.95,0.5,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Males, 2 and over","Males, 2 and over",Number of consumer units (in thousands),24.18,57,13.7,,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Number of consumer units (in thousands),5.42,840,45.52,1.6,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Medical services,Medical services,Number of consumer units (in thousands),7.84,726,56.95,1.4,3,Middle,Medical_Care
+2016,50k_to_70k,Number of consumer units (in thousands) > Medical supplies,Medical supplies,Number of consumer units (in thousands),10.42,137,14.29,0.3,3,Middle,Medical_Care
+2016,50k_to_70k,Number of consumer units (in thousands) > Men and boys,Men and boys,Number of consumer units (in thousands),10.05,401,40.34,0.8,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Men, 16 and over","Men, 16 and over",Number of consumer units (in thousands),12.21,318,38.82,0.6,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Miscellaneous,Miscellaneous,Number of consumer units (in thousands),15.29,994,152.01,1.9,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Miscellaneous foods,Miscellaneous foods,Number of consumer units (in thousands),4.86,727,35.32,1.4,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Miscellaneous household equipment,Miscellaneous household equipment,Number of consumer units (in thousands),11.19,778,86.99,1.5,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Money income before taxes,Money income before taxes,Number of consumer units (in thousands),0.67,59369,399.92,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Mortgage interest and charges,Mortgage interest and charges,Number of consumer units (in thousands),4.08,2451,99.93,4.7,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Number of consumer units (in thousands),-5.05,-1472,74.26,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Natural gas,Natural gas,Number of consumer units (in thousands),4.75,339,16.11,0.7,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Net change in total assets,Net change in total assets,Number of consumer units (in thousands),28.26,9785,2764.95,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Net change in total assets and liabilities,Net change in total assets and liabilities,Number of consumer units (in thousands),77.51,4133,3203.4,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Net change in total liabilities,Net change in total liabilities,Number of consumer units (in thousands),29.01,5652,1639.43,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Nonalcoholic beverages,Nonalcoholic beverages,Number of consumer units (in thousands),5.08,373,18.98,0.7,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other apparel products and services,Other apparel products and services,Number of consumer units (in thousands),12.96,235,30.43,0.5,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other dairy products,Other dairy products,Number of consumer units (in thousands),4.95,256,12.66,0.5,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other entertainment,Other entertainment,Number of consumer units (in thousands),24.96,31,7.77,,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Number of consumer units (in thousands),25.56,470,120.11,0.9,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other food at home,Other food at home,Number of consumer units (in thousands),4.43,1398,61.93,2.7,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other household expenses,Other household expenses,Number of consumer units (in thousands),4.87,820,39.94,1.6,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other household products,Other household products,Number of consumer units (in thousands),8.59,342,29.34,0.7,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other housing,Other housing,Number of consumer units (in thousands),19.74,80,15.78,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other income,Other income,Number of consumer units (in thousands),14.85,245,36.42,0.4,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other lodging,Other lodging,Number of consumer units (in thousands),8.82,494,43.57,0.9,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other meats,Other meats,Number of consumer units (in thousands),7.31,118,8.61,0.2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other money receipts,Other money receipts,Number of consumer units (in thousands),21.68,783,169.83,,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other taxes,Other taxes,Number of consumer units (in thousands),36.11,48,17.33,0.1,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other vehicle expenses,Other vehicle expenses,Number of consumer units (in thousands),6.05,2941,177.84,5.6,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Other vehicles,Other vehicles,Number of consumer units (in thousands),40.51,36,14.74,0.1,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Owned dwellings,Owned dwellings,Number of consumer units (in thousands),3.07,5336,163.67,10.2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Pensions and Social Security,Pensions and Social Security,Number of consumer units (in thousands),3.87,5047,195.22,9.7,3,Middle,Insurance
+2016,50k_to_70k,Number of consumer units (in thousands) > Personal care products and services,Personal care products and services,Number of consumer units (in thousands),4.98,613,30.53,1.2,3,Middle,Personal_Care
+2016,50k_to_70k,Number of consumer units (in thousands) > Personal insurance and pensions,Personal insurance and pensions,Number of consumer units (in thousands),3.78,5307,200.73,10.2,3,Middle,Insurance
+2016,50k_to_70k,Number of consumer units (in thousands) > Personal services,Personal services,Number of consumer units (in thousands),12.94,269,34.87,0.5,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Personal taxes (contains some imputed values),Personal taxes (contains some imputed values),Number of consumer units (in thousands),2.52,4588,115.67,7.7,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Pets,Pets,Number of consumer units (in thousands),17.45,600,104.73,1.2,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Number of consumer units (in thousands),14.82,730,108.1,1.4,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Pork,Pork,Number of consumer units (in thousands),7.42,170,12.6,0.3,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Postage and stationery,Postage and stationery,Number of consumer units (in thousands),14.71,124,18.17,0.2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Poultry,Poultry,Number of consumer units (in thousands),7.26,149,10.84,0.3,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Processed fruits,Processed fruits,Number of consumer units (in thousands),5.53,108,5.99,0.2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Processed vegetables,Processed vegetables,Number of consumer units (in thousands),6.68,130,8.71,0.3,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Property taxes,Property taxes,Number of consumer units (in thousands),3.92,1657,64.91,3.2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Public and other transportation,Public and other transportation,Number of consumer units (in thousands),6.89,452,31.16,0.9,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Number of consumer units (in thousands),12.58,297,37.35,0.5,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Reading,Reading,Number of consumer units (in thousands),9.26,100,9.25,0.2,3,Middle,Recreation
+2016,50k_to_70k,Number of consumer units (in thousands) > Rented dwellings,Rented dwellings,Number of consumer units (in thousands),4,4150,166.04,8,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Number of consumer units (in thousands),4.75,288,13.69,0.6,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Self-employment income,Self-employment income,Number of consumer units (in thousands),14.86,2486,369.35,4.2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Shelter,Shelter,Number of consumer units (in thousands),1.79,9979,178.58,19.2,3,Middle,Housing
+2016,50k_to_70k,Number of consumer units (in thousands) > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Number of consumer units (in thousands),42.35,8,3.26,,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Small appliances, miscellaneous housewares","Small appliances, miscellaneous housewares",Number of consumer units (in thousands),11.83,128,15.13,0.2,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Social Security, private and government retirement","Social Security, private and government retirement",Number of consumer units (in thousands),5.19,7933,411.52,13.4,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > State and local income taxes,State and local income taxes,Number of consumer units (in thousands),4.48,1203,53.88,2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Sugar and other sweets,Sugar and other sweets,Number of consumer units (in thousands),7.8,140,10.93,0.3,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Telephone services,Telephone services,Number of consumer units (in thousands),1.59,1543,24.55,3,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Number of consumer units (in thousands),5.93,368,21.84,0.7,3,Middle,Tobacco
+2016,50k_to_70k,"Number of consumer units (in thousands) > Toys, games, arts and crafts, and tricycles","Toys, games, arts and crafts, and tricycles",Number of consumer units (in thousands),24.67,29,7.13,,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Number of consumer units (in thousands),15.64,129,20.21,0.2,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Transportation,Transportation,Number of consumer units (in thousands),4.86,9173,445.53,17.6,3,Middle,Transportation
+2016,50k_to_70k,"Number of consumer units (in thousands) > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Number of consumer units (in thousands),16.71,475,79.42,0.8,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Utilities, fuels, and public services","Utilities, fuels, and public services",Number of consumer units (in thousands),1.46,4013,58.68,7.7,3,Middle,Energy
+2016,50k_to_70k,Number of consumer units (in thousands) > Vehicle finance charges,Vehicle finance charges,Number of consumer units (in thousands),4.53,260,11.79,0.5,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Vehicle insurance,Vehicle insurance,Number of consumer units (in thousands),13.52,1193,161.37,2.3,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Number of consumer units (in thousands),10.54,3710,391.02,7.1,3,Middle,Transportation
+2016,50k_to_70k,"Number of consumer units (in thousands) > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Number of consumer units (in thousands),5.92,577,34.19,1.1,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Wages and salaries,Wages and salaries,Number of consumer units (in thousands),1.28,46906,601.49,79,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Water and other public services,Water and other public services,Number of consumer units (in thousands),2.7,590,15.9,1.1,3,Middle,Other
+2016,50k_to_70k,Number of consumer units (in thousands) > Women and girls,Women and girls,Number of consumer units (in thousands),12.02,591,70.99,1.1,3,Middle,Other
+2016,50k_to_70k,"Number of consumer units (in thousands) > Women, 16 and over","Women, 16 and over",Number of consumer units (in thousands),13.37,521,69.72,1,3,Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Alcoholic beverages,Alcoholic beverages,Number of consumer units (in thousands),7.21,596,42.95,0.9,4,Upper_Middle,Alcohol
+2016,70k_to_100k,Number of consumer units (in thousands) > All other apparel products and services,All other apparel products and services,Number of consumer units (in thousands),28.23,28,7.96,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > All other gifts,All other gifts,Number of consumer units (in thousands),20.56,107,22,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Apparel and services,Apparel and services,Number of consumer units (in thousands),5.76,2010,115.74,3.1,4,Upper_Middle,Apparel
+2016,70k_to_100k,Number of consumer units (in thousands) > Appliances and miscellaneous housewares,Appliances and miscellaneous housewares,Number of consumer units (in thousands),31.63,17,5.23,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Audio and visual equipment and services,Audio and visual equipment and services,Number of consumer units (in thousands),2.53,1240,31.4,1.9,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Average annual expenditures,Average annual expenditures,Number of consumer units (in thousands),1.18,65086,769.08,,4,Upper_Middle,Total
+2016,70k_to_100k,Number of consumer units (in thousands) > Bakery products,Bakery products,Number of consumer units (in thousands),4.41,413,18.17,0.6,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Beef,Beef,Number of consumer units (in thousands),6.2,266,16.46,0.4,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Boys, 2 to 15","Boys, 2 to 15",Number of consumer units (in thousands),11.89,121,14.4,0.2,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Cars and trucks, new","Cars and trucks, new",Number of consumer units (in thousands),14.15,2085,295.03,3.2,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Cars and trucks, used","Cars and trucks, used",Number of consumer units (in thousands),12.45,2236,278.32,3.4,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Cash contributions,Cash contributions,Number of consumer units (in thousands),4.67,1801,84.14,2.8,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Cellular phone service,Cellular phone service,Number of consumer units (in thousands),1.76,1462,25.66,2.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Cereals and bakery products,Cereals and bakery products,Number of consumer units (in thousands),3.95,611,24.1,0.9,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Cereals and cereal products,Cereals and cereal products,Number of consumer units (in thousands),4.36,198,8.63,0.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Children under 2,Children under 2,Number of consumer units (in thousands),19.17,94,18,0.1,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Dairy products,Dairy products,Number of consumer units (in thousands),3.93,480,18.85,0.7,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Drugs,Drugs,Number of consumer units (in thousands),6.38,509,32.48,0.8,4,Upper_Middle,Medical_Care
+2016,70k_to_100k,Number of consumer units (in thousands) > Education,Education,Number of consumer units (in thousands),11.2,1012,113.32,1.6,4,Upper_Middle,Education
+2016,70k_to_100k,Number of consumer units (in thousands) > Eggs,Eggs,Number of consumer units (in thousands),5.21,60,3.15,0.1,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Electricity,Electricity,Number of consumer units (in thousands),1.28,1574,20.15,2.4,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Entertainment,Entertainment,Number of consumer units (in thousands),5.69,3451,196.48,5.3,4,Upper_Middle,Recreation
+2016,70k_to_100k,Number of consumer units (in thousands) > Estimated market value of owned home,Estimated market value of owned home,Number of consumer units (in thousands),2.41,177028,4266.43,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Number of consumer units (in thousands),1.7,1064,18.12,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Fats and oils,Fats and oils,Number of consumer units (in thousands),5.26,133,7.02,0.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Federal income taxes,Federal income taxes,Number of consumer units (in thousands),1.17,6677,78.25,8,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Fees and admissions,Fees and admissions,Number of consumer units (in thousands),7.3,725,52.9,1.1,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Females, 2 and over","Females, 2 and over",Number of consumer units (in thousands),20.2,68,13.76,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Fish and seafood,Fish and seafood,Number of consumer units (in thousands),7.71,141,10.87,0.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Floor coverings,Floor coverings,Number of consumer units (in thousands),15.24,17,2.64,a/,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Food,Food,Number of consumer units (in thousands),2.49,8436,210.14,13,4,Upper_Middle,Food
+2016,70k_to_100k,Number of consumer units (in thousands) > Food at home,Food at home,Number of consumer units (in thousands),3.1,4772,147.97,7.3,4,Upper_Middle,Food_at_Home
+2016,70k_to_100k,Number of consumer units (in thousands) > Food away from home,Food away from home,Number of consumer units (in thousands),3.68,3664,134.75,5.6,4,Upper_Middle,Food_Away
+2016,70k_to_100k,Number of consumer units (in thousands) > Food prepared by consumer unit on out-of-town trips,Food prepared by consumer unit on out-of-town trips,Number of consumer units (in thousands),8.55,67,5.73,0.1,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Footwear,Footwear,Number of consumer units (in thousands),8.49,440,37.33,0.7,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Fresh fruits,Fresh fruits,Number of consumer units (in thousands),4.73,332,15.69,0.5,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Fresh milk and cream,Fresh milk and cream,Number of consumer units (in thousands),4.43,159,7.05,0.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Fresh vegetables,Fresh vegetables,Number of consumer units (in thousands),5.05,293,14.79,0.5,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Fruits and vegetables,Fruits and vegetables,Number of consumer units (in thousands),3.96,919,36.36,1.4,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Fuel oil and other fuels,Fuel oil and other fuels,Number of consumer units (in thousands),14.72,84,12.29,0.1,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Furniture,Furniture,Number of consumer units (in thousands),11.2,522,58.53,0.8,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Gasoline and motor oil,Gasoline and motor oil,Number of consumer units (in thousands),1.88,2451,46.15,3.8,4,Upper_Middle,Energy
+2016,70k_to_100k,"Number of consumer units (in thousands) > Gifts of goods and services, total","Gifts of goods and services, total",Number of consumer units (in thousands),8.74,948,82.85,,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Girls, 2 to 15","Girls, 2 to 15",Number of consumer units (in thousands),14.98,132,19.81,0.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Health insurance,Health insurance,Number of consumer units (in thousands),2.85,3804,108.58,5.8,4,Upper_Middle,Medical_Care
+2016,70k_to_100k,Number of consumer units (in thousands) > Healthcare,Healthcare,Number of consumer units (in thousands),2.81,5469,153.78,8.4,4,Upper_Middle,Medical_Care
+2016,70k_to_100k,Number of consumer units (in thousands) > Household furnishings and equipment,Household furnishings and equipment,Number of consumer units (in thousands),5.61,2039,114.5,3.1,4,Upper_Middle,Housing
+2016,70k_to_100k,Number of consumer units (in thousands) > Household operations,Household operations,Number of consumer units (in thousands),4.26,1397,59.5,2.1,4,Upper_Middle,Housing
+2016,70k_to_100k,Number of consumer units (in thousands) > Household textiles,Household textiles,Number of consumer units (in thousands),16.66,124,20.65,0.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Housekeeping supplies,Housekeeping supplies,Number of consumer units (in thousands),5.81,710,41.27,1.1,4,Upper_Middle,Housing
+2016,70k_to_100k,Number of consumer units (in thousands) > Housing,Housing,Number of consumer units (in thousands),1.25,20564,256.44,31.6,4,Upper_Middle,Housing
+2016,70k_to_100k,Number of consumer units (in thousands) > Income after taxes,Income after taxes,Number of consumer units (in thousands),0.5,74744,371.31,89.4,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Income before taxes,Income before taxes,Number of consumer units (in thousands),0.44,83595,367.65,,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Interest, dividends, rental income, other property income","Interest, dividends, rental income, other property income",Number of consumer units (in thousands),12.29,1274,156.57,1.5,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Jewelry and watches,Jewelry and watches,Number of consumer units (in thousands),51.67,12,6.24,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Laundry and cleaning supplies,Laundry and cleaning supplies,Number of consumer units (in thousands),6.49,169,10.98,0.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Life and other personal insurance,Life and other personal insurance,Number of consumer units (in thousands),7.66,319,24.41,0.5,4,Upper_Middle,Insurance
+2016,70k_to_100k,Number of consumer units (in thousands) > Maintenance and repairs,Maintenance and repairs,Number of consumer units (in thousands),4.59,1014,46.52,1.6,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Maintenance, repairs, insurance, other expenses","Maintenance, repairs, insurance, other expenses",Number of consumer units (in thousands),6,1525,91.55,2.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Major appliances,Major appliances,Number of consumer units (in thousands),7.64,292,22.29,0.4,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Males, 2 and over","Males, 2 and over",Number of consumer units (in thousands),23.17,52,12.02,,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Number of consumer units (in thousands),4.09,1012,41.43,1.6,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Medical services,Medical services,Number of consumer units (in thousands),5.91,979,57.89,1.5,4,Upper_Middle,Medical_Care
+2016,70k_to_100k,Number of consumer units (in thousands) > Medical supplies,Medical supplies,Number of consumer units (in thousands),7.79,176,13.75,0.3,4,Upper_Middle,Medical_Care
+2016,70k_to_100k,Number of consumer units (in thousands) > Men and boys,Men and boys,Number of consumer units (in thousands),7.88,443,34.92,0.7,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Men, 16 and over","Men, 16 and over",Number of consumer units (in thousands),9.8,322,31.59,0.5,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Miscellaneous,Miscellaneous,Number of consumer units (in thousands),9.92,1067,105.82,1.6,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Miscellaneous foods,Miscellaneous foods,Number of consumer units (in thousands),2.99,902,26.99,1.4,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Miscellaneous household equipment,Miscellaneous household equipment,Number of consumer units (in thousands),6.53,921,60.13,1.4,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Money income before taxes,Money income before taxes,Number of consumer units (in thousands),0.44,83595,367.65,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Mortgage interest and charges,Mortgage interest and charges,Number of consumer units (in thousands),2.94,3632,106.7,5.6,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Number of consumer units (in thousands),-2.96,-2090,61.8,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Natural gas,Natural gas,Number of consumer units (in thousands),3.67,381,13.96,0.6,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Net change in total assets,Net change in total assets,Number of consumer units (in thousands),17.64,14662,2585.82,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Net change in total assets and liabilities,Net change in total assets and liabilities,Number of consumer units (in thousands),42.02,5442,2286.43,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Net change in total liabilities,Net change in total liabilities,Number of consumer units (in thousands),18,9220,1659.45,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Nonalcoholic beverages,Nonalcoholic beverages,Number of consumer units (in thousands),4.26,479,20.41,0.7,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other apparel products and services,Other apparel products and services,Number of consumer units (in thousands),12.08,223,27,0.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other dairy products,Other dairy products,Number of consumer units (in thousands),4.45,321,14.28,0.5,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other entertainment,Other entertainment,Number of consumer units (in thousands),16.76,58,9.64,,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Number of consumer units (in thousands),15.45,548,84.7,0.8,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other food at home,Other food at home,Number of consumer units (in thousands),2.84,1750,49.7,2.7,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other household expenses,Other household expenses,Number of consumer units (in thousands),3.59,971,34.85,1.5,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other household products,Other household products,Number of consumer units (in thousands),7.08,416,29.42,0.6,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other housing,Other housing,Number of consumer units (in thousands),18.19,94,17.12,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other income,Other income,Number of consumer units (in thousands),16.79,217,36.36,0.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other lodging,Other lodging,Number of consumer units (in thousands),7.18,702,50.39,1.1,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other meats,Other meats,Number of consumer units (in thousands),6.76,133,9,0.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other money receipts,Other money receipts,Number of consumer units (in thousands),31.08,373,115.88,,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other taxes,Other taxes,Number of consumer units (in thousands),19.99,54,10.73,0.1,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other vehicle expenses,Other vehicle expenses,Number of consumer units (in thousands),4.75,3631,172.52,5.6,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Other vehicles,Other vehicles,Number of consumer units (in thousands),37.48,136,51.06,0.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Owned dwellings,Owned dwellings,Number of consumer units (in thousands),2.37,7284,172.49,11.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Pensions and Social Security,Pensions and Social Security,Number of consumer units (in thousands),3.5,7951,278.19,12.2,4,Upper_Middle,Insurance
+2016,70k_to_100k,Number of consumer units (in thousands) > Personal care products and services,Personal care products and services,Number of consumer units (in thousands),4.59,789,36.24,1.2,4,Upper_Middle,Personal_Care
+2016,70k_to_100k,Number of consumer units (in thousands) > Personal insurance and pensions,Personal insurance and pensions,Number of consumer units (in thousands),3.37,8270,278.36,12.7,4,Upper_Middle,Insurance
+2016,70k_to_100k,Number of consumer units (in thousands) > Personal services,Personal services,Number of consumer units (in thousands),9.02,426,38.42,0.7,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Personal taxes (contains some imputed values),Personal taxes (contains some imputed values),Number of consumer units (in thousands),1.49,8851,131.54,10.6,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Pets,Pets,Number of consumer units (in thousands),22.3,757,168.8,1.2,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Number of consumer units (in thousands),18.42,938,172.72,1.4,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Pork,Pork,Number of consumer units (in thousands),6.98,205,14.28,0.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Postage and stationery,Postage and stationery,Number of consumer units (in thousands),12.91,125,16.15,0.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Poultry,Poultry,Number of consumer units (in thousands),6.14,208,12.76,0.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Processed fruits,Processed fruits,Number of consumer units (in thousands),5.58,126,7.02,0.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Processed vegetables,Processed vegetables,Number of consumer units (in thousands),5.21,168,8.75,0.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Property taxes,Property taxes,Number of consumer units (in thousands),3.18,2127,67.59,3.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Public and other transportation,Public and other transportation,Number of consumer units (in thousands),6.34,581,36.81,0.9,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Number of consumer units (in thousands),17.82,265,47.17,0.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Reading,Reading,Number of consumer units (in thousands),11.27,114,12.81,0.2,4,Upper_Middle,Recreation
+2016,70k_to_100k,Number of consumer units (in thousands) > Rented dwellings,Rented dwellings,Number of consumer units (in thousands),4.45,3973,176.61,6.1,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Number of consumer units (in thousands),2.95,295,8.7,0.5,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Self-employment income,Self-employment income,Number of consumer units (in thousands),9.07,3416,309.69,4.1,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Shelter,Shelter,Number of consumer units (in thousands),1.61,11959,192.88,18.4,4,Upper_Middle,Housing
+2016,70k_to_100k,Number of consumer units (in thousands) > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Number of consumer units (in thousands),31.81,9,2.87,,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Small appliances, miscellaneous housewares","Small appliances, miscellaneous housewares",Number of consumer units (in thousands),12.81,163,20.84,0.3,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Social Security, private and government retirement","Social Security, private and government retirement",Number of consumer units (in thousands),4.94,7514,371.24,9,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > State and local income taxes,State and local income taxes,Number of consumer units (in thousands),4.3,2120,91.24,2.5,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Sugar and other sweets,Sugar and other sweets,Number of consumer units (in thousands),5.57,170,9.46,0.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Telephone services,Telephone services,Number of consumer units (in thousands),1.48,1757,26.06,2.7,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Number of consumer units (in thousands),6.73,390,26.26,0.6,4,Upper_Middle,Tobacco
+2016,70k_to_100k,"Number of consumer units (in thousands) > Toys, games, arts and crafts, and tricycles","Toys, games, arts and crafts, and tricycles",Number of consumer units (in thousands),25.74,44,11.4,,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Number of consumer units (in thousands),14.2,181,25.71,0.3,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Transportation,Transportation,Number of consumer units (in thousands),3.57,11120,397.48,17.1,4,Upper_Middle,Transportation
+2016,70k_to_100k,"Number of consumer units (in thousands) > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Number of consumer units (in thousands),13.49,548,73.94,0.7,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Utilities, fuels, and public services","Utilities, fuels, and public services",Number of consumer units (in thousands),1.14,4459,50.65,6.9,4,Upper_Middle,Energy
+2016,70k_to_100k,Number of consumer units (in thousands) > Vehicle finance charges,Vehicle finance charges,Number of consumer units (in thousands),3.6,314,11.28,0.5,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Vehicle insurance,Vehicle insurance,Number of consumer units (in thousands),9.62,1554,149.51,2.4,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Number of consumer units (in thousands),9.02,4458,402,6.8,4,Upper_Middle,Transportation
+2016,70k_to_100k,"Number of consumer units (in thousands) > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Number of consumer units (in thousands),7.91,749,59.24,1.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Wages and salaries,Wages and salaries,Number of consumer units (in thousands),0.72,70363,507.59,84.2,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Water and other public services,Water and other public services,Number of consumer units (in thousands),2.79,664,18.55,1,4,Upper_Middle,Other
+2016,70k_to_100k,Number of consumer units (in thousands) > Women and girls,Women and girls,Number of consumer units (in thousands),8.98,809,72.7,1.2,4,Upper_Middle,Other
+2016,70k_to_100k,"Number of consumer units (in thousands) > Women, 16 and over","Women, 16 and over",Number of consumer units (in thousands),9.9,677,67.04,1,4,Upper_Middle,Other
+2016,Over_200k,Number of consumer units (in thousands) > Alcoholic beverages,Alcoholic beverages,Number of consumer units (in thousands),9.45,1659,156.7,1,5,Very_High,Alcohol
+2016,Over_200k,Number of consumer units (in thousands) > All other apparel products and services,All other apparel products and services,Number of consumer units (in thousands),37.01,130,48.3,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > All other gifts,All other gifts,Number of consumer units (in thousands),20.01,301,60.26,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Apparel and services,Apparel and services,Number of consumer units (in thousands),13.15,5290,695.46,3.3,5,Very_High,Apparel
+2016,Over_200k,Number of consumer units (in thousands) > Appliances and miscellaneous housewares,Appliances and miscellaneous housewares,Number of consumer units (in thousands),40.05,92,36.87,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Audio and visual equipment and services,Audio and visual equipment and services,Number of consumer units (in thousands),13.72,2052,281.46,1.3,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Average annual expenditures,Average annual expenditures,Number of consumer units (in thousands),3.05,158896,4840.99,,5,Very_High,Total
+2016,Over_200k,Number of consumer units (in thousands) > Bakery products,Bakery products,Number of consumer units (in thousands),5.18,618,32.02,0.4,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Beef,Beef,Number of consumer units (in thousands),14.93,466,69.54,0.3,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Boys, 2 to 15","Boys, 2 to 15",Number of consumer units (in thousands),16.88,231,38.99,0.1,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Cars and trucks, new","Cars and trucks, new",Number of consumer units (in thousands),17.91,4518,809.25,2.8,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Cars and trucks, used","Cars and trucks, used",Number of consumer units (in thousands),18.78,2906,545.67,1.8,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Cash contributions,Cash contributions,Number of consumer units (in thousands),31.49,10901,3432.35,6.9,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Cellular phone service,Cellular phone service,Number of consumer units (in thousands),2.97,1861,55.26,1.2,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Cereals and bakery products,Cereals and bakery products,Number of consumer units (in thousands),5.03,892,44.83,0.6,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Cereals and cereal products,Cereals and cereal products,Number of consumer units (in thousands),7.1,274,19.48,0.2,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Children under 2,Children under 2,Number of consumer units (in thousands),35.28,91,31.97,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Dairy products,Dairy products,Number of consumer units (in thousands),5.97,666,39.77,0.4,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Drugs,Drugs,Number of consumer units (in thousands),8.52,738,62.88,0.5,5,Very_High,Medical_Care
+2016,Over_200k,Number of consumer units (in thousands) > Education,Education,Number of consumer units (in thousands),11.02,6743,743.03,4.2,5,Very_High,Education
+2016,Over_200k,Number of consumer units (in thousands) > Eggs,Eggs,Number of consumer units (in thousands),10.22,76,7.76,a/,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Electricity,Electricity,Number of consumer units (in thousands),3.08,2209,68.1,1.4,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Entertainment,Entertainment,Number of consumer units (in thousands),4.78,8262,395.05,5.2,5,Very_High,Recreation
+2016,Over_200k,Number of consumer units (in thousands) > Estimated market value of owned home,Estimated market value of owned home,Number of consumer units (in thousands),4.26,588349,25054.9,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Number of consumer units (in thousands),3.36,2696,90.7,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Fats and oils,Fats and oils,Number of consumer units (in thousands),9.44,183,17.24,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Federal income taxes,Federal income taxes,Number of consumer units (in thousands),10.36,76809,7956,22.3,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Fees and admissions,Fees and admissions,Number of consumer units (in thousands),6.32,3145,198.7,2,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Females, 2 and over","Females, 2 and over",Number of consumer units (in thousands),29.46,231,68.1,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Fish and seafood,Fish and seafood,Number of consumer units (in thousands),11.5,287,32.99,0.2,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Floor coverings,Floor coverings,Number of consumer units (in thousands),34.94,82,28.61,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Food,Food,Number of consumer units (in thousands),3.77,16054,605.38,10.1,5,Very_High,Food
+2016,Over_200k,Number of consumer units (in thousands) > Food at home,Food at home,Number of consumer units (in thousands),4.52,7135,322.18,4.5,5,Very_High,Food_at_Home
+2016,Over_200k,Number of consumer units (in thousands) > Food away from home,Food away from home,Number of consumer units (in thousands),5.39,8919,480.43,5.6,5,Very_High,Food_Away
+2016,Over_200k,Number of consumer units (in thousands) > Food prepared by consumer unit on out-of-town trips,Food prepared by consumer unit on out-of-town trips,Number of consumer units (in thousands),11.9,168,20.02,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Footwear,Footwear,Number of consumer units (in thousands),17.85,879,156.98,0.6,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Fresh fruits,Fresh fruits,Number of consumer units (in thousands),6.01,603,36.22,0.4,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Fresh milk and cream,Fresh milk and cream,Number of consumer units (in thousands),6.07,211,12.82,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Fresh vegetables,Fresh vegetables,Number of consumer units (in thousands),7.27,500,36.39,0.3,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Fruits and vegetables,Fruits and vegetables,Number of consumer units (in thousands),5.78,1504,86.98,0.9,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Fuel oil and other fuels,Fuel oil and other fuels,Number of consumer units (in thousands),13.35,168,22.39,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Furniture,Furniture,Number of consumer units (in thousands),13.87,1400,194.13,0.9,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Gasoline and motor oil,Gasoline and motor oil,Number of consumer units (in thousands),2.35,2920,68.53,1.8,5,Very_High,Energy
+2016,Over_200k,"Number of consumer units (in thousands) > Gifts of goods and services, total","Gifts of goods and services, total",Number of consumer units (in thousands),10.63,5118,544.18,,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Girls, 2 to 15","Girls, 2 to 15",Number of consumer units (in thousands),17.44,238,41.49,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Health insurance,Health insurance,Number of consumer units (in thousands),4.5,6067,273.29,3.8,5,Very_High,Medical_Care
+2016,Over_200k,Number of consumer units (in thousands) > Healthcare,Healthcare,Number of consumer units (in thousands),3.52,9137,321.54,5.8,5,Very_High,Medical_Care
+2016,Over_200k,Number of consumer units (in thousands) > Household furnishings and equipment,Household furnishings and equipment,Number of consumer units (in thousands),7.22,5484,395.72,3.5,5,Very_High,Housing
+2016,Over_200k,Number of consumer units (in thousands) > Household operations,Household operations,Number of consumer units (in thousands),4.28,4840,207.01,3,5,Very_High,Housing
+2016,Over_200k,Number of consumer units (in thousands) > Household textiles,Household textiles,Number of consumer units (in thousands),13.45,195,26.21,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Housekeeping supplies,Housekeeping supplies,Number of consumer units (in thousands),7.17,1177,84.43,0.7,5,Very_High,Housing
+2016,Over_200k,Number of consumer units (in thousands) > Housing,Housing,Number of consumer units (in thousands),2.31,46076,1062.53,29,5,Very_High,Housing
+2016,Over_200k,Number of consumer units (in thousands) > Income after taxes,Income after taxes,Number of consumer units (in thousands),5.02,254890,12797.99,73.9,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Income before taxes,Income before taxes,Number of consumer units (in thousands),5.98,345002,20626.5,,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Interest, dividends, rental income, other property income","Interest, dividends, rental income, other property income",Number of consumer units (in thousands),16.87,14098,2378.43,4.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Jewelry and watches,Jewelry and watches,Number of consumer units (in thousands),34.61,19,6.69,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Laundry and cleaning supplies,Laundry and cleaning supplies,Number of consumer units (in thousands),13.1,241,31.57,0.2,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Life and other personal insurance,Life and other personal insurance,Number of consumer units (in thousands),10.43,1235,128.79,0.8,5,Very_High,Insurance
+2016,Over_200k,Number of consumer units (in thousands) > Maintenance and repairs,Maintenance and repairs,Number of consumer units (in thousands),6.61,1730,114.32,1.1,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Maintenance, repairs, insurance, other expenses","Maintenance, repairs, insurance, other expenses",Number of consumer units (in thousands),8.6,3925,337.39,2.5,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Major appliances,Major appliances,Number of consumer units (in thousands),13.36,835,111.63,0.5,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Males, 2 and over","Males, 2 and over",Number of consumer units (in thousands),27.82,153,42.69,,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Number of consumer units (in thousands),5.77,1531,88.4,1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Medical services,Medical services,Number of consumer units (in thousands),8.39,1923,161.44,1.2,5,Very_High,Medical_Care
+2016,Over_200k,Number of consumer units (in thousands) > Medical supplies,Medical supplies,Number of consumer units (in thousands),12.09,410,49.53,0.3,5,Very_High,Medical_Care
+2016,Over_200k,Number of consumer units (in thousands) > Men and boys,Men and boys,Number of consumer units (in thousands),19.34,1200,232.09,0.8,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Men, 16 and over","Men, 16 and over",Number of consumer units (in thousands),24.03,969,232.9,0.6,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Miscellaneous,Miscellaneous,Number of consumer units (in thousands),15.77,2301,362.77,1.4,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Miscellaneous foods,Miscellaneous foods,Number of consumer units (in thousands),7.01,1292,90.55,0.8,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Miscellaneous household equipment,Miscellaneous household equipment,Number of consumer units (in thousands),12.01,2698,324.12,1.7,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Money income before taxes,Money income before taxes,Number of consumer units (in thousands),5.98,345002,20626.5,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Mortgage interest and charges,Mortgage interest and charges,Number of consumer units (in thousands),4.98,10333,514.46,6.5,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Number of consumer units (in thousands),-8.93,-7734,690.88,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Natural gas,Natural gas,Number of consumer units (in thousands),4.09,703,28.77,0.4,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Net change in total assets,Net change in total assets,Number of consumer units (in thousands),18.05,69360,12521.88,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Net change in total assets and liabilities,Net change in total assets and liabilities,Number of consumer units (in thousands),23.31,51440,11991.57,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Net change in total liabilities,Net change in total liabilities,Number of consumer units (in thousands),31.74,17920,5686.98,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Nonalcoholic beverages,Nonalcoholic beverages,Number of consumer units (in thousands),9.27,640,59.38,0.4,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other apparel products and services,Other apparel products and services,Number of consumer units (in thousands),36.95,1406,519.53,0.9,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other dairy products,Other dairy products,Number of consumer units (in thousands),6.84,455,31.14,0.3,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other entertainment,Other entertainment,Number of consumer units (in thousands),16.44,176,28.97,,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Number of consumer units (in thousands),18.53,1538,284.88,1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other food at home,Other food at home,Number of consumer units (in thousands),5.93,2540,150.65,1.6,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other household expenses,Other household expenses,Number of consumer units (in thousands),4.24,2942,124.86,1.9,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other household products,Other household products,Number of consumer units (in thousands),9.99,570,56.96,0.4,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other housing,Other housing,Number of consumer units (in thousands),22.61,663,149.93,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other income,Other income,Number of consumer units (in thousands),29.83,955,284.78,0.3,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other lodging,Other lodging,Number of consumer units (in thousands),8.2,4498,368.9,2.8,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other meats,Other meats,Number of consumer units (in thousands),9.4,207,19.43,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other money receipts,Other money receipts,Number of consumer units (in thousands),76.57,3105,2377.31,,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other taxes,Other taxes,Number of consumer units (in thousands),39.98,284,113.62,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other vehicle expenses,Other vehicle expenses,Number of consumer units (in thousands),6.13,5611,343.89,3.5,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Other vehicles,Other vehicles,Number of consumer units (in thousands),81.85,86,70.2,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Owned dwellings,Owned dwellings,Number of consumer units (in thousands),3.93,20762,816.72,13.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Pensions and Social Security,Pensions and Social Security,Number of consumer units (in thousands),4.67,29844,1392.56,18.8,5,Very_High,Insurance
+2016,Over_200k,Number of consumer units (in thousands) > Personal care products and services,Personal care products and services,Number of consumer units (in thousands),6.23,1813,112.98,1.1,5,Very_High,Personal_Care
+2016,Over_200k,Number of consumer units (in thousands) > Personal insurance and pensions,Personal insurance and pensions,Number of consumer units (in thousands),4.49,31079,1394.19,19.6,5,Very_High,Insurance
+2016,Over_200k,Number of consumer units (in thousands) > Personal services,Personal services,Number of consumer units (in thousands),9.61,1898,182.33,1.2,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Personal taxes (contains some imputed values),Personal taxes (contains some imputed values),Number of consumer units (in thousands),8.87,90111,7996.84,26.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Pets,Pets,Number of consumer units (in thousands),16.17,1170,189.15,0.7,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Number of consumer units (in thousands),15.7,1528,239.85,1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Pork,Pork,Number of consumer units (in thousands),12.8,228,29.13,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Postage and stationery,Postage and stationery,Number of consumer units (in thousands),13.91,366,50.9,0.2,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Poultry,Poultry,Number of consumer units (in thousands),11.05,269,29.69,0.2,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Processed fruits,Processed fruits,Number of consumer units (in thousands),8.93,196,17.49,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Processed vegetables,Processed vegetables,Number of consumer units (in thousands),7.87,205,16.15,0.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Property taxes,Property taxes,Number of consumer units (in thousands),3.85,6505,250.73,4.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Public and other transportation,Public and other transportation,Number of consumer units (in thousands),6.5,2987,194.2,1.9,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Number of consumer units (in thousands),50.01,41,20.73,a/,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Reading,Reading,Number of consumer units (in thousands),12.94,349,45.17,0.2,5,Very_High,Recreation
+2016,Over_200k,Number of consumer units (in thousands) > Rented dwellings,Rented dwellings,Number of consumer units (in thousands),12.78,2780,355.34,1.7,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Number of consumer units (in thousands),4.5,530,23.86,0.3,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Self-employment income,Self-employment income,Number of consumer units (in thousands),30.6,67197,20560.34,19.5,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Shelter,Shelter,Number of consumer units (in thousands),3.29,28041,922.01,17.6,5,Very_High,Housing
+2016,Over_200k,Number of consumer units (in thousands) > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Number of consumer units (in thousands),56.59,63,35.86,,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Small appliances, miscellaneous housewares","Small appliances, miscellaneous housewares",Number of consumer units (in thousands),14.49,274,39.77,0.2,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Social Security, private and government retirement","Social Security, private and government retirement",Number of consumer units (in thousands),14.15,6660,942.24,1.9,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > State and local income taxes,State and local income taxes,Number of consumer units (in thousands),5.36,13019,697.68,3.8,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Sugar and other sweets,Sugar and other sweets,Number of consumer units (in thousands),10.73,258,27.65,0.2,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Telephone services,Telephone services,Number of consumer units (in thousands),2.63,2390,62.95,1.5,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Number of consumer units (in thousands),18.42,204,37.53,0.1,5,Very_High,Tobacco
+2016,Over_200k,"Number of consumer units (in thousands) > Toys, games, arts and crafts, and tricycles","Toys, games, arts and crafts, and tricycles",Number of consumer units (in thousands),27.06,60,16.17,,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Number of consumer units (in thousands),25.27,358,90.43,0.2,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Transportation,Transportation,Number of consumer units (in thousands),5.34,19029,1016.81,12,5,Very_High,Transportation
+2016,Over_200k,"Number of consumer units (in thousands) > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Number of consumer units (in thousands),29.08,556,161.7,0.2,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Utilities, fuels, and public services","Utilities, fuels, and public services",Number of consumer units (in thousands),2.09,6534,136.63,4.1,5,Very_High,Energy
+2016,Over_200k,Number of consumer units (in thousands) > Vehicle finance charges,Vehicle finance charges,Number of consumer units (in thousands),7.44,442,32.91,0.3,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Vehicle insurance,Vehicle insurance,Number of consumer units (in thousands),19.37,1408,272.66,0.9,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Number of consumer units (in thousands),12.26,7510,920.48,4.7,5,Very_High,Transportation
+2016,Over_200k,"Number of consumer units (in thousands) > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Number of consumer units (in thousands),6.62,2031,134.41,1.3,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Wages and salaries,Wages and salaries,Number of consumer units (in thousands),2.65,255494,6770.29,74.1,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Water and other public services,Water and other public services,Number of consumer units (in thousands),3.17,1063,33.72,0.7,5,Very_High,Other
+2016,Over_200k,Number of consumer units (in thousands) > Women and girls,Women and girls,Number of consumer units (in thousands),11.12,1714,190.69,1.1,5,Very_High,Other
+2016,Over_200k,"Number of consumer units (in thousands) > Women, 16 and over","Women, 16 and over",Number of consumer units (in thousands),12.84,1476,189.53,0.9,5,Very_High,Other

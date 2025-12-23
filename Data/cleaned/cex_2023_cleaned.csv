@@ -1,0 +1,953 @@
+Year,Income_Bracket,Category,Subcategory,Main_Category,Mean,SE,Share,Income_Quintile,Income_Level,CPI_Category,Total_Annual_Expenditure,Percent_of_Total
+2023,100k_to_150k,Consumer unit characteristics: > Alcoholic beverages,Alcoholic beverages,Consumer unit characteristics:,838.0,59.45,0.9,4,High,Alcohol,90677.0,0.9241593788943172
+2023,100k_to_150k,Consumer unit characteristics: > Apparel and services,Apparel and services,Consumer unit characteristics:,2467.0,134.66,2.7,4,High,Apparel,90677.0,2.720645808749738
+2023,100k_to_150k,Consumer unit characteristics: > Audio and visual equipment and services,Audio and visual equipment and services,Consumer unit characteristics:,1069.0,42.22,1.2,4,High,Other,90677.0,1.1789097566086217
+2023,100k_to_150k,Consumer unit characteristics: > Average annual expenditures,Average annual expenditures,Consumer unit characteristics:,90677.0,1218.89,,4,High,Total,90677.0,100.0
+2023,100k_to_150k,Consumer unit characteristics: > Bakery products,Bakery products,Consumer unit characteristics:,658.0,18.96,0.7,4,High,Food_at_Home,90677.0,0.7256525910649889
+2023,100k_to_150k,Consumer unit characteristics: > Beef,Beef,Consumer unit characteristics:,362.0,21.21,0.4,4,High,Food_at_Home,90677.0,0.399219206634538
+2023,100k_to_150k,"Consumer unit characteristics: > Boys, 2 to 15","Boys, 2 to 15",Consumer unit characteristics:,160.0,35.63,0.2,4,High,Other,90677.0,0.176450478070514
+2023,100k_to_150k,"Consumer unit characteristics: > Cars and trucks, new","Cars and trucks, new",Consumer unit characteristics:,3411.0,546.61,3.8,4,High,Other,90677.0,3.761703629365771
+2023,100k_to_150k,"Consumer unit characteristics: > Cars and trucks, used","Cars and trucks, used",Consumer unit characteristics:,3808.0,431.78,4.2,4,High,Other,90677.0,4.1995213780782334
+2023,100k_to_150k,Consumer unit characteristics: > Cash contributions,Cash contributions,Consumer unit characteristics:,2398.0,256.31,2.6,4,High,Other,90677.0,2.644551540081829
+2023,100k_to_150k,Consumer unit characteristics: > Cellular phone service,Cellular phone service,Consumer unit characteristics:,1612.0,33.04,1.8,4,High,Communication,90677.0,1.7777385665604286
+2023,100k_to_150k,Consumer unit characteristics: > Cereals and bakery products,Cereals and bakery products,Consumer unit characteristics:,943.0,26.62,1.0,4,High,Food_at_Home,90677.0,1.0399550051280921
+2023,100k_to_150k,Consumer unit characteristics: > Cereals and cereal products,Cereals and cereal products,Consumer unit characteristics:,286.0,11.22,0.3,4,High,Food_at_Home,90677.0,0.31540522955104383
+2023,100k_to_150k,Consumer unit characteristics: > Children under 2,Children under 2,Consumer unit characteristics:,110.0,22.63,0.1,4,High,Apparel,90677.0,0.12130970367347839
+2023,100k_to_150k,Consumer unit characteristics: > Dairy products,Dairy products,Consumer unit characteristics:,690.0,20.7,0.8,4,High,Food_at_Home,90677.0,0.7609426866790917
+2023,100k_to_150k,Consumer unit characteristics: > Drugs,Drugs,Consumer unit characteristics:,681.0,56.74,0.8,4,High,Medical_Care,90677.0,0.7510173472876253
+2023,100k_to_150k,Consumer unit characteristics: > Education,Education,Consumer unit characteristics:,1253.0,117.39,1.4,4,High,Education,90677.0,1.381827806389713
+2023,100k_to_150k,Consumer unit characteristics: > Eggs,Eggs,Consumer unit characteristics:,111.0,6.0,0.1,4,High,Food_at_Home,90677.0,0.1224125191614191
+2023,100k_to_150k,Consumer unit characteristics: > Electricity,Electricity,Consumer unit characteristics:,1897.0,42.57,2.1,4,High,Energy,90677.0,2.092040980623532
+2023,100k_to_150k,Consumer unit characteristics: > Entertainment,Entertainment,Consumer unit characteristics:,3998.0,204.28,4.4,4,High,Recreation,90677.0,4.409056320786969
+2023,100k_to_150k,Consumer unit characteristics: > Estimated market value of owned home,Estimated market value of owned home,Consumer unit characteristics:,322795.0,7776.31,,4,High,Other,90677.0,355.98332542982234
+2023,100k_to_150k,Consumer unit characteristics: > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Consumer unit characteristics:,1709.0,34.89,,4,High,Other,90677.0,1.884711668890678
+2023,100k_to_150k,Consumer unit characteristics: > Fats and oils,Fats and oils,Consumer unit characteristics:,158.0,9.45,0.2,4,High,Food_at_Home,90677.0,0.1742448470946326
+2023,100k_to_150k,Consumer unit characteristics: > Federal income taxes b/,Federal income taxes b/,Consumer unit characteristics:,9882.0,355.53,8.1,4,High,Other,90677.0,10.898022651830122
+2023,100k_to_150k,Consumer unit characteristics: > Fees and admissions,Fees and admissions,Consumer unit characteristics:,944.0,49.64,1.0,4,High,Recreation,90677.0,1.0410578206160326
+2023,100k_to_150k,Consumer unit characteristics: > Fish and seafood,Fish and seafood,Consumer unit characteristics:,205.0,14.73,0.2,4,High,Food_at_Home,90677.0,0.22607717502784608
+2023,100k_to_150k,Consumer unit characteristics: > Floor coverings,Floor coverings,Consumer unit characteristics:,37.0,7.42,d/,4,High,Housing,90677.0,0.04080417305380637
+2023,100k_to_150k,Consumer unit characteristics: > Food,Food,Consumer unit characteristics:,11960.0,207.67,13.2,4,High,Food,90677.0,13.189673235770924
+2023,100k_to_150k,Consumer unit characteristics: > Food at home,Food at home,Consumer unit characteristics:,7053.0,168.09,7.8,4,High,Food_at_Home,90677.0,7.7781576364458465
+2023,100k_to_150k,Consumer unit characteristics: > Food away from home,Food away from home,Consumer unit characteristics:,4907.0,166.79,5.4,4,High,Food_Away,90677.0,5.411515599325077
+2023,100k_to_150k,Consumer unit characteristics: > Food prepared by consumer unit on out of town trips,Food prepared by consumer unit on out of town trips,Consumer unit characteristics:,112.0,10.78,0.1,4,High,Other,90677.0,0.12351533464935982
+2023,100k_to_150k,Consumer unit characteristics: > Footwear,Footwear,Consumer unit characteristics:,594.0,54.68,0.7,4,High,Apparel,90677.0,0.6550723998367833
+2023,100k_to_150k,Consumer unit characteristics: > Fresh fruits,Fresh fruits,Consumer unit characteristics:,491.0,23.45,0.5,4,High,Food_at_Home,90677.0,0.54148240457889
+2023,100k_to_150k,Consumer unit characteristics: > Fresh milk and cream,Fresh milk and cream,Consumer unit characteristics:,167.0,6.86,0.2,4,High,Food_at_Home,90677.0,0.184170186486099
+2023,100k_to_150k,Consumer unit characteristics: > Fresh vegetables,Fresh vegetables,Consumer unit characteristics:,478.0,20.9,0.5,4,High,Food_at_Home,90677.0,0.5271458032356606
+2023,100k_to_150k,Consumer unit characteristics: > Fruits and vegetables,Fruits and vegetables,Consumer unit characteristics:,1170.0,41.23,1.3,4,High,Food_at_Home,90677.0,1.2902941208906338
+2023,100k_to_150k,Consumer unit characteristics: > Fuel oil and other fuels,Fuel oil and other fuels,Consumer unit characteristics:,155.0,19.82,0.2,4,High,Energy,90677.0,0.17093640063081045
+2023,100k_to_150k,Consumer unit characteristics: > Furniture,Furniture,Consumer unit characteristics:,749.0,59.99,0.8,4,High,Housing,90677.0,0.8260088004675937
+2023,100k_to_150k,Consumer unit characteristics: > Gasoline,Gasoline,Consumer unit characteristics:,3090.0,61.14,3.4,4,High,Energy,90677.0,3.407699857736802
+2023,100k_to_150k,Consumer unit characteristics: > Gasoline and other fuels,Gasoline and other fuels,Consumer unit characteristics:,3379.0,64.57,3.7,4,High,Other,90677.0,3.7264135337516677
+2023,100k_to_150k,"Consumer unit characteristics: > Girls, 2 to 15","Girls, 2 to 15",Consumer unit characteristics:,161.0,25.54,0.2,4,High,Other,90677.0,0.17755329355845473
+2023,100k_to_150k,Consumer unit characteristics: > Health insurance,Health insurance,Consumer unit characteristics:,4819.0,131.43,5.3,4,High,Medical_Care,90677.0,5.314467836386294
+2023,100k_to_150k,Consumer unit characteristics: > Healthcare,Healthcare,Consumer unit characteristics:,7251.0,201.64,8.0,4,High,Medical_Care,90677.0,7.996515103058107
+2023,100k_to_150k,Consumer unit characteristics: > Household furnishings and equipment,Household furnishings and equipment,Consumer unit characteristics:,3021.0,165.91,3.3,4,High,Housing,90677.0,3.331605589068893
+2023,100k_to_150k,Consumer unit characteristics: > Household operations,Household operations,Consumer unit characteristics:,2328.0,115.08,2.6,4,High,Housing,90677.0,2.567354455925979
+2023,100k_to_150k,Consumer unit characteristics: > Household textiles,Household textiles,Consumer unit characteristics:,187.0,34.13,0.2,4,High,Other,90677.0,0.2062264962449133
+2023,100k_to_150k,Consumer unit characteristics: > Housekeeping supplies,Housekeeping supplies,Consumer unit characteristics:,976.0,69.66,1.1,4,High,Housing,90677.0,1.0763479162301355
+2023,100k_to_150k,Consumer unit characteristics: > Housing,Housing,Consumer unit characteristics:,28405.0,453.13,31.3,4,High,Housing,90677.0,31.325473934955944
+2023,100k_to_150k,Consumer unit characteristics: > Income after taxes b/,Income after taxes b/,Consumer unit characteristics:,108701.0,775.91,89.2,4,High,Other,90677.0,119.8771463546434
+2023,100k_to_150k,Consumer unit characteristics: > Income before taxes,Income before taxes,Consumer unit characteristics:,121816.0,768.22,,4,High,Other,90677.0,134.34057147898585
+2023,100k_to_150k,"Consumer unit characteristics: > Interest, dividends, rental income, and other property income","Interest, dividends, rental income, and other property income",Consumer unit characteristics:,2740.0,335.3,2.2,4,High,Other,90677.0,3.0217144369575526
+2023,100k_to_150k,Consumer unit characteristics: > Laundry and cleaning products (new UCC Q20231),Laundry and cleaning products (new UCC Q20231),Consumer unit characteristics:,220.0,24.63,0.2,4,High,Other,90677.0,0.24261940734695678
+2023,100k_to_150k,Consumer unit characteristics: > Life and other personal insurance,Life and other personal insurance,Consumer unit characteristics:,592.0,37.84,0.7,4,High,Insurance,90677.0,0.6528667688609019
+2023,100k_to_150k,Consumer unit characteristics: > Maintenance and repairs,Maintenance and repairs,Consumer unit characteristics:,1254.0,51.29,1.4,4,High,Transportation,90677.0,1.3829306218776536
+2023,100k_to_150k,"Consumer unit characteristics: > Maintenance, repairs, insurance, and other expenses","Maintenance, repairs, insurance, and other expenses",Consumer unit characteristics:,2678.0,132.43,3.0,4,High,Other,90677.0,2.9533398767052286
+2023,100k_to_150k,Consumer unit characteristics: > Major appliances,Major appliances,Consumer unit characteristics:,480.0,41.6,0.5,4,High,Housing,90677.0,0.5293514342115421
+2023,100k_to_150k,"Consumer unit characteristics: > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Consumer unit characteristics:,1305.0,44.95,1.4,4,High,Food_at_Home,90677.0,1.43917421176263
+2023,100k_to_150k,Consumer unit characteristics: > Medical services,Medical services,Consumer unit characteristics:,1442.0,107.01,1.6,4,High,Medical_Care,90677.0,1.5902599336105077
+2023,100k_to_150k,Consumer unit characteristics: > Medical supplies,Medical supplies,Consumer unit characteristics:,309.0,27.4,0.3,4,High,Medical_Care,90677.0,0.3407699857736802
+2023,100k_to_150k,Consumer unit characteristics: > Men and boys,Men and boys,Consumer unit characteristics:,559.0,45.36,0.6,4,High,Apparel,90677.0,0.6164738577588584
+2023,100k_to_150k,"Consumer unit characteristics: > Men, 16 and over","Men, 16 and over",Consumer unit characteristics:,400.0,37.25,0.4,4,High,Other,90677.0,0.44112619517628504
+2023,100k_to_150k,Consumer unit characteristics: > Miscellaneous,Miscellaneous,Consumer unit characteristics:,1307.0,82.52,1.4,4,High,Other,90677.0,1.4413798427385114
+2023,100k_to_150k,Consumer unit characteristics: > Miscellaneous foods,Miscellaneous foods,Consumer unit characteristics:,1628.0,52.64,1.8,4,High,Food_at_Home,90677.0,1.7953836143674802
+2023,100k_to_150k,Consumer unit characteristics: > Miscellaneous household equipment,Miscellaneous household equipment,Consumer unit characteristics:,1391.0,128.18,1.5,4,High,Housing,90677.0,1.5340163437255312
+2023,100k_to_150k,Consumer unit characteristics: > Mortgage interest and charges,Mortgage interest and charges,Consumer unit characteristics:,4630.0,161.46,5.1,4,High,Housing,90677.0,5.1060357091655
+2023,100k_to_150k,Consumer unit characteristics: > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Consumer unit characteristics:,-3518.0,178.02,,4,High,Other,90677.0,-3.8797048865754267
+2023,100k_to_150k,Consumer unit characteristics: > Natural gas,Natural gas,Consumer unit characteristics:,634.0,21.27,0.7,4,High,Energy,90677.0,0.6991850193544118
+2023,100k_to_150k,Consumer unit characteristics: > Nonalcoholic beverages,Nonalcoholic beverages,Consumer unit characteristics:,770.0,30.93,0.8,4,High,Food_at_Home,90677.0,0.8491679257143487
+2023,100k_to_150k,Consumer unit characteristics: > Other apparel products and services,Other apparel products and services,Consumer unit characteristics:,266.0,32.23,0.3,4,High,Apparel,90677.0,0.2933489197922296
+2023,100k_to_150k,Consumer unit characteristics: > Other dairy products,Other dairy products,Consumer unit characteristics:,524.0,17.53,0.6,4,High,Food_at_Home,90677.0,0.5778753156809334
+2023,100k_to_150k,"Consumer unit characteristics: > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Consumer unit characteristics:,688.0,84.37,0.8,4,High,Recreation,90677.0,0.7587370557032103
+2023,100k_to_150k,Consumer unit characteristics: > Other food at home,Other food at home,Consumer unit characteristics:,2945.0,85.59,3.2,4,High,Food_at_Home,90677.0,3.247791611985399
+2023,100k_to_150k,Consumer unit characteristics: > Other household expenses,Other household expenses,Consumer unit characteristics:,1541.0,50.75,1.7,4,High,Other,90677.0,1.6994386669166381
+2023,100k_to_150k,Consumer unit characteristics: > Other household products,Other household products,Consumer unit characteristics:,620.0,54.95,0.7,4,High,Housing,90677.0,0.6837456025232418
+2023,100k_to_150k,Consumer unit characteristics: > Other income,Other income,Consumer unit characteristics:,248.0,61.04,0.2,4,High,Other,90677.0,0.27349824100929676
+2023,100k_to_150k,Consumer unit characteristics: > Other lodging,Other lodging,Consumer unit characteristics:,1288.0,98.92,1.4,4,High,Housing,90677.0,1.4204263484676378
+2023,100k_to_150k,Consumer unit characteristics: > Other meats,Other meats,Consumer unit characteristics:,165.0,9.87,0.2,4,High,Food_at_Home,90677.0,0.18196455551021756
+2023,100k_to_150k,Consumer unit characteristics: > Other money receipts,Other money receipts,Consumer unit characteristics:,,c/,,4,High,Other,90677.0,
+2023,100k_to_150k,Consumer unit characteristics: > Other taxes,Other taxes,Consumer unit characteristics:,100.0,13.93,0.1,4,High,Other,90677.0,0.11028154879407126
+2023,100k_to_150k,Consumer unit characteristics: > Other vehicle expenses,Other vehicle expenses,Consumer unit characteristics:,4994.0,116.51,5.5,4,High,Transportation,90677.0,5.507460546775919
+2023,100k_to_150k,Consumer unit characteristics: > Other vehicles,Other vehicles,Consumer unit characteristics:,,c/,c/,4,High,Other,90677.0,
+2023,100k_to_150k,Consumer unit characteristics: > Owned dwellings,Owned dwellings,Consumer unit characteristics:,10357.0,268.18,11.4,4,High,Housing,90677.0,11.42186000860196
+2023,100k_to_150k,Consumer unit characteristics: > Pensions and Social Security,Pensions and Social Security,Consumer unit characteristics:,11879.0,211.96,13.1,4,High,Insurance,90677.0,13.100345181247725
+2023,100k_to_150k,Consumer unit characteristics: > Personal care products and services,Personal care products and services,Consumer unit characteristics:,1143.0,56.61,1.3,4,High,Personal_Care,90677.0,1.2605181027162344
+2023,100k_to_150k,Consumer unit characteristics: > Personal insurance and pensions,Personal insurance and pensions,Consumer unit characteristics:,12472.0,210.04,13.8,4,High,Insurance,90677.0,13.754314765596568
+2023,100k_to_150k,Consumer unit characteristics: > Personal services,Personal services,Consumer unit characteristics:,786.0,102.59,0.9,4,High,Housing,90677.0,0.8668129735214001
+2023,100k_to_150k,Consumer unit characteristics: > Personal taxes (contains some imputed values) b/,Personal taxes (contains some imputed values) b/,Consumer unit characteristics:,13115.0,473.27,10.8,4,High,Other,90677.0,14.463425124342447
+2023,100k_to_150k,Consumer unit characteristics: > Pets,Pets,Consumer unit characteristics:,1088.0,168.91,1.2,4,High,Other,90677.0,1.1998632508794953
+2023,100k_to_150k,"Consumer unit characteristics: > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Consumer unit characteristics:,1297.0,170.59,1.4,4,High,Other,90677.0,1.4303516878591043
+2023,100k_to_150k,Consumer unit characteristics: > Pork,Pork,Consumer unit characteristics:,228.0,18.77,0.3,4,High,Food_at_Home,90677.0,0.2514419312504825
+2023,100k_to_150k,Consumer unit characteristics: > Postage and stationery,Postage and stationery,Consumer unit characteristics:,135.0,13.48,0.1,4,High,Housing,90677.0,0.14888009087199622
+2023,100k_to_150k,Consumer unit characteristics: > Poultry,Poultry,Consumer unit characteristics:,233.0,14.22,0.3,4,High,Food_at_Home,90677.0,0.25695600869018603
+2023,100k_to_150k,Consumer unit characteristics: > Processed fruits and vegetables,Processed fruits and vegetables,Consumer unit characteristics:,200.0,13.53,0.2,4,High,Other,90677.0,0.22056309758814252
+2023,100k_to_150k,Consumer unit characteristics: > Property taxes,Property taxes,Consumer unit characteristics:,3048.0,82.87,3.4,4,High,Housing,90677.0,3.361381607243292
+2023,100k_to_150k,Consumer unit characteristics: > Public and other transportation,Public and other transportation,Consumer unit characteristics:,1009.0,58.6,1.1,4,High,Transportation,90677.0,1.112740827332179
+2023,100k_to_150k,"Consumer unit characteristics: > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Consumer unit characteristics:,198.0,34.82,0.2,4,High,Other,90677.0,0.21835746661226108
+2023,100k_to_150k,Consumer unit characteristics: > Reading,Reading,Consumer unit characteristics:,157.0,21.98,0.2,4,High,Recreation,90677.0,0.17314203160669187
+2023,100k_to_150k,Consumer unit characteristics: > Rented dwellings,Rented dwellings,Consumer unit characteristics:,5129.0,244.91,5.7,4,High,Housing,90677.0,5.656340637647915
+2023,100k_to_150k,"Consumer unit characteristics: > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Consumer unit characteristics:,126.0,10.08,0.1,4,High,Other,90677.0,0.1389547514805298
+2023,100k_to_150k,Consumer unit characteristics: > Self-employment income,Self-employment income,Consumer unit characteristics:,6485.0,569.79,5.3,4,High,Other,90677.0,7.151758439295522
+2023,100k_to_150k,Consumer unit characteristics: > Shelter,Shelter,Consumer unit characteristics:,16775.0,311.8,18.5,4,High,Housing,90677.0,18.499729810205455
+2023,100k_to_150k,Consumer unit characteristics: > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Consumer unit characteristics:,177.0,24.55,0.2,4,High,Other,90677.0,0.19519834136550615
+2023,100k_to_150k,"Consumer unit characteristics: > Social Security, private and government retirement","Social Security, private and government retirement",Consumer unit characteristics:,9729.0,654.46,8.0,4,High,Other,90677.0,10.729291882175193
+2023,100k_to_150k,Consumer unit characteristics: > State and local income taxes b/,State and local income taxes b/,Consumer unit characteristics:,3133.0,167.99,2.6,4,High,Other,90677.0,3.455120923718253
+2023,100k_to_150k,Consumer unit characteristics: > Sugar and other sweets,Sugar and other sweets,Consumer unit characteristics:,277.0,18.01,0.3,4,High,Food_at_Home,90677.0,0.3054798901595774
+2023,100k_to_150k,Consumer unit characteristics: > Telephone services,Telephone services,Consumer unit characteristics:,1738.0,35.87,1.9,4,High,Communication,90677.0,1.9166933180409587
+2023,100k_to_150k,Consumer unit characteristics: > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Consumer unit characteristics:,375.0,28.84,0.4,4,High,Tobacco,90677.0,0.41355580797776725
+2023,100k_to_150k,"Consumer unit characteristics: > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Consumer unit characteristics:,209.0,24.84,0.2,4,High,Other,90677.0,0.2304884369796089
+2023,100k_to_150k,Consumer unit characteristics: > Transportation,Transportation,Consumer unit characteristics:,16653.0,655.93,18.4,4,High,Transportation,90677.0,18.36518632067669
+2023,100k_to_150k,"Consumer unit characteristics: > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Consumer unit characteristics:,781.0,141.25,0.6,4,High,Other,90677.0,0.8612988960816966
+2023,100k_to_150k,"Consumer unit characteristics: > Utilities, fuels, and public services","Utilities, fuels, and public services",Consumer unit characteristics:,5306.0,69.23,5.9,4,High,Energy,90677.0,5.851538979013422
+2023,100k_to_150k,Consumer unit characteristics: > Vehicle finance charges,Vehicle finance charges,Consumer unit characteristics:,563.0,30.15,0.6,4,High,Transportation,90677.0,0.6208851197106212
+2023,100k_to_150k,Consumer unit characteristics: > Vehicle insurance,Vehicle insurance,Consumer unit characteristics:,2279.0,61.04,2.5,4,High,Transportation,90677.0,2.513316497016884
+2023,100k_to_150k,Consumer unit characteristics: > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Consumer unit characteristics:,7270.0,635.23,8.0,4,High,Transportation,90677.0,8.01746859732898
+2023,100k_to_150k,"Consumer unit characteristics: > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Consumer unit characteristics:,898.0,60.8,1.0,4,High,Transportation,90677.0,0.99032830817076
+2023,100k_to_150k,Consumer unit characteristics: > Wages and salaries,Wages and salaries,Consumer unit characteristics:,101635.0,1006.88,83.4,4,High,Other,90677.0,112.08465211685433
+2023,100k_to_150k,Consumer unit characteristics: > Water and other public services,Water and other public services,Consumer unit characteristics:,882.0,25.98,1.0,4,High,Housing,90677.0,0.9726832603637086
+2023,100k_to_150k,Consumer unit characteristics: > Women and girls,Women and girls,Consumer unit characteristics:,937.0,80.71,1.0,4,High,Apparel,90677.0,1.0333381122004477
+2023,100k_to_150k,"Consumer unit characteristics: > Women, 16 and over","Women, 16 and over",Consumer unit characteristics:,776.0,73.42,0.9,4,High,Other,90677.0,0.855784818641993
+2023,150k_to_200k,Consumer unit characteristics: > Alcoholic beverages,Alcoholic beverages,Consumer unit characteristics:,1269.0,108.04,1.1,5,High,Alcohol,117818.0,1.0770849955015362
+2023,150k_to_200k,Consumer unit characteristics: > Apparel and services,Apparel and services,Consumer unit characteristics:,3014.0,254.47,2.6,5,High,Apparel,117818.0,2.558182960158889
+2023,150k_to_200k,Consumer unit characteristics: > Audio and visual equipment and services,Audio and visual equipment and services,Consumer unit characteristics:,1290.0,53.58,1.1,5,High,Other,117818.0,1.09490909708194
+2023,150k_to_200k,Consumer unit characteristics: > Average annual expenditures,Average annual expenditures,Consumer unit characteristics:,117818.0,2832.9,,5,High,Total,117818.0,100.0
+2023,150k_to_200k,Consumer unit characteristics: > Bakery products,Bakery products,Consumer unit characteristics:,843.0,35.28,0.7,5,High,Food_at_Home,117818.0,0.7155103634419189
+2023,150k_to_200k,Consumer unit characteristics: > Beef,Beef,Consumer unit characteristics:,416.0,32.12,0.4,5,High,Food_at_Home,117818.0,0.35308696464037753
+2023,150k_to_200k,"Consumer unit characteristics: > Boys, 2 to 15","Boys, 2 to 15",Consumer unit characteristics:,,c/,c/,5,High,Other,117818.0,
+2023,150k_to_200k,"Consumer unit characteristics: > Cars and trucks, new","Cars and trucks, new",Consumer unit characteristics:,5391.0,1130.65,4.6,5,High,Other,117818.0,4.5757015057122
+2023,150k_to_200k,"Consumer unit characteristics: > Cars and trucks, used","Cars and trucks, used",Consumer unit characteristics:,4079.0,684.84,3.5,5,High,Other,117818.0,3.4621195403079326
+2023,150k_to_200k,Consumer unit characteristics: > Cash contributions,Cash contributions,Consumer unit characteristics:,,c/,c/,5,High,Other,117818.0,
+2023,150k_to_200k,Consumer unit characteristics: > Cellular phone service,Cellular phone service,Consumer unit characteristics:,1760.0,46.29,1.5,5,High,Communication,117818.0,1.4938294657862128
+2023,150k_to_200k,Consumer unit characteristics: > Cereals and bakery products,Cereals and bakery products,Consumer unit characteristics:,1244.0,53.68,1.1,5,High,Food_at_Home,117818.0,1.0558658269534367
+2023,150k_to_200k,Consumer unit characteristics: > Cereals and cereal products,Cereals and cereal products,Consumer unit characteristics:,402.0,23.85,0.3,5,High,Food_at_Home,117818.0,0.3412042302534417
+2023,150k_to_200k,Consumer unit characteristics: > Children under 2,Children under 2,Consumer unit characteristics:,114.0,23.8,0.1,5,High,Apparel,117818.0,0.09675940857933422
+2023,150k_to_200k,Consumer unit characteristics: > Dairy products,Dairy products,Consumer unit characteristics:,834.0,37.65,0.7,5,High,Food_at_Home,117818.0,0.707871462764603
+2023,150k_to_200k,Consumer unit characteristics: > Drugs,Drugs,Consumer unit characteristics:,619.0,44.47,0.5,5,High,Medical_Care,117818.0,0.5253866132509464
+2023,150k_to_200k,Consumer unit characteristics: > Education,Education,Consumer unit characteristics:,2109.0,247.2,1.8,5,High,Education,117818.0,1.7900490587176834
+2023,150k_to_200k,Consumer unit characteristics: > Eggs,Eggs,Consumer unit characteristics:,152.0,7.31,0.1,5,High,Food_at_Home,117818.0,0.12901254477244564
+2023,150k_to_200k,Consumer unit characteristics: > Electricity,Electricity,Consumer unit characteristics:,2096.0,54.72,1.8,5,High,Energy,117818.0,1.7790150910726714
+2023,150k_to_200k,Consumer unit characteristics: > Entertainment,Entertainment,Consumer unit characteristics:,5879.0,660.94,5.0,5,High,Recreation,117818.0,4.989899675771105
+2023,150k_to_200k,Consumer unit characteristics: > Estimated market value of owned home,Estimated market value of owned home,Consumer unit characteristics:,443907.0,10041.4,,5,High,Other,117818.0,376.7734981072502
+2023,150k_to_200k,Consumer unit characteristics: > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Consumer unit characteristics:,2259.0,45.74,,5,High,Other,117818.0,1.9173640700062808
+2023,150k_to_200k,Consumer unit characteristics: > Fats and oils,Fats and oils,Consumer unit characteristics:,229.0,17.43,0.2,5,High,Food_at_Home,117818.0,0.19436758390059244
+2023,150k_to_200k,Consumer unit characteristics: > Federal income taxes b/,Federal income taxes b/,Consumer unit characteristics:,18679.0,285.43,10.9,5,High,Other,117818.0,15.854113972398107
+2023,150k_to_200k,Consumer unit characteristics: > Fees and admissions,Fees and admissions,Consumer unit characteristics:,1724.0,247.24,1.5,5,High,Recreation,117818.0,1.463273863076949
+2023,150k_to_200k,Consumer unit characteristics: > Fish and seafood,Fish and seafood,Consumer unit characteristics:,249.0,18.59,0.2,5,High,Food_at_Home,117818.0,0.21134291873907216
+2023,150k_to_200k,Consumer unit characteristics: > Floor coverings,Floor coverings,Consumer unit characteristics:,36.0,6.13,d/,5,High,Housing,117818.0,0.03055560270926344
+2023,150k_to_200k,Consumer unit characteristics: > Food,Food,Consumer unit characteristics:,15264.0,464.66,13.0,5,High,Food,117818.0,12.9555755487277
+2023,150k_to_200k,Consumer unit characteristics: > Food at home,Food at home,Consumer unit characteristics:,8622.0,258.5,7.3,5,High,Food_at_Home,117818.0,7.318066848868594
+2023,150k_to_200k,Consumer unit characteristics: > Food away from home,Food away from home,Consumer unit characteristics:,6643.0,331.25,5.6,5,High,Food_Away,117818.0,5.638357466601029
+2023,150k_to_200k,Consumer unit characteristics: > Food prepared by consumer unit on out of town trips,Food prepared by consumer unit on out of town trips,Consumer unit characteristics:,162.0,15.04,0.1,5,High,Other,117818.0,0.13750021219168548
+2023,150k_to_200k,Consumer unit characteristics: > Footwear,Footwear,Consumer unit characteristics:,621.0,85.48,0.5,5,High,Apparel,117818.0,0.5270841467347943
+2023,150k_to_200k,Consumer unit characteristics: > Fresh fruits,Fresh fruits,Consumer unit characteristics:,590.0,23.85,0.5,5,High,Food_at_Home,117818.0,0.5007723777351508
+2023,150k_to_200k,Consumer unit characteristics: > Fresh milk and cream,Fresh milk and cream,Consumer unit characteristics:,205.0,14.07,0.2,5,High,Food_at_Home,117818.0,0.1739971820944168
+2023,150k_to_200k,Consumer unit characteristics: > Fresh vegetables,Fresh vegetables,Consumer unit characteristics:,586.0,23.85,0.5,5,High,Food_at_Home,117818.0,0.4973773107674549
+2023,150k_to_200k,Consumer unit characteristics: > Fruits and vegetables,Fruits and vegetables,Consumer unit characteristics:,1382.0,51.46,1.2,5,High,Food_at_Home,117818.0,1.1729956373389465
+2023,150k_to_200k,Consumer unit characteristics: > Fuel oil and other fuels,Fuel oil and other fuels,Consumer unit characteristics:,248.0,34.67,0.2,5,High,Energy,117818.0,0.21049415199714816
+2023,150k_to_200k,Consumer unit characteristics: > Furniture,Furniture,Consumer unit characteristics:,843.0,97.7,0.7,5,High,Housing,117818.0,0.7155103634419189
+2023,150k_to_200k,Consumer unit characteristics: > Gasoline,Gasoline,Consumer unit characteristics:,3290.0,100.52,2.8,5,High,Energy,117818.0,2.792442580929909
+2023,150k_to_200k,Consumer unit characteristics: > Gasoline and other fuels,Gasoline and other fuels,Consumer unit characteristics:,3738.0,112.06,3.2,5,High,Other,117818.0,3.172690081311854
+2023,150k_to_200k,"Consumer unit characteristics: > Girls, 2 to 15","Girls, 2 to 15",Consumer unit characteristics:,139.0,32.91,0.1,5,High,Other,117818.0,0.11797857712743384
+2023,150k_to_200k,Consumer unit characteristics: > Health insurance,Health insurance,Consumer unit characteristics:,4984.0,150.98,4.2,5,High,Medical_Care,117818.0,4.230253441749139
+2023,150k_to_200k,Consumer unit characteristics: > Healthcare,Healthcare,Consumer unit characteristics:,8061.0,271.72,6.8,5,High,Medical_Care,117818.0,6.841908706649239
+2023,150k_to_200k,Consumer unit characteristics: > Household furnishings and equipment,Household furnishings and equipment,Consumer unit characteristics:,3911.0,350.76,3.3,5,High,Housing,117818.0,3.3195267276647034
+2023,150k_to_200k,Consumer unit characteristics: > Household operations,Household operations,Consumer unit characteristics:,2878.0,176.01,2.4,5,High,Housing,117818.0,2.4427506832572274
+2023,150k_to_200k,Consumer unit characteristics: > Household textiles,Household textiles,Consumer unit characteristics:,163.0,40.39,0.1,5,High,Other,117818.0,0.13834897893360948
+2023,150k_to_200k,Consumer unit characteristics: > Housekeeping supplies,Housekeeping supplies,Consumer unit characteristics:,1154.0,85.27,1.0,5,High,Housing,117818.0,0.979476820180278
+2023,150k_to_200k,Consumer unit characteristics: > Housing,Housing,Consumer unit characteristics:,34505.0,782.6,29.3,5,High,Housing,117818.0,29.286696430087083
+2023,150k_to_200k,Consumer unit characteristics: > Income after taxes b/,Income after taxes b/,Consumer unit characteristics:,147286.0,1367.38,86.0,5,High,Other,117818.0,125.01145835101597
+2023,150k_to_200k,Consumer unit characteristics: > Income before taxes,Income before taxes,Consumer unit characteristics:,171339.0,1389.89,,5,High,Other,117818.0,145.42684479451358
+2023,150k_to_200k,"Consumer unit characteristics: > Interest, dividends, rental income, and other property income","Interest, dividends, rental income, and other property income",Consumer unit characteristics:,3803.0,595.18,2.2,5,High,Other,117818.0,3.227859919536913
+2023,150k_to_200k,Consumer unit characteristics: > Laundry and cleaning products (new UCC Q20231),Laundry and cleaning products (new UCC Q20231),Consumer unit characteristics:,242.0,27.02,0.2,5,High,Other,117818.0,0.20540155154560422
+2023,150k_to_200k,Consumer unit characteristics: > Life and other personal insurance,Life and other personal insurance,Consumer unit characteristics:,845.0,59.86,0.7,5,High,Insurance,117818.0,0.7172078969257668
+2023,150k_to_200k,Consumer unit characteristics: > Maintenance and repairs,Maintenance and repairs,Consumer unit characteristics:,1525.0,87.4,1.3,5,High,Transportation,117818.0,1.2943692814340764
+2023,150k_to_200k,"Consumer unit characteristics: > Maintenance, repairs, insurance, and other expenses","Maintenance, repairs, insurance, and other expenses",Consumer unit characteristics:,3407.0,377.63,2.9,5,High,Other,117818.0,2.891748289735015
+2023,150k_to_200k,Consumer unit characteristics: > Major appliances,Major appliances,Consumer unit characteristics:,495.0,55.59,0.4,5,High,Housing,117818.0,0.4201395372523723
+2023,150k_to_200k,"Consumer unit characteristics: > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Consumer unit characteristics:,1611.0,75.46,1.4,5,High,Food_at_Home,117818.0,1.367363221239539
+2023,150k_to_200k,Consumer unit characteristics: > Medical services,Medical services,Consumer unit characteristics:,2049.0,223.66,1.7,5,High,Medical_Care,117818.0,1.7391230542022442
+2023,150k_to_200k,Consumer unit characteristics: > Medical supplies,Medical supplies,Consumer unit characteristics:,408.0,31.22,0.3,5,High,Medical_Care,117818.0,0.3462968307049857
+2023,150k_to_200k,Consumer unit characteristics: > Men and boys,Men and boys,Consumer unit characteristics:,924.0,138.82,0.8,5,High,Apparel,117818.0,0.7842604695377616
+2023,150k_to_200k,"Consumer unit characteristics: > Men, 16 and over","Men, 16 and over",Consumer unit characteristics:,706.0,124.05,0.6,5,High,Other,117818.0,0.599229319798333
+2023,150k_to_200k,Consumer unit characteristics: > Miscellaneous,Miscellaneous,Consumer unit characteristics:,1758.0,198.24,1.5,5,High,Other,117818.0,1.4921319323023647
+2023,150k_to_200k,Consumer unit characteristics: > Miscellaneous foods,Miscellaneous foods,Consumer unit characteristics:,1966.0,87.2,1.7,5,High,Food_at_Home,117818.0,1.6686754146225533
+2023,150k_to_200k,Consumer unit characteristics: > Miscellaneous household equipment,Miscellaneous household equipment,Consumer unit characteristics:,2154.0,317.53,1.8,5,High,Housing,117818.0,1.8282435621042628
+2023,150k_to_200k,Consumer unit characteristics: > Mortgage interest and charges,Mortgage interest and charges,Consumer unit characteristics:,6517.0,244.52,5.5,5,High,Housing,117818.0,5.531412857118607
+2023,150k_to_200k,Consumer unit characteristics: > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Consumer unit characteristics:,-5610.0,417.59,,5,High,Other,117818.0,-4.761581422193553
+2023,150k_to_200k,Consumer unit characteristics: > Natural gas,Natural gas,Consumer unit characteristics:,713.0,27.79,0.6,5,High,Energy,117818.0,0.6051706869918009
+2023,150k_to_200k,Consumer unit characteristics: > Nonalcoholic beverages,Nonalcoholic beverages,Consumer unit characteristics:,856.0,39.55,0.7,5,High,Food_at_Home,117818.0,0.7265443310869307
+2023,150k_to_200k,Consumer unit characteristics: > Other apparel products and services,Other apparel products and services,Consumer unit characteristics:,467.0,81.73,0.4,5,High,Apparel,117818.0,0.39637406847850076
+2023,150k_to_200k,Consumer unit characteristics: > Other dairy products,Other dairy products,Consumer unit characteristics:,628.0,36.45,0.5,5,High,Food_at_Home,117818.0,0.5330255139282623
+2023,150k_to_200k,"Consumer unit characteristics: > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Consumer unit characteristics:,,c/,c/,5,High,Recreation,117818.0,
+2023,150k_to_200k,Consumer unit characteristics: > Other food at home,Other food at home,Consumer unit characteristics:,3550.0,120.71,3.0,5,High,Food_at_Home,117818.0,3.0131219338301447
+2023,150k_to_200k,Consumer unit characteristics: > Other household expenses,Other household expenses,Consumer unit characteristics:,1916.0,69.63,1.6,5,High,Other,117818.0,1.6262370775263542
+2023,150k_to_200k,Consumer unit characteristics: > Other household products,Other household products,Consumer unit characteristics:,758.0,67.39,0.6,5,High,Housing,117818.0,0.6433651903783802
+2023,150k_to_200k,Consumer unit characteristics: > Other income,Other income,Consumer unit characteristics:,,c/,c/,5,High,Other,117818.0,
+2023,150k_to_200k,Consumer unit characteristics: > Other lodging,Other lodging,Consumer unit characteristics:,2198.0,138.44,1.9,5,High,Housing,117818.0,1.8655892987489178
+2023,150k_to_200k,Consumer unit characteristics: > Other meats,Other meats,Consumer unit characteristics:,177.0,14.61,0.2,5,High,Food_at_Home,117818.0,0.15023171332054525
+2023,150k_to_200k,Consumer unit characteristics: > Other money receipts,Other money receipts,Consumer unit characteristics:,,c/,,5,High,Other,117818.0,
+2023,150k_to_200k,Consumer unit characteristics: > Other taxes,Other taxes,Consumer unit characteristics:,141.0,27.27,0.1,5,High,Other,117818.0,0.11967611061128182
+2023,150k_to_200k,Consumer unit characteristics: > Other vehicle expenses,Other vehicle expenses,Consumer unit characteristics:,5828.0,164.69,4.9,5,High,Transportation,117818.0,4.946612571932981
+2023,150k_to_200k,Consumer unit characteristics: > Other vehicles,Other vehicles,Consumer unit characteristics:,,c/,c/,5,High,Other,117818.0,
+2023,150k_to_200k,Consumer unit characteristics: > Owned dwellings,Owned dwellings,Consumer unit characteristics:,14305.0,524.51,12.1,5,High,Housing,117818.0,12.141608243222597
+2023,150k_to_200k,Consumer unit characteristics: > Pensions and Social Security,Pensions and Social Security,Consumer unit characteristics:,17909.0,448.66,15.2,5,High,Insurance,117818.0,15.200563581116638
+2023,150k_to_200k,Consumer unit characteristics: > Personal care products and services,Personal care products and services,Consumer unit characteristics:,1409.0,61.25,1.2,5,High,Personal_Care,117818.0,1.1959123393708941
+2023,150k_to_200k,Consumer unit characteristics: > Personal insurance and pensions,Personal insurance and pensions,Consumer unit characteristics:,18754.0,460.67,15.9,5,High,Insurance,117818.0,15.917771478042406
+2023,150k_to_200k,Consumer unit characteristics: > Personal services,Personal services,Consumer unit characteristics:,962.0,164.01,0.8,5,High,Housing,117818.0,0.8165136057308731
+2023,150k_to_200k,Consumer unit characteristics: > Personal taxes (contains some imputed values) b/,Personal taxes (contains some imputed values) b/,Consumer unit characteristics:,24052.0,302.52,14.0,5,High,Other,117818.0,20.41453767675567
+2023,150k_to_200k,Consumer unit characteristics: > Pets,Pets,Consumer unit characteristics:,1503.0,189.27,1.3,5,High,Other,117818.0,1.2756964131117485
+2023,150k_to_200k,"Consumer unit characteristics: > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Consumer unit characteristics:,1769.0,200.3,1.5,5,High,Other,117818.0,1.5014683664635284
+2023,150k_to_200k,Consumer unit characteristics: > Pork,Pork,Consumer unit characteristics:,291.0,22.1,0.2,5,High,Food_at_Home,117818.0,0.24699112189987948
+2023,150k_to_200k,Consumer unit characteristics: > Postage and stationery,Postage and stationery,Consumer unit characteristics:,155.0,22.4,0.1,5,High,Housing,117818.0,0.1315588449982176
+2023,150k_to_200k,Consumer unit characteristics: > Poultry,Poultry,Consumer unit characteristics:,326.0,34.38,0.3,5,High,Food_at_Home,117818.0,0.27669795786721896
+2023,150k_to_200k,Consumer unit characteristics: > Processed fruits and vegetables,Processed fruits and vegetables,Consumer unit characteristics:,207.0,14.15,0.2,5,High,Other,117818.0,0.1756947155782648
+2023,150k_to_200k,Consumer unit characteristics: > Property taxes,Property taxes,Consumer unit characteristics:,4381.0,114.31,3.7,5,High,Housing,117818.0,3.7184470963689757
+2023,150k_to_200k,Consumer unit characteristics: > Public and other transportation,Public and other transportation,Consumer unit characteristics:,2071.0,163.76,1.8,5,High,Transportation,117818.0,1.7577959225245718
+2023,150k_to_200k,"Consumer unit characteristics: > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Consumer unit characteristics:,,c/,c/,5,High,Other,117818.0,
+2023,150k_to_200k,Consumer unit characteristics: > Reading,Reading,Consumer unit characteristics:,173.0,14.04,0.1,5,High,Recreation,117818.0,0.14683664635284932
+2023,150k_to_200k,Consumer unit characteristics: > Rented dwellings,Rented dwellings,Consumer unit characteristics:,4076.0,547.05,3.5,5,High,Housing,117818.0,3.459573240082161
+2023,150k_to_200k,"Consumer unit characteristics: > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Consumer unit characteristics:,135.0,13.83,0.1,5,High,Other,117818.0,0.11458351015973789
+2023,150k_to_200k,Consumer unit characteristics: > Self-employment income,Self-employment income,Consumer unit characteristics:,10494.0,1310.34,6.1,5,High,Other,117818.0,8.906958189750293
+2023,150k_to_200k,Consumer unit characteristics: > Shelter,Shelter,Consumer unit characteristics:,20579.0,633.28,17.5,5,High,Housing,117818.0,17.466770782053676
+2023,150k_to_200k,Consumer unit characteristics: > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Consumer unit characteristics:,222.0,22.48,0.2,5,High,Other,117818.0,0.18842621670712456
+2023,150k_to_200k,"Consumer unit characteristics: > Social Security, private and government retirement","Social Security, private and government retirement",Consumer unit characteristics:,9853.0,949.24,5.8,5,High,Other,117818.0,8.362898708177019
+2023,150k_to_200k,Consumer unit characteristics: > State and local income taxes b/,State and local income taxes b/,Consumer unit characteristics:,5233.0,223.27,3.1,5,High,Other,117818.0,4.4415963604882105
+2023,150k_to_200k,Consumer unit characteristics: > Sugar and other sweets,Sugar and other sweets,Consumer unit characteristics:,336.0,22.82,0.3,5,High,Food_at_Home,117818.0,0.28518562528645874
+2023,150k_to_200k,Consumer unit characteristics: > Telephone services,Telephone services,Consumer unit characteristics:,1896.0,48.53,1.6,5,High,Communication,117818.0,1.6092617426878744
+2023,150k_to_200k,Consumer unit characteristics: > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Consumer unit characteristics:,324.0,34.24,0.3,5,High,Tobacco,117818.0,0.27500042438337097
+2023,150k_to_200k,"Consumer unit characteristics: > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Consumer unit characteristics:,266.0,34.04,0.2,5,High,Other,117818.0,0.22577195335177985
+2023,150k_to_200k,Consumer unit characteristics: > Transportation,Transportation,Consumer unit characteristics:,21137.0,1584.85,17.9,5,High,Transportation,117818.0,17.94038262404726
+2023,150k_to_200k,"Consumer unit characteristics: > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Consumer unit characteristics:,,c/,c/,5,High,Other,117818.0,
+2023,150k_to_200k,"Consumer unit characteristics: > Utilities, fuels, and public services","Utilities, fuels, and public services",Consumer unit characteristics:,5983.0,100.66,5.1,5,High,Energy,117818.0,5.078171416931198
+2023,150k_to_200k,Consumer unit characteristics: > Vehicle finance charges,Vehicle finance charges,Consumer unit characteristics:,672.0,41.27,0.6,5,High,Transportation,117818.0,0.5703712505729175
+2023,150k_to_200k,Consumer unit characteristics: > Vehicle insurance,Vehicle insurance,Consumer unit characteristics:,2398.0,74.26,2.0,5,High,Transportation,117818.0,2.0353426471337146
+2023,150k_to_200k,Consumer unit characteristics: > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Consumer unit characteristics:,9498.0,1503.57,8.1,5,High,Transportation,117818.0,8.061586514794005
+2023,150k_to_200k,"Consumer unit characteristics: > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Consumer unit characteristics:,1233.0,95.55,1.0,5,High,Transportation,117818.0,1.046529392792273
+2023,150k_to_200k,Consumer unit characteristics: > Wages and salaries,Wages and salaries,Consumer unit characteristics:,146088.0,1916.05,85.3,5,High,Other,117818.0,123.99463579419103
+2023,150k_to_200k,Consumer unit characteristics: > Water and other public services,Water and other public services,Consumer unit characteristics:,1030.0,32.37,0.9,5,High,Housing,117818.0,0.874229744181704
+2023,150k_to_200k,Consumer unit characteristics: > Women and girls,Women and girls,Consumer unit characteristics:,888.0,102.4,0.8,5,High,Apparel,117818.0,0.7537048668284982
+2023,150k_to_200k,"Consumer unit characteristics: > Women, 16 and over","Women, 16 and over",Consumer unit characteristics:,748.0,87.29,0.6,5,High,Other,117818.0,0.6348775229591404
+2023,15k_to_30k,Consumer unit characteristics: > Alcoholic beverages,Alcoholic beverages,Consumer unit characteristics:,203.0,25.37,0.6,1,Low,Alcohol,35587.0,0.5704330232950234
+2023,15k_to_30k,Consumer unit characteristics: > Apparel and services,Apparel and services,Consumer unit characteristics:,929.0,116.28,2.6,1,Low,Apparel,35587.0,2.610503835670329
+2023,15k_to_30k,Consumer unit characteristics: > Audio and visual equipment and services,Audio and visual equipment and services,Consumer unit characteristics:,634.0,30.16,1.8,1,Low,Other,35587.0,1.7815494422120437
+2023,15k_to_30k,Consumer unit characteristics: > Average annual expenditures,Average annual expenditures,Consumer unit characteristics:,35587.0,1054.11,,1,Low,Total,35587.0,100.0
+2023,15k_to_30k,Consumer unit characteristics: > Bakery products,Bakery products,Consumer unit characteristics:,321.0,20.59,0.9,1,Low,Food_at_Home,35587.0,0.9020147806783375
+2023,15k_to_30k,Consumer unit characteristics: > Beef,Beef,Consumer unit characteristics:,225.0,31.22,0.6,1,Low,Food_at_Home,35587.0,0.63225335094276
+2023,15k_to_30k,"Consumer unit characteristics: > Boys, 2 to 15","Boys, 2 to 15",Consumer unit characteristics:,,c/,c/,1,Low,Other,35587.0,
+2023,15k_to_30k,"Consumer unit characteristics: > Cars and trucks, new","Cars and trucks, new",Consumer unit characteristics:,,c/,c/,1,Low,Other,35587.0,
+2023,15k_to_30k,"Consumer unit characteristics: > Cars and trucks, used","Cars and trucks, used",Consumer unit characteristics:,852.0,188.65,2.4,1,Low,Other,35587.0,2.3941326889032513
+2023,15k_to_30k,Consumer unit characteristics: > Cash contributions,Cash contributions,Consumer unit characteristics:,940.0,88.59,2.6,1,Low,Other,35587.0,2.641413999494197
+2023,15k_to_30k,Consumer unit characteristics: > Cellular phone service,Cellular phone service,Consumer unit characteristics:,733.0,21.18,2.1,1,Low,Communication,35587.0,2.059740916626858
+2023,15k_to_30k,Consumer unit characteristics: > Cereals and bakery products,Cereals and bakery products,Consumer unit characteristics:,451.0,28.66,1.3,1,Low,Food_at_Home,35587.0,1.2673167167785988
+2023,15k_to_30k,Consumer unit characteristics: > Cereals and cereal products,Cereals and cereal products,Consumer unit characteristics:,129.0,10.36,0.4,1,Low,Food_at_Home,35587.0,0.3624919212071824
+2023,15k_to_30k,Consumer unit characteristics: > Children under 2,Children under 2,Consumer unit characteristics:,,c/,c/,1,Low,Apparel,35587.0,
+2023,15k_to_30k,Consumer unit characteristics: > Dairy products,Dairy products,Consumer unit characteristics:,363.0,18.98,1.0,1,Low,Food_at_Home,35587.0,1.0200354061876529
+2023,15k_to_30k,Consumer unit characteristics: > Drugs,Drugs,Consumer unit characteristics:,433.0,36.08,1.2,1,Low,Medical_Care,35587.0,1.2167364487031782
+2023,15k_to_30k,Consumer unit characteristics: > Education,Education,Consumer unit characteristics:,452.0,106.74,1.3,1,Low,Education,35587.0,1.2701267316716778
+2023,15k_to_30k,Consumer unit characteristics: > Eggs,Eggs,Consumer unit characteristics:,56.0,6.27,0.2,1,Low,Food_at_Home,35587.0,0.15736083401242026
+2023,15k_to_30k,Consumer unit characteristics: > Electricity,Electricity,Consumer unit characteristics:,1386.0,35.89,3.9,1,Low,Energy,35587.0,3.894680641807401
+2023,15k_to_30k,Consumer unit characteristics: > Entertainment,Entertainment,Consumer unit characteristics:,1513.0,181.36,4.3,1,Low,Recreation,35587.0,4.251552533228426
+2023,15k_to_30k,Consumer unit characteristics: > Estimated market value of owned home,Estimated market value of owned home,Consumer unit characteristics:,158711.0,5966.24,,1,Low,Other,35587.0,445.9802736954506
+2023,15k_to_30k,Consumer unit characteristics: > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Consumer unit characteristics:,900.0,27.67,,1,Low,Other,35587.0,2.52901340377104
+2023,15k_to_30k,Consumer unit characteristics: > Fats and oils,Fats and oils,Consumer unit characteristics:,87.0,8.4,0.2,1,Low,Food_at_Home,35587.0,0.2444712956978672
+2023,15k_to_30k,Consumer unit characteristics: > Federal income taxes b/,Federal income taxes b/,Consumer unit characteristics:,-520.0,128.22,-2.3,1,Low,Other,35587.0,-1.4612077444010452
+2023,15k_to_30k,Consumer unit characteristics: > Fees and admissions,Fees and admissions,Consumer unit characteristics:,178.0,29.96,0.5,1,Low,Recreation,35587.0,0.5001826509680501
+2023,15k_to_30k,Consumer unit characteristics: > Fish and seafood,Fish and seafood,Consumer unit characteristics:,102.0,13.29,0.3,1,Low,Food_at_Home,35587.0,0.2866215190940512
+2023,15k_to_30k,Consumer unit characteristics: > Floor coverings,Floor coverings,Consumer unit characteristics:,7.0,1.56,d/,1,Low,Housing,35587.0,0.019670104251552533
+2023,15k_to_30k,Consumer unit characteristics: > Food,Food,Consumer unit characteristics:,5181.0,233.61,14.6,1,Low,Food,35587.0,14.558687161041952
+2023,15k_to_30k,Consumer unit characteristics: > Food at home,Food at home,Consumer unit characteristics:,3624.0,185.0,10.2,1,Low,Food_at_Home,35587.0,10.183493972518054
+2023,15k_to_30k,Consumer unit characteristics: > Food away from home,Food away from home,Consumer unit characteristics:,1556.0,98.23,4.4,1,Low,Food_Away,35587.0,4.37238317363082
+2023,15k_to_30k,Consumer unit characteristics: > Food prepared by consumer unit on out of town trips,Food prepared by consumer unit on out of town trips,Consumer unit characteristics:,31.0,6.8,0.1,1,Low,Other,35587.0,0.08711046168544694
+2023,15k_to_30k,Consumer unit characteristics: > Footwear,Footwear,Consumer unit characteristics:,201.0,33.52,0.6,1,Low,Apparel,35587.0,0.5648129935088656
+2023,15k_to_30k,Consumer unit characteristics: > Fresh fruits,Fresh fruits,Consumer unit characteristics:,228.0,13.99,0.6,1,Low,Food_at_Home,35587.0,0.6406833956219967
+2023,15k_to_30k,Consumer unit characteristics: > Fresh milk and cream,Fresh milk and cream,Consumer unit characteristics:,98.0,7.77,0.3,1,Low,Food_at_Home,35587.0,0.2753814595217355
+2023,15k_to_30k,Consumer unit characteristics: > Fresh vegetables,Fresh vegetables,Consumer unit characteristics:,228.0,20.48,0.6,1,Low,Food_at_Home,35587.0,0.6406833956219967
+2023,15k_to_30k,Consumer unit characteristics: > Fruits and vegetables,Fruits and vegetables,Consumer unit characteristics:,571.0,34.43,1.6,1,Low,Food_at_Home,35587.0,1.604518503948071
+2023,15k_to_30k,Consumer unit characteristics: > Fuel oil and other fuels,Fuel oil and other fuels,Consumer unit characteristics:,79.0,16.79,0.2,1,Low,Energy,35587.0,0.22199117655323572
+2023,15k_to_30k,Consumer unit characteristics: > Furniture,Furniture,Consumer unit characteristics:,260.0,38.27,0.7,1,Low,Housing,35587.0,0.7306038722005226
+2023,15k_to_30k,Consumer unit characteristics: > Gasoline,Gasoline,Consumer unit characteristics:,1386.0,36.6,3.9,1,Low,Energy,35587.0,3.894680641807401
+2023,15k_to_30k,Consumer unit characteristics: > Gasoline and other fuels,Gasoline and other fuels,Consumer unit characteristics:,1480.0,39.43,4.2,1,Low,Other,35587.0,4.158822041756821
+2023,15k_to_30k,"Consumer unit characteristics: > Girls, 2 to 15","Girls, 2 to 15",Consumer unit characteristics:,,c/,c/,1,Low,Other,35587.0,
+2023,15k_to_30k,Consumer unit characteristics: > Health insurance,Health insurance,Consumer unit characteristics:,2845.0,73.34,8.0,1,Low,Medical_Care,35587.0,7.994492370809565
+2023,15k_to_30k,Consumer unit characteristics: > Healthcare,Healthcare,Consumer unit characteristics:,4248.0,204.43,11.9,1,Low,Medical_Care,35587.0,11.936943265799309
+2023,15k_to_30k,Consumer unit characteristics: > Household furnishings and equipment,Household furnishings and equipment,Consumer unit characteristics:,1098.0,109.85,3.1,1,Low,Housing,35587.0,3.085396352600669
+2023,15k_to_30k,Consumer unit characteristics: > Household operations,Household operations,Consumer unit characteristics:,875.0,38.33,2.5,1,Low,Housing,35587.0,2.4587630314440667
+2023,15k_to_30k,Consumer unit characteristics: > Household textiles,Household textiles,Consumer unit characteristics:,82.0,15.44,0.2,1,Low,Other,35587.0,0.23042122123247255
+2023,15k_to_30k,Consumer unit characteristics: > Housekeeping supplies,Housekeeping supplies,Consumer unit characteristics:,513.0,37.54,1.4,1,Low,Housing,35587.0,1.4415376401494928
+2023,15k_to_30k,Consumer unit characteristics: > Housing,Housing,Consumer unit characteristics:,14787.0,374.4,41.6,1,Low,Housing,35587.0,41.55169022395819
+2023,15k_to_30k,Consumer unit characteristics: > Income after taxes b/,Income after taxes b/,Consumer unit characteristics:,23211.0,294.84,102.3,1,Low,Other,35587.0,65.22325568325512
+2023,15k_to_30k,Consumer unit characteristics: > Income before taxes,Income before taxes,Consumer unit characteristics:,22684.0,254.94,,1,Low,Other,35587.0,63.74237783460253
+2023,15k_to_30k,"Consumer unit characteristics: > Interest, dividends, rental income, and other property income","Interest, dividends, rental income, and other property income",Consumer unit characteristics:,310.0,56.48,1.4,1,Low,Other,35587.0,0.8711046168544694
+2023,15k_to_30k,Consumer unit characteristics: > Laundry and cleaning products (new UCC Q20231),Laundry and cleaning products (new UCC Q20231),Consumer unit characteristics:,141.0,18.83,0.4,1,Low,Other,35587.0,0.3962120999241296
+2023,15k_to_30k,Consumer unit characteristics: > Life and other personal insurance,Life and other personal insurance,Consumer unit characteristics:,232.0,19.96,0.7,1,Low,Insurance,35587.0,0.6519234551943125
+2023,15k_to_30k,Consumer unit characteristics: > Maintenance and repairs,Maintenance and repairs,Consumer unit characteristics:,475.0,31.93,1.3,1,Low,Transportation,35587.0,1.3347570742124935
+2023,15k_to_30k,"Consumer unit characteristics: > Maintenance, repairs, insurance, and other expenses","Maintenance, repairs, insurance, and other expenses",Consumer unit characteristics:,1539.0,141.48,4.3,1,Low,Other,35587.0,4.3246129204484784
+2023,15k_to_30k,Consumer unit characteristics: > Major appliances,Major appliances,Consumer unit characteristics:,159.0,14.68,0.4,1,Low,Housing,35587.0,0.4467923679995504
+2023,15k_to_30k,"Consumer unit characteristics: > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Consumer unit characteristics:,782.0,52.78,2.2,1,Low,Food_at_Home,35587.0,2.197431646387726
+2023,15k_to_30k,Consumer unit characteristics: > Medical services,Medical services,Consumer unit characteristics:,743.0,144.66,2.1,1,Low,Medical_Care,35587.0,2.0878410655576474
+2023,15k_to_30k,Consumer unit characteristics: > Medical supplies,Medical supplies,Consumer unit characteristics:,228.0,40.78,0.6,1,Low,Medical_Care,35587.0,0.6406833956219967
+2023,15k_to_30k,Consumer unit characteristics: > Men and boys,Men and boys,Consumer unit characteristics:,238.0,48.16,0.7,1,Low,Apparel,35587.0,0.6687835445527862
+2023,15k_to_30k,"Consumer unit characteristics: > Men, 16 and over","Men, 16 and over",Consumer unit characteristics:,197.0,41.54,0.6,1,Low,Other,35587.0,0.5535729339365499
+2023,15k_to_30k,Consumer unit characteristics: > Miscellaneous,Miscellaneous,Consumer unit characteristics:,496.0,56.47,1.4,1,Low,Other,35587.0,1.393767386967151
+2023,15k_to_30k,Consumer unit characteristics: > Miscellaneous foods,Miscellaneous foods,Consumer unit characteristics:,748.0,49.84,2.1,1,Low,Food_at_Home,35587.0,2.1018911400230422
+2023,15k_to_30k,Consumer unit characteristics: > Miscellaneous household equipment,Miscellaneous household equipment,Consumer unit characteristics:,516.0,70.78,1.4,1,Low,Housing,35587.0,1.4499676848287295
+2023,15k_to_30k,Consumer unit characteristics: > Mortgage interest and charges,Mortgage interest and charges,Consumer unit characteristics:,794.0,67.03,2.2,1,Low,Housing,35587.0,2.231151825104673
+2023,15k_to_30k,Consumer unit characteristics: > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Consumer unit characteristics:,-778.0,87.32,,1,Low,Other,35587.0,-2.18619158681541
+2023,15k_to_30k,Consumer unit characteristics: > Natural gas,Natural gas,Consumer unit characteristics:,343.0,26.01,1.0,1,Low,Energy,35587.0,0.9638351083260742
+2023,15k_to_30k,Consumer unit characteristics: > Nonalcoholic beverages,Nonalcoholic beverages,Consumer unit characteristics:,434.0,33.79,1.2,1,Low,Food_at_Home,35587.0,1.219546463596257
+2023,15k_to_30k,Consumer unit characteristics: > Other apparel products and services,Other apparel products and services,Consumer unit characteristics:,125.0,13.56,0.4,1,Low,Apparel,35587.0,0.35125186163486666
+2023,15k_to_30k,Consumer unit characteristics: > Other dairy products,Other dairy products,Consumer unit characteristics:,265.0,15.2,0.7,1,Low,Food_at_Home,35587.0,0.7446539466659173
+2023,15k_to_30k,"Consumer unit characteristics: > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Consumer unit characteristics:,94.0,17.86,0.3,1,Low,Recreation,35587.0,0.26414139994941976
+2023,15k_to_30k,Consumer unit characteristics: > Other food at home,Other food at home,Consumer unit characteristics:,1457.0,88.34,4.1,1,Low,Food_at_Home,35587.0,4.0941916992160055
+2023,15k_to_30k,Consumer unit characteristics: > Other household expenses,Other household expenses,Consumer unit characteristics:,834.0,39.11,2.3,1,Low,Other,35587.0,2.34355242082783
+2023,15k_to_30k,Consumer unit characteristics: > Other household products,Other household products,Consumer unit characteristics:,290.0,24.76,0.8,1,Low,Housing,35587.0,0.8149043189928906
+2023,15k_to_30k,Consumer unit characteristics: > Other income,Other income,Consumer unit characteristics:,,c/,c/,1,Low,Other,35587.0,
+2023,15k_to_30k,Consumer unit characteristics: > Other lodging,Other lodging,Consumer unit characteristics:,305.0,50.3,0.9,1,Low,Housing,35587.0,0.8570545423890746
+2023,15k_to_30k,Consumer unit characteristics: > Other meats,Other meats,Consumer unit characteristics:,89.0,10.94,0.3,1,Low,Food_at_Home,35587.0,0.2500913254840251
+2023,15k_to_30k,Consumer unit characteristics: > Other money receipts,Other money receipts,Consumer unit characteristics:,,c/,,1,Low,Other,35587.0,
+2023,15k_to_30k,Consumer unit characteristics: > Other taxes,Other taxes,Consumer unit characteristics:,59.0,11.44,0.3,1,Low,Other,35587.0,0.16579087869165707
+2023,15k_to_30k,Consumer unit characteristics: > Other vehicle expenses,Other vehicle expenses,Consumer unit characteristics:,1869.0,68.03,5.3,1,Low,Transportation,35587.0,5.251917835164526
+2023,15k_to_30k,Consumer unit characteristics: > Other vehicles,Other vehicles,Consumer unit characteristics:,,c/,c/,1,Low,Other,35587.0,
+2023,15k_to_30k,Consumer unit characteristics: > Owned dwellings,Owned dwellings,Consumer unit characteristics:,3488.0,171.61,9.8,1,Low,Housing,35587.0,9.80133194705932
+2023,15k_to_30k,Consumer unit characteristics: > Pensions and Social Security,Pensions and Social Security,Consumer unit characteristics:,715.0,43.71,2.0,1,Low,Insurance,35587.0,2.0091606485514375
+2023,15k_to_30k,Consumer unit characteristics: > Personal care products and services,Personal care products and services,Consumer unit characteristics:,448.0,30.63,1.3,1,Low,Personal_Care,35587.0,1.2588866720993621
+2023,15k_to_30k,Consumer unit characteristics: > Personal insurance and pensions,Personal insurance and pensions,Consumer unit characteristics:,947.0,43.61,2.7,1,Low,Insurance,35587.0,2.66108410374575
+2023,15k_to_30k,Consumer unit characteristics: > Personal services,Personal services,Consumer unit characteristics:,,c/,c/,1,Low,Housing,35587.0,
+2023,15k_to_30k,Consumer unit characteristics: > Personal taxes (contains some imputed values) b/,Personal taxes (contains some imputed values) b/,Consumer unit characteristics:,,c/,c/,1,Low,Other,35587.0,
+2023,15k_to_30k,Consumer unit characteristics: > Pets,Pets,Consumer unit characteristics:,,c/,c/,1,Low,Other,35587.0,
+2023,15k_to_30k,"Consumer unit characteristics: > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Consumer unit characteristics:,606.0,143.45,1.7,1,Low,Other,35587.0,1.7028690252058336
+2023,15k_to_30k,Consumer unit characteristics: > Pork,Pork,Consumer unit characteristics:,182.0,18.5,0.5,1,Low,Food_at_Home,35587.0,0.5114227105403659
+2023,15k_to_30k,Consumer unit characteristics: > Postage and stationery,Postage and stationery,Consumer unit characteristics:,82.0,9.49,0.2,1,Low,Housing,35587.0,0.23042122123247255
+2023,15k_to_30k,Consumer unit characteristics: > Poultry,Poultry,Consumer unit characteristics:,127.0,11.68,0.4,1,Low,Food_at_Home,35587.0,0.35687189142102455
+2023,15k_to_30k,Consumer unit characteristics: > Processed fruits and vegetables,Processed fruits and vegetables,Consumer unit characteristics:,115.0,10.7,0.3,1,Low,Other,35587.0,0.32315171270407733
+2023,15k_to_30k,Consumer unit characteristics: > Property taxes,Property taxes,Consumer unit characteristics:,1154.0,50.22,3.2,1,Low,Housing,35587.0,3.242757186613089
+2023,15k_to_30k,Consumer unit characteristics: > Public and other transportation,Public and other transportation,Consumer unit characteristics:,319.0,42.17,0.9,1,Low,Transportation,35587.0,0.8963947508921797
+2023,15k_to_30k,"Consumer unit characteristics: > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Consumer unit characteristics:,1134.0,118.6,5.0,1,Low,Other,35587.0,3.1865568887515106
+2023,15k_to_30k,Consumer unit characteristics: > Reading,Reading,Consumer unit characteristics:,76.0,16.53,0.2,1,Low,Recreation,35587.0,0.21356113187399892
+2023,15k_to_30k,Consumer unit characteristics: > Rented dwellings,Rented dwellings,Consumer unit characteristics:,5286.0,240.29,14.9,1,Low,Housing,35587.0,14.85373872481524
+2023,15k_to_30k,"Consumer unit characteristics: > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Consumer unit characteristics:,142.0,9.48,0.4,1,Low,Other,35587.0,0.3990221148172085
+2023,15k_to_30k,Consumer unit characteristics: > Self-employment income,Self-employment income,Consumer unit characteristics:,,c/,c/,1,Low,Other,35587.0,
+2023,15k_to_30k,Consumer unit characteristics: > Shelter,Shelter,Consumer unit characteristics:,9079.0,303.75,25.5,1,Low,Housing,35587.0,25.512125214263637
+2023,15k_to_30k,Consumer unit characteristics: > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Consumer unit characteristics:,74.0,12.87,0.2,1,Low,Other,35587.0,0.20794110208784108
+2023,15k_to_30k,"Consumer unit characteristics: > Social Security, private and government retirement","Social Security, private and government retirement",Consumer unit characteristics:,12926.0,321.0,57.0,1,Low,Other,35587.0,36.32225250793829
+2023,15k_to_30k,Consumer unit characteristics: > State and local income taxes b/,State and local income taxes b/,Consumer unit characteristics:,,c/,c/,1,Low,Other,35587.0,
+2023,15k_to_30k,Consumer unit characteristics: > Sugar and other sweets,Sugar and other sweets,Consumer unit characteristics:,156.0,11.45,0.4,1,Low,Food_at_Home,35587.0,0.4383623233203136
+2023,15k_to_30k,Consumer unit characteristics: > Telephone services,Telephone services,Consumer unit characteristics:,876.0,22.2,2.5,1,Low,Communication,35587.0,2.4615730463371452
+2023,15k_to_30k,Consumer unit characteristics: > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Consumer unit characteristics:,335.0,31.93,0.9,1,Low,Tobacco,35587.0,0.9413549891814427
+2023,15k_to_30k,"Consumer unit characteristics: > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Consumer unit characteristics:,82.0,14.09,0.2,1,Low,Other,35587.0,0.23042122123247255
+2023,15k_to_30k,Consumer unit characteristics: > Transportation,Transportation,Consumer unit characteristics:,5031.0,230.52,14.1,1,Low,Transportation,35587.0,14.137184927080112
+2023,15k_to_30k,"Consumer unit characteristics: > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Consumer unit characteristics:,227.0,52.31,1.0,1,Low,Other,35587.0,0.6378733807289179
+2023,15k_to_30k,"Consumer unit characteristics: > Utilities, fuels, and public services","Utilities, fuels, and public services",Consumer unit characteristics:,3223.0,72.66,9.1,1,Low,Energy,35587.0,9.056678000393402
+2023,15k_to_30k,Consumer unit characteristics: > Vehicle finance charges,Vehicle finance charges,Consumer unit characteristics:,99.0,9.29,0.3,1,Low,Transportation,35587.0,0.2781914744148144
+2023,15k_to_30k,Consumer unit characteristics: > Vehicle insurance,Vehicle insurance,Consumer unit characteristics:,1003.0,32.63,2.8,1,Low,Transportation,35587.0,2.81844493775817
+2023,15k_to_30k,Consumer unit characteristics: > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Consumer unit characteristics:,1362.0,192.52,3.8,1,Low,Transportation,35587.0,3.827240284373507
+2023,15k_to_30k,"Consumer unit characteristics: > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Consumer unit characteristics:,292.0,33.16,0.8,1,Low,Transportation,35587.0,0.8205243487790486
+2023,15k_to_30k,Consumer unit characteristics: > Wages and salaries,Wages and salaries,Consumer unit characteristics:,7167.0,271.48,31.6,1,Low,Other,35587.0,20.139376738696715
+2023,15k_to_30k,Consumer unit characteristics: > Water and other public services,Water and other public services,Consumer unit characteristics:,538.0,24.29,1.5,1,Low,Housing,35587.0,1.511788012476466
+2023,15k_to_30k,Consumer unit characteristics: > Women and girls,Women and girls,Consumer unit characteristics:,336.0,55.62,0.9,1,Low,Apparel,35587.0,0.9441650040745215
+2023,15k_to_30k,"Consumer unit characteristics: > Women, 16 and over","Women, 16 and over",Consumer unit characteristics:,315.0,52.84,0.9,1,Low,Other,35587.0,0.885154691319864
+2023,30k_to_40k,Consumer unit characteristics: > Alcoholic beverages,Alcoholic beverages,Consumer unit characteristics:,346.0,32.5,0.7,2,Lower_Middle,Alcohol,47027.0,0.7357475492802007
+2023,30k_to_40k,Consumer unit characteristics: > Apparel and services,Apparel and services,Consumer unit characteristics:,1204.0,131.41,2.6,2,Lower_Middle,Apparel,47027.0,2.5602313564548025
+2023,30k_to_40k,Consumer unit characteristics: > Audio and visual equipment and services,Audio and visual equipment and services,Consumer unit characteristics:,944.0,133.93,2.0,2,Lower_Middle,Other,47027.0,2.007357475492802
+2023,30k_to_40k,Consumer unit characteristics: > Average annual expenditures,Average annual expenditures,Consumer unit characteristics:,47027.0,1212.88,,2,Lower_Middle,Total,47027.0,100.0
+2023,30k_to_40k,Consumer unit characteristics: > Bakery products,Bakery products,Consumer unit characteristics:,431.0,31.25,0.9,2,Lower_Middle,Food_at_Home,47027.0,0.9164947795947009
+2023,30k_to_40k,Consumer unit characteristics: > Beef,Beef,Consumer unit characteristics:,241.0,29.52,0.5,2,Lower_Middle,Food_at_Home,47027.0,0.5124715588917005
+2023,30k_to_40k,"Consumer unit characteristics: > Boys, 2 to 15","Boys, 2 to 15",Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Other,47027.0,
+2023,30k_to_40k,"Consumer unit characteristics: > Cars and trucks, new","Cars and trucks, new",Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Other,47027.0,
+2023,30k_to_40k,"Consumer unit characteristics: > Cars and trucks, used","Cars and trucks, used",Consumer unit characteristics:,1813.0,403.15,3.9,2,Lower_Middle,Other,47027.0,3.8552321007081036
+2023,30k_to_40k,Consumer unit characteristics: > Cash contributions,Cash contributions,Consumer unit characteristics:,1410.0,154.82,3.0,2,Lower_Middle,Other,47027.0,2.9982775852170027
+2023,30k_to_40k,Consumer unit characteristics: > Cellular phone service,Cellular phone service,Consumer unit characteristics:,953.0,36.56,2.0,2,Lower_Middle,Communication,47027.0,2.026495417526102
+2023,30k_to_40k,Consumer unit characteristics: > Cereals and bakery products,Cereals and bakery products,Consumer unit characteristics:,603.0,39.96,1.3,2,Lower_Middle,Food_at_Home,47027.0,1.2822421162311013
+2023,30k_to_40k,Consumer unit characteristics: > Cereals and cereal products,Cereals and cereal products,Consumer unit characteristics:,172.0,12.77,0.4,2,Lower_Middle,Food_at_Home,47027.0,0.3657473366364004
+2023,30k_to_40k,Consumer unit characteristics: > Children under 2,Children under 2,Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Apparel,47027.0,
+2023,30k_to_40k,Consumer unit characteristics: > Dairy products,Dairy products,Consumer unit characteristics:,459.0,35.71,1.0,2,Lower_Middle,Food_at_Home,47027.0,0.976035043698301
+2023,30k_to_40k,Consumer unit characteristics: > Drugs,Drugs,Consumer unit characteristics:,446.0,38.66,0.9,2,Lower_Middle,Medical_Care,47027.0,0.948391349650201
+2023,30k_to_40k,Consumer unit characteristics: > Education,Education,Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Education,47027.0,
+2023,30k_to_40k,Consumer unit characteristics: > Eggs,Eggs,Consumer unit characteristics:,66.0,6.11,0.1,2,Lower_Middle,Food_at_Home,47027.0,0.14034490824420012
+2023,30k_to_40k,Consumer unit characteristics: > Electricity,Electricity,Consumer unit characteristics:,1563.0,41.08,3.3,2,Lower_Middle,Energy,47027.0,3.3236225997831035
+2023,30k_to_40k,Consumer unit characteristics: > Entertainment,Entertainment,Consumer unit characteristics:,2510.0,253.86,5.3,2,Lower_Middle,Recreation,47027.0,5.3373593892870055
+2023,30k_to_40k,Consumer unit characteristics: > Estimated market value of owned home,Estimated market value of owned home,Consumer unit characteristics:,185826.0,11063.29,,2,Lower_Middle,Other,47027.0,395.1474684755566
+2023,30k_to_40k,Consumer unit characteristics: > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Consumer unit characteristics:,1031.0,45.55,,2,Lower_Middle,Other,47027.0,2.1923575818147025
+2023,30k_to_40k,Consumer unit characteristics: > Fats and oils,Fats and oils,Consumer unit characteristics:,91.0,10.01,0.2,2,Lower_Middle,Food_at_Home,47027.0,0.1935058583367002
+2023,30k_to_40k,Consumer unit characteristics: > Federal income taxes b/,Federal income taxes b/,Consumer unit characteristics:,-751.0,122.29,-2.2,2,Lower_Middle,Other,47027.0,-1.5969549407787016
+2023,30k_to_40k,Consumer unit characteristics: > Fees and admissions,Fees and admissions,Consumer unit characteristics:,314.0,39.92,0.7,2,Lower_Middle,Recreation,47027.0,0.6677015331618007
+2023,30k_to_40k,Consumer unit characteristics: > Fish and seafood,Fish and seafood,Consumer unit characteristics:,133.0,16.89,0.3,2,Lower_Middle,Food_at_Home,47027.0,0.2828162544921003
+2023,30k_to_40k,Consumer unit characteristics: > Floor coverings,Floor coverings,Consumer unit characteristics:,12.0,2.11,d/,2,Lower_Middle,Housing,47027.0,0.025517256044400024
+2023,30k_to_40k,Consumer unit characteristics: > Food,Food,Consumer unit characteristics:,6665.0,323.48,14.2,2,Lower_Middle,Food,47027.0,14.172709294660516
+2023,30k_to_40k,Consumer unit characteristics: > Food at home,Food at home,Consumer unit characteristics:,4430.0,286.97,9.4,2,Lower_Middle,Food_at_Home,47027.0,9.42012035639101
+2023,30k_to_40k,Consumer unit characteristics: > Food away from home,Food away from home,Consumer unit characteristics:,2235.0,135.78,4.8,2,Lower_Middle,Food_Away,47027.0,4.752588938269505
+2023,30k_to_40k,Consumer unit characteristics: > Food prepared by consumer unit on out of town trips,Food prepared by consumer unit on out of town trips,Consumer unit characteristics:,53.0,11.24,0.1,2,Lower_Middle,Other,47027.0,0.1127012141961001
+2023,30k_to_40k,Consumer unit characteristics: > Footwear,Footwear,Consumer unit characteristics:,263.0,57.89,0.6,2,Lower_Middle,Apparel,47027.0,0.5592531949731006
+2023,30k_to_40k,Consumer unit characteristics: > Fresh fruits,Fresh fruits,Consumer unit characteristics:,311.0,27.96,0.7,2,Lower_Middle,Food_at_Home,47027.0,0.6613222191507007
+2023,30k_to_40k,Consumer unit characteristics: > Fresh milk and cream,Fresh milk and cream,Consumer unit characteristics:,114.0,9.52,0.2,2,Lower_Middle,Food_at_Home,47027.0,0.24241393242180023
+2023,30k_to_40k,Consumer unit characteristics: > Fresh vegetables,Fresh vegetables,Consumer unit characteristics:,287.0,27.09,0.6,2,Lower_Middle,Food_at_Home,47027.0,0.6102877070619006
+2023,30k_to_40k,Consumer unit characteristics: > Fruits and vegetables,Fruits and vegetables,Consumer unit characteristics:,728.0,58.0,1.5,2,Lower_Middle,Food_at_Home,47027.0,1.5480468666936016
+2023,30k_to_40k,Consumer unit characteristics: > Fuel oil and other fuels,Fuel oil and other fuels,Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Energy,47027.0,
+2023,30k_to_40k,Consumer unit characteristics: > Furniture,Furniture,Consumer unit characteristics:,408.0,66.57,0.9,2,Lower_Middle,Housing,47027.0,0.8675867055096008
+2023,30k_to_40k,Consumer unit characteristics: > Gasoline,Gasoline,Consumer unit characteristics:,1813.0,49.41,3.9,2,Lower_Middle,Energy,47027.0,3.8552321007081036
+2023,30k_to_40k,Consumer unit characteristics: > Gasoline and other fuels,Gasoline and other fuels,Consumer unit characteristics:,1964.0,55.72,4.2,2,Lower_Middle,Other,47027.0,4.176324239266805
+2023,30k_to_40k,"Consumer unit characteristics: > Girls, 2 to 15","Girls, 2 to 15",Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Other,47027.0,
+2023,30k_to_40k,Consumer unit characteristics: > Health insurance,Health insurance,Consumer unit characteristics:,3098.0,127.61,6.6,2,Lower_Middle,Medical_Care,47027.0,6.587704935462607
+2023,30k_to_40k,Consumer unit characteristics: > Healthcare,Healthcare,Consumer unit characteristics:,4449.0,192.56,9.5,2,Lower_Middle,Medical_Care,47027.0,9.46052267846131
+2023,30k_to_40k,Consumer unit characteristics: > Household furnishings and equipment,Household furnishings and equipment,Consumer unit characteristics:,1519.0,93.17,3.2,2,Lower_Middle,Housing,47027.0,3.2300593276203036
+2023,30k_to_40k,Consumer unit characteristics: > Household operations,Household operations,Consumer unit characteristics:,1198.0,91.72,2.5,2,Lower_Middle,Housing,47027.0,2.5474727284326026
+2023,30k_to_40k,Consumer unit characteristics: > Household textiles,Household textiles,Consumer unit characteristics:,69.0,10.15,0.1,2,Lower_Middle,Other,47027.0,0.14672422225530016
+2023,30k_to_40k,Consumer unit characteristics: > Housekeeping supplies,Housekeeping supplies,Consumer unit characteristics:,697.0,77.66,1.5,2,Lower_Middle,Housing,47027.0,1.4821272885789014
+2023,30k_to_40k,Consumer unit characteristics: > Housing,Housing,Consumer unit characteristics:,18348.0,381.19,39.0,2,Lower_Middle,Housing,47027.0,39.01588449188764
+2023,30k_to_40k,Consumer unit characteristics: > Income after taxes b/,Income after taxes b/,Consumer unit characteristics:,35538.0,462.31,101.8,2,Lower_Middle,Other,47027.0,75.56935377549068
+2023,30k_to_40k,Consumer unit characteristics: > Income before taxes,Income before taxes,Consumer unit characteristics:,34918.0,442.56,,2,Lower_Middle,Other,47027.0,74.25096221319667
+2023,30k_to_40k,"Consumer unit characteristics: > Interest, dividends, rental income, and other property income","Interest, dividends, rental income, and other property income",Consumer unit characteristics:,675.0,121.18,1.9,2,Lower_Middle,Other,47027.0,1.4353456524975015
+2023,30k_to_40k,Consumer unit characteristics: > Laundry and cleaning products (new UCC Q20231),Laundry and cleaning products (new UCC Q20231),Consumer unit characteristics:,192.0,29.45,0.4,2,Lower_Middle,Other,47027.0,0.4082760967104004
+2023,30k_to_40k,Consumer unit characteristics: > Life and other personal insurance,Life and other personal insurance,Consumer unit characteristics:,335.0,41.74,0.7,2,Lower_Middle,Insurance,47027.0,0.7123567312395007
+2023,30k_to_40k,Consumer unit characteristics: > Maintenance and repairs,Maintenance and repairs,Consumer unit characteristics:,652.0,52.03,1.4,2,Lower_Middle,Transportation,47027.0,1.3864375784124015
+2023,30k_to_40k,"Consumer unit characteristics: > Maintenance, repairs, insurance, and other expenses","Maintenance, repairs, insurance, and other expenses",Consumer unit characteristics:,1880.0,242.31,4.0,2,Lower_Middle,Other,47027.0,3.9977034469560038
+2023,30k_to_40k,Consumer unit characteristics: > Major appliances,Major appliances,Consumer unit characteristics:,295.0,37.07,0.6,2,Lower_Middle,Housing,47027.0,0.6272992110915007
+2023,30k_to_40k,"Consumer unit characteristics: > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Consumer unit characteristics:,866.0,77.94,1.8,2,Lower_Middle,Food_at_Home,47027.0,1.8414953112042018
+2023,30k_to_40k,Consumer unit characteristics: > Medical services,Medical services,Consumer unit characteristics:,698.0,82.36,1.5,2,Lower_Middle,Medical_Care,47027.0,1.4842537265826015
+2023,30k_to_40k,Consumer unit characteristics: > Medical supplies,Medical supplies,Consumer unit characteristics:,207.0,31.46,0.4,2,Lower_Middle,Medical_Care,47027.0,0.44017266676590044
+2023,30k_to_40k,Consumer unit characteristics: > Men and boys,Men and boys,Consumer unit characteristics:,223.0,29.18,0.5,2,Lower_Middle,Apparel,47027.0,0.4741956748251005
+2023,30k_to_40k,"Consumer unit characteristics: > Men, 16 and over","Men, 16 and over",Consumer unit characteristics:,180.0,22.38,0.4,2,Lower_Middle,Other,47027.0,0.38275884066600036
+2023,30k_to_40k,Consumer unit characteristics: > Miscellaneous,Miscellaneous,Consumer unit characteristics:,789.0,151.87,1.7,2,Lower_Middle,Other,47027.0,1.6777595849193017
+2023,30k_to_40k,Consumer unit characteristics: > Miscellaneous foods,Miscellaneous foods,Consumer unit characteristics:,957.0,71.3,2.0,2,Lower_Middle,Food_at_Home,47027.0,2.035001169540902
+2023,30k_to_40k,Consumer unit characteristics: > Miscellaneous household equipment,Miscellaneous household equipment,Consumer unit characteristics:,636.0,34.25,1.4,2,Lower_Middle,Housing,47027.0,1.3524145703532013
+2023,30k_to_40k,Consumer unit characteristics: > Mortgage interest and charges,Mortgage interest and charges,Consumer unit characteristics:,1265.0,139.87,2.7,2,Lower_Middle,Housing,47027.0,2.689944074680503
+2023,30k_to_40k,Consumer unit characteristics: > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Consumer unit characteristics:,-1037.0,103.08,,2,Lower_Middle,Other,47027.0,-2.205116209836902
+2023,30k_to_40k,Consumer unit characteristics: > Natural gas,Natural gas,Consumer unit characteristics:,435.0,28.68,0.9,2,Lower_Middle,Energy,47027.0,0.925000531609501
+2023,30k_to_40k,Consumer unit characteristics: > Nonalcoholic beverages,Nonalcoholic beverages,Consumer unit characteristics:,514.0,38.74,1.1,2,Lower_Middle,Food_at_Home,47027.0,1.092989133901801
+2023,30k_to_40k,Consumer unit characteristics: > Other apparel products and services,Other apparel products and services,Consumer unit characteristics:,165.0,23.23,0.4,2,Lower_Middle,Apparel,47027.0,0.35086227061050035
+2023,30k_to_40k,Consumer unit characteristics: > Other dairy products,Other dairy products,Consumer unit characteristics:,344.0,29.67,0.7,2,Lower_Middle,Food_at_Home,47027.0,0.7314946732728008
+2023,30k_to_40k,"Consumer unit characteristics: > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Recreation,47027.0,
+2023,30k_to_40k,Consumer unit characteristics: > Other food at home,Other food at home,Consumer unit characteristics:,1774.0,122.35,3.8,2,Lower_Middle,Food_at_Home,47027.0,3.772301018563804
+2023,30k_to_40k,Consumer unit characteristics: > Other household expenses,Other household expenses,Consumer unit characteristics:,1074.0,83.13,2.3,2,Lower_Middle,Other,47027.0,2.2837944159738024
+2023,30k_to_40k,Consumer unit characteristics: > Other household products,Other household products,Consumer unit characteristics:,421.0,56.65,0.9,2,Lower_Middle,Housing,47027.0,0.895230399557701
+2023,30k_to_40k,Consumer unit characteristics: > Other income,Other income,Consumer unit characteristics:,276.0,62.88,0.8,2,Lower_Middle,Other,47027.0,0.5868968890212006
+2023,30k_to_40k,Consumer unit characteristics: > Other lodging,Other lodging,Consumer unit characteristics:,509.0,64.08,1.1,2,Lower_Middle,Housing,47027.0,1.0823569438833012
+2023,30k_to_40k,Consumer unit characteristics: > Other meats,Other meats,Consumer unit characteristics:,99.0,10.85,0.2,2,Lower_Middle,Food_at_Home,47027.0,0.2105173623663002
+2023,30k_to_40k,Consumer unit characteristics: > Other money receipts,Other money receipts,Consumer unit characteristics:,,c/,,2,Lower_Middle,Other,47027.0,
+2023,30k_to_40k,Consumer unit characteristics: > Other taxes,Other taxes,Consumer unit characteristics:,43.0,4.48,0.1,2,Lower_Middle,Other,47027.0,0.0914368341591001
+2023,30k_to_40k,Consumer unit characteristics: > Other vehicle expenses,Other vehicle expenses,Consumer unit characteristics:,2619.0,104.63,5.6,2,Lower_Middle,Transportation,47027.0,5.569141131690306
+2023,30k_to_40k,Consumer unit characteristics: > Other vehicles,Other vehicles,Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Other,47027.0,
+2023,30k_to_40k,Consumer unit characteristics: > Owned dwellings,Owned dwellings,Consumer unit characteristics:,4632.0,321.78,9.8,2,Lower_Middle,Housing,47027.0,9.84966083313841
+2023,30k_to_40k,Consumer unit characteristics: > Pensions and Social Security,Pensions and Social Security,Consumer unit characteristics:,1701.0,91.1,3.6,2,Lower_Middle,Insurance,47027.0,3.6170710442937035
+2023,30k_to_40k,Consumer unit characteristics: > Personal care products and services,Personal care products and services,Consumer unit characteristics:,594.0,54.21,1.3,2,Lower_Middle,Personal_Care,47027.0,1.2631041741978013
+2023,30k_to_40k,Consumer unit characteristics: > Personal insurance and pensions,Personal insurance and pensions,Consumer unit characteristics:,2036.0,107.44,4.3,2,Lower_Middle,Insurance,47027.0,4.329427775533205
+2023,30k_to_40k,Consumer unit characteristics: > Personal services,Personal services,Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Housing,47027.0,
+2023,30k_to_40k,Consumer unit characteristics: > Personal taxes (contains some imputed values) b/,Personal taxes (contains some imputed values) b/,Consumer unit characteristics:,-620.0,137.03,-1.8,2,Lower_Middle,Other,47027.0,-1.3183915622940012
+2023,30k_to_40k,Consumer unit characteristics: > Pets,Pets,Consumer unit characteristics:,655.0,85.61,1.4,2,Lower_Middle,Other,47027.0,1.3928168924235014
+2023,30k_to_40k,"Consumer unit characteristics: > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Consumer unit characteristics:,787.0,90.64,1.7,2,Lower_Middle,Other,47027.0,1.6735067089119018
+2023,30k_to_40k,Consumer unit characteristics: > Pork,Pork,Consumer unit characteristics:,184.0,21.38,0.4,2,Lower_Middle,Food_at_Home,47027.0,0.3912645926808004
+2023,30k_to_40k,Consumer unit characteristics: > Postage and stationery,Postage and stationery,Consumer unit characteristics:,84.0,13.98,0.2,2,Lower_Middle,Housing,47027.0,0.1786207923108002
+2023,30k_to_40k,Consumer unit characteristics: > Poultry,Poultry,Consumer unit characteristics:,144.0,17.95,0.3,2,Lower_Middle,Food_at_Home,47027.0,0.30620707253280033
+2023,30k_to_40k,Consumer unit characteristics: > Processed fruits and vegetables,Processed fruits and vegetables,Consumer unit characteristics:,131.0,13.59,0.3,2,Lower_Middle,Other,47027.0,0.2785633784847003
+2023,30k_to_40k,Consumer unit characteristics: > Property taxes,Property taxes,Consumer unit characteristics:,1486.0,78.69,3.2,2,Lower_Middle,Housing,47027.0,3.159886873498203
+2023,30k_to_40k,Consumer unit characteristics: > Public and other transportation,Public and other transportation,Consumer unit characteristics:,534.0,84.12,1.1,2,Lower_Middle,Transportation,47027.0,1.135517893975801
+2023,30k_to_40k,"Consumer unit characteristics: > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Consumer unit characteristics:,776.0,94.68,2.2,2,Lower_Middle,Other,47027.0,1.6501158908712017
+2023,30k_to_40k,Consumer unit characteristics: > Reading,Reading,Consumer unit characteristics:,68.0,12.37,0.1,2,Lower_Middle,Recreation,47027.0,0.14459778425160014
+2023,30k_to_40k,Consumer unit characteristics: > Rented dwellings,Rented dwellings,Consumer unit characteristics:,5938.0,263.35,12.6,2,Lower_Middle,Housing,47027.0,12.626788865970612
+2023,30k_to_40k,"Consumer unit characteristics: > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Consumer unit characteristics:,139.0,10.34,0.3,2,Lower_Middle,Other,47027.0,0.29557488251430025
+2023,30k_to_40k,Consumer unit characteristics: > Self-employment income,Self-employment income,Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Other,47027.0,
+2023,30k_to_40k,Consumer unit characteristics: > Shelter,Shelter,Consumer unit characteristics:,11079.0,303.12,23.6,2,Lower_Middle,Housing,47027.0,23.558806642992323
+2023,30k_to_40k,Consumer unit characteristics: > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Consumer unit characteristics:,99.0,13.95,0.2,2,Lower_Middle,Other,47027.0,0.2105173623663002
+2023,30k_to_40k,"Consumer unit characteristics: > Social Security, private and government retirement","Social Security, private and government retirement",Consumer unit characteristics:,14997.0,666.25,42.9,2,Lower_Middle,Other,47027.0,31.890190741488933
+2023,30k_to_40k,Consumer unit characteristics: > State and local income taxes b/,State and local income taxes b/,Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Other,47027.0,
+2023,30k_to_40k,Consumer unit characteristics: > Sugar and other sweets,Sugar and other sweets,Consumer unit characteristics:,159.0,16.2,0.3,2,Lower_Middle,Food_at_Home,47027.0,0.33810364258830033
+2023,30k_to_40k,Consumer unit characteristics: > Telephone services,Telephone services,Consumer unit characteristics:,1092.0,33.48,2.3,2,Lower_Middle,Communication,47027.0,2.3220703000404024
+2023,30k_to_40k,Consumer unit characteristics: > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Consumer unit characteristics:,408.0,51.23,0.9,2,Lower_Middle,Tobacco,47027.0,0.8675867055096008
+2023,30k_to_40k,"Consumer unit characteristics: > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Consumer unit characteristics:,,c/,c/,2,Lower_Middle,Other,47027.0,
+2023,30k_to_40k,Consumer unit characteristics: > Transportation,Transportation,Consumer unit characteristics:,7759.0,666.55,16.5,2,Lower_Middle,Transportation,47027.0,16.499032470708315
+2023,30k_to_40k,"Consumer unit characteristics: > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Consumer unit characteristics:,414.0,86.26,1.2,2,Lower_Middle,Other,47027.0,0.8803453335318009
+2023,30k_to_40k,"Consumer unit characteristics: > Utilities, fuels, and public services","Utilities, fuels, and public services",Consumer unit characteristics:,3856.0,86.47,8.2,2,Lower_Middle,Energy,47027.0,8.199544942267208
+2023,30k_to_40k,Consumer unit characteristics: > Vehicle finance charges,Vehicle finance charges,Consumer unit characteristics:,167.0,20.01,0.4,2,Lower_Middle,Transportation,47027.0,0.35511514661790033
+2023,30k_to_40k,Consumer unit characteristics: > Vehicle insurance,Vehicle insurance,Consumer unit characteristics:,1359.0,50.34,2.9,2,Lower_Middle,Transportation,47027.0,2.889829247028303
+2023,30k_to_40k,Consumer unit characteristics: > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Consumer unit characteristics:,2640.0,564.99,5.6,2,Lower_Middle,Transportation,47027.0,5.613796329768006
+2023,30k_to_40k,"Consumer unit characteristics: > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Consumer unit characteristics:,441.0,49.06,0.9,2,Lower_Middle,Transportation,47027.0,0.9377591596317009
+2023,30k_to_40k,Consumer unit characteristics: > Wages and salaries,Wages and salaries,Consumer unit characteristics:,16453.0,733.34,47.1,2,Lower_Middle,Other,47027.0,34.986284474876136
+2023,30k_to_40k,Consumer unit characteristics: > Water and other public services,Water and other public services,Consumer unit characteristics:,645.0,35.14,1.4,2,Lower_Middle,Housing,47027.0,1.3715525123865013
+2023,30k_to_40k,Consumer unit characteristics: > Women and girls,Women and girls,Consumer unit characteristics:,473.0,66.95,1.0,2,Lower_Middle,Apparel,47027.0,1.005805175750101
+2023,30k_to_40k,"Consumer unit characteristics: > Women, 16 and over","Women, 16 and over",Consumer unit characteristics:,413.0,64.01,0.9,2,Lower_Middle,Other,47027.0,0.8782188955281008
+2023,40k_to_50k,Consumer unit characteristics: > Alcoholic beverages,Alcoholic beverages,Consumer unit characteristics:,330.0,43.34,0.7,2,Middle,Alcohol,50204.0,0.6573181419807186
+2023,40k_to_50k,Consumer unit characteristics: > Apparel and services,Apparel and services,Consumer unit characteristics:,1226.0,134.38,2.4,2,Middle,Apparel,50204.0,2.4420364911162458
+2023,40k_to_50k,Consumer unit characteristics: > Audio and visual equipment and services,Audio and visual equipment and services,Consumer unit characteristics:,815.0,46.32,1.6,2,Middle,Other,50204.0,1.6233766233766231
+2023,40k_to_50k,Consumer unit characteristics: > Average annual expenditures,Average annual expenditures,Consumer unit characteristics:,50204.0,1058.24,,2,Middle,Total,50204.0,100.0
+2023,40k_to_50k,Consumer unit characteristics: > Bakery products,Bakery products,Consumer unit characteristics:,428.0,28.35,0.9,2,Middle,Food_at_Home,50204.0,0.852521711417417
+2023,40k_to_50k,Consumer unit characteristics: > Beef,Beef,Consumer unit characteristics:,291.0,48.4,0.6,2,Middle,Food_at_Home,50204.0,0.5796350888375429
+2023,40k_to_50k,"Consumer unit characteristics: > Boys, 2 to 15","Boys, 2 to 15",Consumer unit characteristics:,,c/,c/,2,Middle,Other,50204.0,
+2023,40k_to_50k,"Consumer unit characteristics: > Cars and trucks, new","Cars and trucks, new",Consumer unit characteristics:,,c/,c/,2,Middle,Other,50204.0,
+2023,40k_to_50k,"Consumer unit characteristics: > Cars and trucks, used","Cars and trucks, used",Consumer unit characteristics:,1503.0,301.14,3.0,2,Middle,Other,50204.0,2.993785355748546
+2023,40k_to_50k,Consumer unit characteristics: > Cash contributions,Cash contributions,Consumer unit characteristics:,1401.0,177.71,2.8,2,Middle,Other,50204.0,2.7906142936817786
+2023,40k_to_50k,Consumer unit characteristics: > Cellular phone service,Cellular phone service,Consumer unit characteristics:,1057.0,43.73,2.1,2,Middle,Communication,50204.0,2.105409927495817
+2023,40k_to_50k,Consumer unit characteristics: > Cereals and bakery products,Cereals and bakery products,Consumer unit characteristics:,631.0,38.25,1.3,2,Middle,Food_at_Home,50204.0,1.2568719623934348
+2023,40k_to_50k,Consumer unit characteristics: > Cereals and cereal products,Cereals and cereal products,Consumer unit characteristics:,203.0,17.54,0.4,2,Middle,Food_at_Home,50204.0,0.40435025097601784
+2023,40k_to_50k,Consumer unit characteristics: > Children under 2,Children under 2,Consumer unit characteristics:,,c/,c/,2,Middle,Apparel,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Dairy products,Dairy products,Consumer unit characteristics:,495.0,35.47,1.0,2,Middle,Food_at_Home,50204.0,0.985977212971078
+2023,40k_to_50k,Consumer unit characteristics: > Drugs,Drugs,Consumer unit characteristics:,494.0,39.29,1.0,2,Middle,Medical_Care,50204.0,0.9839853398135607
+2023,40k_to_50k,Consumer unit characteristics: > Education,Education,Consumer unit characteristics:,,c/,c/,2,Middle,Education,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Eggs,Eggs,Consumer unit characteristics:,86.0,10.53,0.2,2,Middle,Food_at_Home,50204.0,0.17130109154649031
+2023,40k_to_50k,Consumer unit characteristics: > Electricity,Electricity,Consumer unit characteristics:,1659.0,53.42,3.3,2,Middle,Energy,50204.0,3.304517568321249
+2023,40k_to_50k,Consumer unit characteristics: > Entertainment,Entertainment,Consumer unit characteristics:,2110.0,131.2,4.2,2,Middle,Recreation,50204.0,4.202852362361565
+2023,40k_to_50k,Consumer unit characteristics: > Estimated market value of owned home,Estimated market value of owned home,Consumer unit characteristics:,211939.0,11004.04,,2,Middle,Other,50204.0,422.1556051310652
+2023,40k_to_50k,Consumer unit characteristics: > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Consumer unit characteristics:,1103.0,42.38,,2,Middle,Other,50204.0,2.197036092741614
+2023,40k_to_50k,Consumer unit characteristics: > Fats and oils,Fats and oils,Consumer unit characteristics:,139.0,17.79,0.3,2,Middle,Food_at_Home,50204.0,0.2768703688949088
+2023,40k_to_50k,Consumer unit characteristics: > Federal income taxes b/,Federal income taxes b/,Consumer unit characteristics:,,c/,c/,2,Middle,Other,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Fees and admissions,Fees and admissions,Consumer unit characteristics:,387.0,53.51,0.8,2,Middle,Recreation,50204.0,0.7708549119592064
+2023,40k_to_50k,Consumer unit characteristics: > Fish and seafood,Fish and seafood,Consumer unit characteristics:,153.0,18.83,0.3,2,Middle,Food_at_Home,50204.0,0.30475659310015135
+2023,40k_to_50k,Consumer unit characteristics: > Floor coverings,Floor coverings,Consumer unit characteristics:,9.0,1.76,d/,2,Middle,Housing,50204.0,0.017926858417655966
+2023,40k_to_50k,Consumer unit characteristics: > Food,Food,Consumer unit characteristics:,7302.0,370.02,14.5,2,Middle,Food,50204.0,14.544657796191537
+2023,40k_to_50k,Consumer unit characteristics: > Food at home,Food at home,Consumer unit characteristics:,4769.0,258.02,9.5,2,Middle,Food_at_Home,50204.0,9.499243088200144
+2023,40k_to_50k,Consumer unit characteristics: > Food away from home,Food away from home,Consumer unit characteristics:,2533.0,185.86,5.0,2,Middle,Food_Away,50204.0,5.0454147079913945
+2023,40k_to_50k,Consumer unit characteristics: > Food prepared by consumer unit on out of town trips,Food prepared by consumer unit on out of town trips,Consumer unit characteristics:,57.0,12.77,0.1,2,Middle,Other,50204.0,0.11353676997848779
+2023,40k_to_50k,Consumer unit characteristics: > Footwear,Footwear,Consumer unit characteristics:,274.0,54.44,0.5,2,Middle,Apparel,50204.0,0.5457732451597482
+2023,40k_to_50k,Consumer unit characteristics: > Fresh fruits,Fresh fruits,Consumer unit characteristics:,296.0,26.91,0.6,2,Middle,Food_at_Home,50204.0,0.5895944546251295
+2023,40k_to_50k,Consumer unit characteristics: > Fresh milk and cream,Fresh milk and cream,Consumer unit characteristics:,137.0,12.6,0.3,2,Middle,Food_at_Home,50204.0,0.2728866225798741
+2023,40k_to_50k,Consumer unit characteristics: > Fresh vegetables,Fresh vegetables,Consumer unit characteristics:,292.0,22.2,0.6,2,Middle,Food_at_Home,50204.0,0.5816269619950601
+2023,40k_to_50k,Consumer unit characteristics: > Fruits and vegetables,Fruits and vegetables,Consumer unit characteristics:,730.0,54.04,1.5,2,Middle,Food_at_Home,50204.0,1.4540674049876503
+2023,40k_to_50k,Consumer unit characteristics: > Fuel oil and other fuels,Fuel oil and other fuels,Consumer unit characteristics:,145.0,18.05,0.3,2,Middle,Energy,50204.0,0.28882160784001276
+2023,40k_to_50k,Consumer unit characteristics: > Furniture,Furniture,Consumer unit characteristics:,341.0,53.23,0.7,2,Middle,Housing,50204.0,0.6792287467134093
+2023,40k_to_50k,Consumer unit characteristics: > Gasoline,Gasoline,Consumer unit characteristics:,2079.0,79.18,4.1,2,Middle,Energy,50204.0,4.141104294478527
+2023,40k_to_50k,Consumer unit characteristics: > Gasoline and other fuels,Gasoline and other fuels,Consumer unit characteristics:,2254.0,93.3,4.5,2,Middle,Other,50204.0,4.48968209704406
+2023,40k_to_50k,"Consumer unit characteristics: > Girls, 2 to 15","Girls, 2 to 15",Consumer unit characteristics:,,c/,c/,2,Middle,Other,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Health insurance,Health insurance,Consumer unit characteristics:,3437.0,129.42,6.8,2,Middle,Medical_Care,50204.0,6.84606804238706
+2023,40k_to_50k,Consumer unit characteristics: > Healthcare,Healthcare,Consumer unit characteristics:,5130.0,252.8,10.2,2,Middle,Medical_Care,50204.0,10.218309298063899
+2023,40k_to_50k,Consumer unit characteristics: > Household furnishings and equipment,Household furnishings and equipment,Consumer unit characteristics:,1629.0,160.7,3.2,2,Middle,Housing,50204.0,3.2447613735957295
+2023,40k_to_50k,Consumer unit characteristics: > Household operations,Household operations,Consumer unit characteristics:,1223.0,74.26,2.4,2,Middle,Housing,50204.0,2.4360608716436936
+2023,40k_to_50k,Consumer unit characteristics: > Household textiles,Household textiles,Consumer unit characteristics:,77.0,18.42,0.2,2,Middle,Other,50204.0,0.15337423312883436
+2023,40k_to_50k,Consumer unit characteristics: > Housekeeping supplies,Housekeeping supplies,Consumer unit characteristics:,689.0,65.03,1.4,2,Middle,Housing,50204.0,1.37240060552944
+2023,40k_to_50k,Consumer unit characteristics: > Housing,Housing,Consumer unit characteristics:,18936.0,491.74,37.7,2,Middle,Housing,50204.0,37.71811011074815
+2023,40k_to_50k,Consumer unit characteristics: > Income after taxes b/,Income after taxes b/,Consumer unit characteristics:,44292.0,551.17,98.9,2,Middle,Other,50204.0,88.22404589275756
+2023,40k_to_50k,Consumer unit characteristics: > Income before taxes,Income before taxes,Consumer unit characteristics:,44781.0,529.28,,2,Middle,Other,50204.0,89.19807186678352
+2023,40k_to_50k,"Consumer unit characteristics: > Interest, dividends, rental income, and other property income","Interest, dividends, rental income, and other property income",Consumer unit characteristics:,,c/,c/,2,Middle,Other,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Laundry and cleaning products (new UCC Q20231),Laundry and cleaning products (new UCC Q20231),Consumer unit characteristics:,189.0,25.66,0.4,2,Middle,Other,50204.0,0.37646402677077523
+2023,40k_to_50k,Consumer unit characteristics: > Life and other personal insurance,Life and other personal insurance,Consumer unit characteristics:,297.0,35.9,0.6,2,Middle,Insurance,50204.0,0.5915863277826467
+2023,40k_to_50k,Consumer unit characteristics: > Maintenance and repairs,Maintenance and repairs,Consumer unit characteristics:,761.0,71.08,1.5,2,Middle,Transportation,50204.0,1.5158154728706876
+2023,40k_to_50k,"Consumer unit characteristics: > Maintenance, repairs, insurance, and other expenses","Maintenance, repairs, insurance, and other expenses",Consumer unit characteristics:,1739.0,264.05,3.5,2,Middle,Other,50204.0,3.463867420922636
+2023,40k_to_50k,Consumer unit characteristics: > Major appliances,Major appliances,Consumer unit characteristics:,295.0,42.52,0.6,2,Middle,Housing,50204.0,0.5876025814676121
+2023,40k_to_50k,"Consumer unit characteristics: > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Consumer unit characteristics:,1039.0,91.59,2.1,2,Middle,Food_at_Home,50204.0,2.069556210660505
+2023,40k_to_50k,Consumer unit characteristics: > Medical services,Medical services,Consumer unit characteristics:,1037.0,185.78,2.1,2,Middle,Medical_Care,50204.0,2.0655724643454705
+2023,40k_to_50k,Consumer unit characteristics: > Medical supplies,Medical supplies,Consumer unit characteristics:,162.0,28.3,0.3,2,Middle,Medical_Care,50204.0,0.32268345151780736
+2023,40k_to_50k,Consumer unit characteristics: > Men and boys,Men and boys,Consumer unit characteristics:,333.0,63.57,0.7,2,Middle,Apparel,50204.0,0.6632937614532706
+2023,40k_to_50k,"Consumer unit characteristics: > Men, 16 and over","Men, 16 and over",Consumer unit characteristics:,267.0,56.2,0.5,2,Middle,Other,50204.0,0.5318301330571269
+2023,40k_to_50k,Consumer unit characteristics: > Miscellaneous,Miscellaneous,Consumer unit characteristics:,841.0,161.51,1.7,2,Middle,Other,50204.0,1.675165325472074
+2023,40k_to_50k,Consumer unit characteristics: > Miscellaneous foods,Miscellaneous foods,Consumer unit characteristics:,911.0,49.01,1.8,2,Middle,Food_at_Home,50204.0,1.8145964464982869
+2023,40k_to_50k,Consumer unit characteristics: > Miscellaneous household equipment,Miscellaneous household equipment,Consumer unit characteristics:,796.0,100.33,1.6,2,Middle,Housing,50204.0,1.585531033383794
+2023,40k_to_50k,Consumer unit characteristics: > Mortgage interest and charges,Mortgage interest and charges,Consumer unit characteristics:,1496.0,127.53,3.0,2,Middle,Housing,50204.0,2.9798422436459244
+2023,40k_to_50k,Consumer unit characteristics: > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Consumer unit characteristics:,-1180.0,102.46,,2,Middle,Other,50204.0,-2.3504103258704485
+2023,40k_to_50k,Consumer unit characteristics: > Natural gas,Natural gas,Consumer unit characteristics:,441.0,27.65,0.9,2,Middle,Energy,50204.0,0.8784160624651421
+2023,40k_to_50k,Consumer unit characteristics: > Nonalcoholic beverages,Nonalcoholic beverages,Consumer unit characteristics:,572.0,43.37,1.1,2,Middle,Food_at_Home,50204.0,1.1393514460999123
+2023,40k_to_50k,Consumer unit characteristics: > Other apparel products and services,Other apparel products and services,Consumer unit characteristics:,172.0,33.16,0.3,2,Middle,Apparel,50204.0,0.34260218309298063
+2023,40k_to_50k,Consumer unit characteristics: > Other dairy products,Other dairy products,Consumer unit characteristics:,358.0,27.48,0.7,2,Middle,Food_at_Home,50204.0,0.7130905903912039
+2023,40k_to_50k,"Consumer unit characteristics: > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Consumer unit characteristics:,348.0,72.03,0.7,2,Middle,Recreation,50204.0,0.6931718588160306
+2023,40k_to_50k,Consumer unit characteristics: > Other food at home,Other food at home,Consumer unit characteristics:,1874.0,94.89,3.7,2,Middle,Food_at_Home,50204.0,3.732770297187475
+2023,40k_to_50k,Consumer unit characteristics: > Other household expenses,Other household expenses,Consumer unit characteristics:,1034.0,57.28,2.1,2,Middle,Other,50204.0,2.0595968448729183
+2023,40k_to_50k,Consumer unit characteristics: > Other household products,Other household products,Consumer unit characteristics:,411.0,46.85,0.8,2,Middle,Housing,50204.0,0.8186598677396224
+2023,40k_to_50k,Consumer unit characteristics: > Other income,Other income,Consumer unit characteristics:,,c/,c/,2,Middle,Other,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Other lodging,Other lodging,Consumer unit characteristics:,485.0,91.89,1.0,2,Middle,Housing,50204.0,0.9660584813959048
+2023,40k_to_50k,Consumer unit characteristics: > Other meats,Other meats,Consumer unit characteristics:,106.0,11.91,0.2,2,Middle,Food_at_Home,50204.0,0.2111385546968369
+2023,40k_to_50k,Consumer unit characteristics: > Other money receipts,Other money receipts,Consumer unit characteristics:,,c/,,2,Middle,Other,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Other taxes,Other taxes,Consumer unit characteristics:,46.0,4.12,0.1,2,Middle,Other,50204.0,0.09162616524579714
+2023,40k_to_50k,Consumer unit characteristics: > Other vehicle expenses,Other vehicle expenses,Consumer unit characteristics:,2775.0,107.03,5.5,2,Middle,Transportation,50204.0,5.527448012110589
+2023,40k_to_50k,Consumer unit characteristics: > Other vehicles,Other vehicles,Consumer unit characteristics:,,e/,e/,2,Middle,Other,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Owned dwellings,Owned dwellings,Consumer unit characteristics:,4953.0,341.6,9.9,2,Middle,Housing,50204.0,9.865747749183331
+2023,40k_to_50k,Consumer unit characteristics: > Pensions and Social Security,Pensions and Social Security,Consumer unit characteristics:,2613.0,102.73,5.2,2,Middle,Insurance,50204.0,5.204764560592781
+2023,40k_to_50k,Consumer unit characteristics: > Personal care products and services,Personal care products and services,Consumer unit characteristics:,633.0,61.8,1.3,2,Middle,Personal_Care,50204.0,1.2608557087084695
+2023,40k_to_50k,Consumer unit characteristics: > Personal insurance and pensions,Personal insurance and pensions,Consumer unit characteristics:,2910.0,110.96,5.8,2,Middle,Insurance,50204.0,5.796350888375428
+2023,40k_to_50k,Consumer unit characteristics: > Personal services,Personal services,Consumer unit characteristics:,,c/,c/,2,Middle,Housing,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Personal taxes (contains some imputed values) b/,Personal taxes (contains some imputed values) b/,Consumer unit characteristics:,,c/,c/,2,Middle,Other,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Pets,Pets,Consumer unit characteristics:,474.0,70.3,0.9,2,Middle,Other,50204.0,0.9441478766632141
+2023,40k_to_50k,"Consumer unit characteristics: > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Consumer unit characteristics:,560.0,74.43,1.1,2,Middle,Other,50204.0,1.1154489682097044
+2023,40k_to_50k,Consumer unit characteristics: > Pork,Pork,Consumer unit characteristics:,184.0,23.69,0.4,2,Middle,Food_at_Home,50204.0,0.36650466098318857
+2023,40k_to_50k,Consumer unit characteristics: > Postage and stationery,Postage and stationery,Consumer unit characteristics:,89.0,17.98,0.2,2,Middle,Housing,50204.0,0.17727671101904233
+2023,40k_to_50k,Consumer unit characteristics: > Poultry,Poultry,Consumer unit characteristics:,219.0,30.07,0.4,2,Middle,Food_at_Home,50204.0,0.4362202214962951
+2023,40k_to_50k,Consumer unit characteristics: > Processed fruits and vegetables,Processed fruits and vegetables,Consumer unit characteristics:,143.0,16.61,0.3,2,Middle,Other,50204.0,0.2848378615249781
+2023,40k_to_50k,Consumer unit characteristics: > Property taxes,Property taxes,Consumer unit characteristics:,1718.0,97.69,3.4,2,Middle,Housing,50204.0,3.4220380846147718
+2023,40k_to_50k,Consumer unit characteristics: > Public and other transportation,Public and other transportation,Consumer unit characteristics:,525.0,81.53,1.0,2,Middle,Transportation,50204.0,1.0457334076965978
+2023,40k_to_50k,"Consumer unit characteristics: > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Consumer unit characteristics:,855.0,141.49,1.9,2,Middle,Other,50204.0,1.7030515496773164
+2023,40k_to_50k,Consumer unit characteristics: > Reading,Reading,Consumer unit characteristics:,,c/,c/,2,Middle,Recreation,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Rented dwellings,Rented dwellings,Consumer unit characteristics:,5856.0,230.3,11.7,2,Middle,Housing,50204.0,11.66440921042148
+2023,40k_to_50k,"Consumer unit characteristics: > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Consumer unit characteristics:,138.0,11.17,0.3,2,Middle,Other,50204.0,0.2748784957373914
+2023,40k_to_50k,Consumer unit characteristics: > Self-employment income,Self-employment income,Consumer unit characteristics:,,c/,c/,2,Middle,Other,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Shelter,Shelter,Consumer unit characteristics:,11293.0,409.59,22.5,2,Middle,Housing,50204.0,22.4942235678432
+2023,40k_to_50k,Consumer unit characteristics: > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Consumer unit characteristics:,112.0,21.74,0.2,2,Middle,Other,50204.0,0.2230897936419409
+2023,40k_to_50k,"Consumer unit characteristics: > Social Security, private and government retirement","Social Security, private and government retirement",Consumer unit characteristics:,14709.0,691.65,32.8,2,Middle,Other,50204.0,29.2984622739224
+2023,40k_to_50k,Consumer unit characteristics: > State and local income taxes b/,State and local income taxes b/,Consumer unit characteristics:,344.0,53.63,0.8,2,Middle,Other,50204.0,0.6852043661859613
+2023,40k_to_50k,Consumer unit characteristics: > Sugar and other sweets,Sugar and other sweets,Consumer unit characteristics:,195.0,16.3,0.4,2,Middle,Food_at_Home,50204.0,0.38841526571587925
+2023,40k_to_50k,Consumer unit characteristics: > Telephone services,Telephone services,Consumer unit characteristics:,1194.0,45.36,2.4,2,Middle,Communication,50204.0,2.378296550075691
+2023,40k_to_50k,Consumer unit characteristics: > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Consumer unit characteristics:,346.0,38.0,0.7,2,Middle,Tobacco,50204.0,0.689188112500996
+2023,40k_to_50k,"Consumer unit characteristics: > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Consumer unit characteristics:,,c/,c/,2,Middle,Other,50204.0,
+2023,40k_to_50k,Consumer unit characteristics: > Transportation,Transportation,Consumer unit characteristics:,8261.0,541.29,16.5,2,Middle,Transportation,50204.0,16.454864154250657
+2023,40k_to_50k,"Consumer unit characteristics: > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Consumer unit characteristics:,339.0,72.25,0.8,2,Middle,Other,50204.0,0.6752450003983747
+2023,40k_to_50k,"Consumer unit characteristics: > Utilities, fuels, and public services","Utilities, fuels, and public services",Consumer unit characteristics:,4102.0,106.11,8.2,2,Middle,Energy,50204.0,8.170663692136085
+2023,40k_to_50k,Consumer unit characteristics: > Vehicle finance charges,Vehicle finance charges,Consumer unit characteristics:,194.0,15.54,0.4,2,Middle,Transportation,50204.0,0.3864233925583619
+2023,40k_to_50k,Consumer unit characteristics: > Vehicle insurance,Vehicle insurance,Consumer unit characteristics:,1403.0,48.39,2.8,2,Middle,Transportation,50204.0,2.794598039996813
+2023,40k_to_50k,Consumer unit characteristics: > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Consumer unit characteristics:,2706.0,494.81,5.4,2,Middle,Transportation,50204.0,5.390008764241893
+2023,40k_to_50k,"Consumer unit characteristics: > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Consumer unit characteristics:,417.0,49.91,0.8,2,Middle,Transportation,50204.0,0.8306111066847264
+2023,40k_to_50k,Consumer unit characteristics: > Wages and salaries,Wages and salaries,Consumer unit characteristics:,26214.0,893.5,58.5,2,Middle,Other,50204.0,52.21496295115927
+2023,40k_to_50k,Consumer unit characteristics: > Water and other public services,Water and other public services,Consumer unit characteristics:,663.0,28.85,1.3,2,Middle,Housing,50204.0,1.3206119034339892
+2023,40k_to_50k,Consumer unit characteristics: > Women and girls,Women and girls,Consumer unit characteristics:,382.0,59.78,0.8,2,Middle,Apparel,50204.0,0.7608955461716198
+2023,40k_to_50k,"Consumer unit characteristics: > Women, 16 and over","Women, 16 and over",Consumer unit characteristics:,344.0,58.04,0.7,2,Middle,Other,50204.0,0.6852043661859613
+2023,50k_to_70k,Consumer unit characteristics: > Alcoholic beverages,Alcoholic beverages,Consumer unit characteristics:,384.0,30.78,0.6,3,Middle,Alcohol,59461.0,0.6458014496897125
+2023,50k_to_70k,Consumer unit characteristics: > Apparel and services,Apparel and services,Consumer unit characteristics:,1339.0,103.06,2.3,3,Middle,Apparel,59461.0,2.2518962008711596
+2023,50k_to_70k,Consumer unit characteristics: > Audio and visual equipment and services,Audio and visual equipment and services,Consumer unit characteristics:,865.0,45.44,1.5,3,Middle,Other,59461.0,1.4547350364104201
+2023,50k_to_70k,Consumer unit characteristics: > Average annual expenditures,Average annual expenditures,Consumer unit characteristics:,59461.0,1163.64,,3,Middle,Total,59461.0,100.0
+2023,50k_to_70k,Consumer unit characteristics: > Bakery products,Bakery products,Consumer unit characteristics:,525.0,26.84,0.9,3,Middle,Food_at_Home,59461.0,0.882931669497654
+2023,50k_to_70k,Consumer unit characteristics: > Beef,Beef,Consumer unit characteristics:,284.0,16.35,0.5,3,Middle,Food_at_Home,59461.0,0.4776239888330166
+2023,50k_to_70k,"Consumer unit characteristics: > Boys, 2 to 15","Boys, 2 to 15",Consumer unit characteristics:,,c/,c/,3,Middle,Other,59461.0,
+2023,50k_to_70k,"Consumer unit characteristics: > Cars and trucks, new","Cars and trucks, new",Consumer unit characteristics:,,c/,c/,3,Middle,Other,59461.0,
+2023,50k_to_70k,"Consumer unit characteristics: > Cars and trucks, used","Cars and trucks, used",Consumer unit characteristics:,2285.0,300.77,3.8,3,Middle,Other,59461.0,3.842854980575503
+2023,50k_to_70k,Consumer unit characteristics: > Cash contributions,Cash contributions,Consumer unit characteristics:,1905.0,305.36,3.2,3,Middle,Other,59461.0,3.2037806293200584
+2023,50k_to_70k,Consumer unit characteristics: > Cellular phone service,Cellular phone service,Consumer unit characteristics:,1205.0,29.43,2.0,3,Middle,Communication,59461.0,2.026538403323187
+2023,50k_to_70k,Consumer unit characteristics: > Cereals and bakery products,Cereals and bakery products,Consumer unit characteristics:,768.0,32.49,1.3,3,Middle,Food_at_Home,59461.0,1.291602899379425
+2023,50k_to_70k,Consumer unit characteristics: > Cereals and cereal products,Cereals and cereal products,Consumer unit characteristics:,243.0,11.99,0.4,3,Middle,Food_at_Home,59461.0,0.4086712298817712
+2023,50k_to_70k,Consumer unit characteristics: > Children under 2,Children under 2,Consumer unit characteristics:,,c/,c/,3,Middle,Apparel,59461.0,
+2023,50k_to_70k,Consumer unit characteristics: > Dairy products,Dairy products,Consumer unit characteristics:,540.0,26.15,0.9,3,Middle,Food_at_Home,59461.0,0.9081582886261583
+2023,50k_to_70k,Consumer unit characteristics: > Drugs,Drugs,Consumer unit characteristics:,,c/,c/,3,Middle,Medical_Care,59461.0,
+2023,50k_to_70k,Consumer unit characteristics: > Education,Education,Consumer unit characteristics:,813.0,162.44,1.4,3,Middle,Education,59461.0,1.3672827567649384
+2023,50k_to_70k,Consumer unit characteristics: > Eggs,Eggs,Consumer unit characteristics:,91.0,6.56,0.2,3,Middle,Food_at_Home,59461.0,0.15304148937959333
+2023,50k_to_70k,Consumer unit characteristics: > Electricity,Electricity,Consumer unit characteristics:,1691.0,33.16,2.8,3,Middle,Energy,59461.0,2.843880863086729
+2023,50k_to_70k,Consumer unit characteristics: > Entertainment,Entertainment,Consumer unit characteristics:,2309.0,114.7,3.9,3,Middle,Recreation,59461.0,3.88321757118111
+2023,50k_to_70k,Consumer unit characteristics: > Estimated market value of owned home,Estimated market value of owned home,Consumer unit characteristics:,216127.0,9218.78,,3,Middle,Other,59461.0,363.47690082575133
+2023,50k_to_70k,Consumer unit characteristics: > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Consumer unit characteristics:,1176.0,36.83,,3,Middle,Other,59461.0,1.9777669396747448
+2023,50k_to_70k,Consumer unit characteristics: > Fats and oils,Fats and oils,Consumer unit characteristics:,132.0,10.61,0.2,3,Middle,Food_at_Home,59461.0,0.22199424833083872
+2023,50k_to_70k,Consumer unit characteristics: > Federal income taxes b/,Federal income taxes b/,Consumer unit characteristics:,1871.0,370.17,3.2,3,Middle,Other,59461.0,3.146600292628782
+2023,50k_to_70k,Consumer unit characteristics: > Fees and admissions,Fees and admissions,Consumer unit characteristics:,449.0,33.78,0.8,3,Middle,Recreation,59461.0,0.7551167992465649
+2023,50k_to_70k,Consumer unit characteristics: > Fish and seafood,Fish and seafood,Consumer unit characteristics:,199.0,41.05,0.3,3,Middle,Food_at_Home,59461.0,0.33467314710482504
+2023,50k_to_70k,Consumer unit characteristics: > Floor coverings,Floor coverings,Consumer unit characteristics:,,c/,c/,3,Middle,Housing,59461.0,
+2023,50k_to_70k,Consumer unit characteristics: > Food,Food,Consumer unit characteristics:,8413.0,222.37,14.1,3,Middle,Food,59461.0,14.148769781873833
+2023,50k_to_70k,Consumer unit characteristics: > Food at home,Food at home,Consumer unit characteristics:,5536.0,181.16,9.3,3,Middle,Food_at_Home,59461.0,9.31030423302669
+2023,50k_to_70k,Consumer unit characteristics: > Food away from home,Food away from home,Consumer unit characteristics:,2877.0,124.74,4.8,3,Middle,Food_Away,59461.0,4.838465548847144
+2023,50k_to_70k,Consumer unit characteristics: > Food prepared by consumer unit on out of town trips,Food prepared by consumer unit on out of town trips,Consumer unit characteristics:,64.0,6.17,0.1,3,Middle,Other,59461.0,0.10763357494828543
+2023,50k_to_70k,Consumer unit characteristics: > Footwear,Footwear,Consumer unit characteristics:,316.0,54.33,0.5,3,Middle,Apparel,59461.0,0.5314407763071594
+2023,50k_to_70k,Consumer unit characteristics: > Fresh fruits,Fresh fruits,Consumer unit characteristics:,372.0,17.21,0.6,3,Middle,Food_at_Home,59461.0,0.6256201543869091
+2023,50k_to_70k,Consumer unit characteristics: > Fresh milk and cream,Fresh milk and cream,Consumer unit characteristics:,127.0,8.55,0.2,3,Middle,Food_at_Home,59461.0,0.21358537528800392
+2023,50k_to_70k,Consumer unit characteristics: > Fresh vegetables,Fresh vegetables,Consumer unit characteristics:,385.0,20.1,0.6,3,Middle,Food_at_Home,59461.0,0.6474832242982795
+2023,50k_to_70k,Consumer unit characteristics: > Fruits and vegetables,Fruits and vegetables,Consumer unit characteristics:,919.0,34.57,1.5,3,Middle,Food_at_Home,59461.0,1.545550865273036
+2023,50k_to_70k,Consumer unit characteristics: > Fuel oil and other fuels,Fuel oil and other fuels,Consumer unit characteristics:,123.0,17.84,0.2,3,Middle,Energy,59461.0,0.20685827685373606
+2023,50k_to_70k,Consumer unit characteristics: > Furniture,Furniture,Consumer unit characteristics:,415.0,58.24,0.7,3,Middle,Housing,59461.0,0.6979364625552883
+2023,50k_to_70k,Consumer unit characteristics: > Gasoline,Gasoline,Consumer unit characteristics:,2402.0,57.05,4.0,3,Middle,Energy,59461.0,4.039622609777838
+2023,50k_to_70k,Consumer unit characteristics: > Gasoline and other fuels,Gasoline and other fuels,Consumer unit characteristics:,2573.0,60.01,4.3,3,Middle,Other,59461.0,4.327206067842788
+2023,50k_to_70k,"Consumer unit characteristics: > Girls, 2 to 15","Girls, 2 to 15",Consumer unit characteristics:,34.0,7.63,0.1,3,Middle,Other,59461.0,0.05718033669127663
+2023,50k_to_70k,Consumer unit characteristics: > Health insurance,Health insurance,Consumer unit characteristics:,3524.0,104.54,5.9,3,Middle,Medical_Care,59461.0,5.926573720589967
+2023,50k_to_70k,Consumer unit characteristics: > Healthcare,Healthcare,Consumer unit characteristics:,5479.0,332.13,9.2,3,Middle,Medical_Care,59461.0,9.214443080338373
+2023,50k_to_70k,Consumer unit characteristics: > Household furnishings and equipment,Household furnishings and equipment,Consumer unit characteristics:,1739.0,106.16,2.9,3,Middle,Housing,59461.0,2.9246060442979434
+2023,50k_to_70k,Consumer unit characteristics: > Household operations,Household operations,Consumer unit characteristics:,1432.0,58.75,2.4,3,Middle,Housing,59461.0,2.4083012394678867
+2023,50k_to_70k,Consumer unit characteristics: > Household textiles,Household textiles,Consumer unit characteristics:,84.0,11.88,0.1,3,Middle,Other,59461.0,0.14126906711962461
+2023,50k_to_70k,Consumer unit characteristics: > Housekeeping supplies,Housekeeping supplies,Consumer unit characteristics:,660.0,44.96,1.1,3,Middle,Housing,59461.0,1.1099712416541936
+2023,50k_to_70k,Consumer unit characteristics: > Housing,Housing,Consumer unit characteristics:,21164.0,372.6,35.6,3,Middle,Housing,59461.0,35.59307781571114
+2023,50k_to_70k,Consumer unit characteristics: > Income after taxes b/,Income after taxes b/,Consumer unit characteristics:,56491.0,563.03,95.2,3,Middle,Other,59461.0,95.00512941255613
+2023,50k_to_70k,Consumer unit characteristics: > Income before taxes,Income before taxes,Consumer unit characteristics:,59346.0,308.12,,3,Middle,Other,59461.0,99.8065959200148
+2023,50k_to_70k,"Consumer unit characteristics: > Interest, dividends, rental income, and other property income","Interest, dividends, rental income, and other property income",Consumer unit characteristics:,1325.0,182.37,2.2,3,Middle,Other,59461.0,2.228351356351222
+2023,50k_to_70k,Consumer unit characteristics: > Laundry and cleaning products (new UCC Q20231),Laundry and cleaning products (new UCC Q20231),Consumer unit characteristics:,176.0,14.34,0.3,3,Middle,Other,59461.0,0.29599233110778495
+2023,50k_to_70k,Consumer unit characteristics: > Life and other personal insurance,Life and other personal insurance,Consumer unit characteristics:,346.0,24.87,0.6,3,Middle,Insurance,59461.0,0.5818940145641681
+2023,50k_to_70k,Consumer unit characteristics: > Maintenance and repairs,Maintenance and repairs,Consumer unit characteristics:,819.0,49.74,1.4,3,Middle,Transportation,59461.0,1.3773734044163402
+2023,50k_to_70k,"Consumer unit characteristics: > Maintenance, repairs, insurance, and other expenses","Maintenance, repairs, insurance, and other expenses",Consumer unit characteristics:,2399.0,243.42,4.0,3,Middle,Other,59461.0,4.034577285952136
+2023,50k_to_70k,Consumer unit characteristics: > Major appliances,Major appliances,Consumer unit characteristics:,313.0,43.46,0.5,3,Middle,Housing,59461.0,0.5263954524814585
+2023,50k_to_70k,"Consumer unit characteristics: > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Consumer unit characteristics:,1098.0,68.9,1.8,3,Middle,Food_at_Home,59461.0,1.846588520206522
+2023,50k_to_70k,Consumer unit characteristics: > Medical services,Medical services,Consumer unit characteristics:,897.0,81.11,1.5,3,Middle,Medical_Care,59461.0,1.508551823884563
+2023,50k_to_70k,Consumer unit characteristics: > Medical supplies,Medical supplies,Consumer unit characteristics:,197.0,20.15,0.3,3,Middle,Medical_Care,59461.0,0.3313095978876911
+2023,50k_to_70k,Consumer unit characteristics: > Men and boys,Men and boys,Consumer unit characteristics:,290.0,33.98,0.5,3,Middle,Apparel,59461.0,0.4877146364844183
+2023,50k_to_70k,"Consumer unit characteristics: > Men, 16 and over","Men, 16 and over",Consumer unit characteristics:,266.0,33.22,0.4,3,Middle,Other,59461.0,0.44735204587881133
+2023,50k_to_70k,Consumer unit characteristics: > Miscellaneous,Miscellaneous,Consumer unit characteristics:,1400.0,286.5,2.4,3,Middle,Other,59461.0,2.354484451993744
+2023,50k_to_70k,Consumer unit characteristics: > Miscellaneous foods,Miscellaneous foods,Consumer unit characteristics:,1183.0,49.71,2.0,3,Middle,Food_at_Home,59461.0,1.9895393619347133
+2023,50k_to_70k,Consumer unit characteristics: > Miscellaneous household equipment,Miscellaneous household equipment,Consumer unit characteristics:,781.0,60.83,1.3,3,Middle,Housing,59461.0,1.3134659692907957
+2023,50k_to_70k,Consumer unit characteristics: > Mortgage interest and charges,Mortgage interest and charges,Consumer unit characteristics:,2052.0,138.68,3.5,3,Middle,Housing,59461.0,3.451001496779402
+2023,50k_to_70k,Consumer unit characteristics: > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Consumer unit characteristics:,-1497.0,101.64,,3,Middle,Other,59461.0,-2.517616589024739
+2023,50k_to_70k,Consumer unit characteristics: > Natural gas,Natural gas,Consumer unit characteristics:,480.0,27.64,0.8,3,Middle,Energy,59461.0,0.8072518121121407
+2023,50k_to_70k,Consumer unit characteristics: > Nonalcoholic beverages,Nonalcoholic beverages,Consumer unit characteristics:,620.0,24.11,1.0,3,Middle,Food_at_Home,59461.0,1.042700257311515
+2023,50k_to_70k,Consumer unit characteristics: > Other apparel products and services,Other apparel products and services,Consumer unit characteristics:,189.0,23.03,0.3,3,Middle,Apparel,59461.0,0.31785540101915544
+2023,50k_to_70k,Consumer unit characteristics: > Other dairy products,Other dairy products,Consumer unit characteristics:,413.0,22.76,0.7,3,Middle,Food_at_Home,59461.0,0.6945729133381544
+2023,50k_to_70k,"Consumer unit characteristics: > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Consumer unit characteristics:,250.0,43.79,0.4,3,Middle,Recreation,59461.0,0.42044365214173995
+2023,50k_to_70k,Consumer unit characteristics: > Other food at home,Other food at home,Consumer unit characteristics:,2211.0,75.17,3.7,3,Middle,Food_at_Home,59461.0,3.7184036595415484
+2023,50k_to_70k,Consumer unit characteristics: > Other household expenses,Other household expenses,Consumer unit characteristics:,1215.0,52.68,2.0,3,Middle,Other,59461.0,2.043356149408856
+2023,50k_to_70k,Consumer unit characteristics: > Other household products,Other household products,Consumer unit characteristics:,383.0,29.5,0.6,3,Middle,Housing,59461.0,0.6441196750811456
+2023,50k_to_70k,Consumer unit characteristics: > Other income,Other income,Consumer unit characteristics:,,c/,c/,3,Middle,Other,59461.0,
+2023,50k_to_70k,Consumer unit characteristics: > Other lodging,Other lodging,Consumer unit characteristics:,726.0,71.97,1.2,3,Middle,Housing,59461.0,1.2209683658196129
+2023,50k_to_70k,Consumer unit characteristics: > Other meats,Other meats,Consumer unit characteristics:,133.0,11.43,0.2,3,Middle,Food_at_Home,59461.0,0.22367602293940567
+2023,50k_to_70k,Consumer unit characteristics: > Other money receipts,Other money receipts,Consumer unit characteristics:,,c/,,3,Middle,Other,59461.0,
+2023,50k_to_70k,Consumer unit characteristics: > Other taxes,Other taxes,Consumer unit characteristics:,61.0,8.64,0.1,3,Middle,Other,59461.0,0.10258825112258456
+2023,50k_to_70k,Consumer unit characteristics: > Other vehicle expenses,Other vehicle expenses,Consumer unit characteristics:,3416.0,88.66,5.7,3,Middle,Transportation,59461.0,5.744942062864735
+2023,50k_to_70k,Consumer unit characteristics: > Other vehicles,Other vehicles,Consumer unit characteristics:,,c/,c/,3,Middle,Other,59461.0,
+2023,50k_to_70k,Consumer unit characteristics: > Owned dwellings,Owned dwellings,Consumer unit characteristics:,6319.0,344.28,10.6,3,Middle,Housing,59461.0,10.627133751534618
+2023,50k_to_70k,Consumer unit characteristics: > Pensions and Social Security,Pensions and Social Security,Consumer unit characteristics:,4181.0,88.61,7.0,3,Middle,Insurance,59461.0,7.03149963841846
+2023,50k_to_70k,Consumer unit characteristics: > Personal care products and services,Personal care products and services,Consumer unit characteristics:,737.0,38.94,1.2,3,Middle,Personal_Care,59461.0,1.2394678865138495
+2023,50k_to_70k,Consumer unit characteristics: > Personal insurance and pensions,Personal insurance and pensions,Consumer unit characteristics:,4527.0,85.52,7.6,3,Middle,Insurance,59461.0,7.613393652982628
+2023,50k_to_70k,Consumer unit characteristics: > Personal services,Personal services,Consumer unit characteristics:,216.0,42.33,0.4,3,Middle,Housing,59461.0,0.3632633154504633
+2023,50k_to_70k,Consumer unit characteristics: > Personal taxes (contains some imputed values) b/,Personal taxes (contains some imputed values) b/,Consumer unit characteristics:,2854.0,491.02,4.8,3,Middle,Other,59461.0,4.799784732850103
+2023,50k_to_70k,Consumer unit characteristics: > Pets,Pets,Consumer unit characteristics:,628.0,70.89,1.1,3,Middle,Other,59461.0,1.0561544541800507
+2023,50k_to_70k,"Consumer unit characteristics: > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Consumer unit characteristics:,746.0,72.87,1.3,3,Middle,Other,59461.0,1.254603857990952
+2023,50k_to_70k,Consumer unit characteristics: > Pork,Pork,Consumer unit characteristics:,194.0,11.56,0.3,3,Middle,Food_at_Home,59461.0,0.3262642740619902
+2023,50k_to_70k,Consumer unit characteristics: > Postage and stationery,Postage and stationery,Consumer unit characteristics:,102.0,13.42,0.2,3,Middle,Housing,59461.0,0.1715410100738299
+2023,50k_to_70k,Consumer unit characteristics: > Poultry,Poultry,Consumer unit characteristics:,197.0,17.04,0.3,3,Middle,Food_at_Home,59461.0,0.3313095978876911
+2023,50k_to_70k,Consumer unit characteristics: > Processed fruits and vegetables,Processed fruits and vegetables,Consumer unit characteristics:,163.0,11.45,0.3,3,Middle,Other,59461.0,0.27412926119641445
+2023,50k_to_70k,Consumer unit characteristics: > Property taxes,Property taxes,Consumer unit characteristics:,1868.0,76.47,3.1,3,Middle,Housing,59461.0,3.1415549688030806
+2023,50k_to_70k,Consumer unit characteristics: > Public and other transportation,Public and other transportation,Consumer unit characteristics:,704.0,66.82,1.2,3,Middle,Transportation,59461.0,1.1839693244311398
+2023,50k_to_70k,"Consumer unit characteristics: > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Consumer unit characteristics:,582.0,91.79,1.0,3,Middle,Other,59461.0,0.9787928221859705
+2023,50k_to_70k,Consumer unit characteristics: > Reading,Reading,Consumer unit characteristics:,98.0,12.1,0.2,3,Middle,Recreation,59461.0,0.16481391163956208
+2023,50k_to_70k,Consumer unit characteristics: > Rented dwellings,Rented dwellings,Consumer unit characteristics:,5930.0,237.3,10.0,3,Middle,Housing,59461.0,9.972923428802073
+2023,50k_to_70k,"Consumer unit characteristics: > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Consumer unit characteristics:,151.0,10.92,0.3,3,Middle,Other,59461.0,0.25394796589361096
+2023,50k_to_70k,Consumer unit characteristics: > Self-employment income,Self-employment income,Consumer unit characteristics:,1948.0,300.66,3.3,3,Middle,Other,59461.0,3.2760969374884383
+2023,50k_to_70k,Consumer unit characteristics: > Shelter,Shelter,Consumer unit characteristics:,12975.0,289.61,21.8,3,Middle,Housing,59461.0,21.821025546156303
+2023,50k_to_70k,Consumer unit characteristics: > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Consumer unit characteristics:,112.0,7.55,0.2,3,Middle,Other,59461.0,0.1883587561594995
+2023,50k_to_70k,"Consumer unit characteristics: > Social Security, private and government retirement","Social Security, private and government retirement",Consumer unit characteristics:,13378.0,594.99,22.5,3,Middle,Other,59461.0,22.498780713408788
+2023,50k_to_70k,Consumer unit characteristics: > State and local income taxes b/,State and local income taxes b/,Consumer unit characteristics:,922.0,128.15,1.6,3,Middle,Other,59461.0,1.550596189098737
+2023,50k_to_70k,Consumer unit characteristics: > Sugar and other sweets,Sugar and other sweets,Consumer unit characteristics:,212.0,12.5,0.4,3,Middle,Food_at_Home,59461.0,0.3565362170161955
+2023,50k_to_70k,Consumer unit characteristics: > Telephone services,Telephone services,Consumer unit characteristics:,1356.0,26.93,2.3,3,Middle,Communication,59461.0,2.280486369216798
+2023,50k_to_70k,Consumer unit characteristics: > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Consumer unit characteristics:,456.0,32.33,0.8,3,Middle,Tobacco,59461.0,0.7668892215065337
+2023,50k_to_70k,"Consumer unit characteristics: > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Consumer unit characteristics:,118.0,18.5,0.2,3,Middle,Other,59461.0,0.1984494038109013
+2023,50k_to_70k,Consumer unit characteristics: > Transportation,Transportation,Consumer unit characteristics:,10437.0,495.3,17.6,3,Middle,Transportation,59461.0,17.552681589613357
+2023,50k_to_70k,"Consumer unit characteristics: > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Consumer unit characteristics:,534.0,92.96,0.9,3,Middle,Other,59461.0,0.8980676409747566
+2023,50k_to_70k,"Consumer unit characteristics: > Utilities, fuels, and public services","Utilities, fuels, and public services",Consumer unit characteristics:,4357.0,66.31,7.3,3,Middle,Energy,59461.0,7.3274919695262435
+2023,50k_to_70k,Consumer unit characteristics: > Vehicle finance charges,Vehicle finance charges,Consumer unit characteristics:,305.0,21.96,0.5,3,Middle,Transportation,59461.0,0.5129412556129228
+2023,50k_to_70k,Consumer unit characteristics: > Vehicle insurance,Vehicle insurance,Consumer unit characteristics:,1664.0,37.49,2.8,3,Middle,Transportation,59461.0,2.798472948655421
+2023,50k_to_70k,Consumer unit characteristics: > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Consumer unit characteristics:,3743.0,475.08,6.3,3,Middle,Transportation,59461.0,6.29488235986613
+2023,50k_to_70k,"Consumer unit characteristics: > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Consumer unit characteristics:,628.0,64.77,1.1,3,Middle,Transportation,59461.0,1.0561544541800507
+2023,50k_to_70k,Consumer unit characteristics: > Wages and salaries,Wages and salaries,Consumer unit characteristics:,41275.0,639.82,69.5,3,Middle,Other,59461.0,69.41524696860127
+2023,50k_to_70k,Consumer unit characteristics: > Water and other public services,Water and other public services,Consumer unit characteristics:,707.0,24.11,1.2,3,Middle,Housing,59461.0,1.1890146482568407
+2023,50k_to_70k,Consumer unit characteristics: > Women and girls,Women and girls,Consumer unit characteristics:,472.0,53.32,0.8,3,Middle,Apparel,59461.0,0.7937976152436051
+2023,50k_to_70k,"Consumer unit characteristics: > Women, 16 and over","Women, 16 and over",Consumer unit characteristics:,437.0,51.76,0.7,3,Middle,Other,59461.0,0.7349355039437615
+2023,70k_to_100k,Consumer unit characteristics: > Alcoholic beverages,Alcoholic beverages,Consumer unit characteristics:,512.0,31.59,0.7,4,Upper_Middle,Alcohol,71899.0,0.7121100432551218
+2023,70k_to_100k,Consumer unit characteristics: > Apparel and services,Apparel and services,Consumer unit characteristics:,2111.0,170.14,2.9,4,Upper_Middle,Apparel,71899.0,2.9360630884991448
+2023,70k_to_100k,Consumer unit characteristics: > Audio and visual equipment and services,Audio and visual equipment and services,Consumer unit characteristics:,967.0,34.17,1.3,4,Upper_Middle,Other,71899.0,1.344942210600982
+2023,70k_to_100k,Consumer unit characteristics: > Average annual expenditures,Average annual expenditures,Consumer unit characteristics:,71899.0,1243.75,,4,Upper_Middle,Total,71899.0,100.0
+2023,70k_to_100k,Consumer unit characteristics: > Bakery products,Bakery products,Consumer unit characteristics:,584.0,26.25,0.8,4,Upper_Middle,Food_at_Home,71899.0,0.8122505180878733
+2023,70k_to_100k,Consumer unit characteristics: > Beef,Beef,Consumer unit characteristics:,310.0,20.93,0.4,4,Upper_Middle,Food_at_Home,71899.0,0.4311603777521245
+2023,70k_to_100k,"Consumer unit characteristics: > Boys, 2 to 15","Boys, 2 to 15",Consumer unit characteristics:,,c/,c/,4,Upper_Middle,Other,71899.0,
+2023,70k_to_100k,"Consumer unit characteristics: > Cars and trucks, new","Cars and trucks, new",Consumer unit characteristics:,2510.0,534.77,3.5,4,Upper_Middle,Other,71899.0,3.491008219863976
+2023,70k_to_100k,"Consumer unit characteristics: > Cars and trucks, used","Cars and trucks, used",Consumer unit characteristics:,2388.0,231.93,3.3,4,Upper_Middle,Other,71899.0,3.321325748619591
+2023,70k_to_100k,Consumer unit characteristics: > Cash contributions,Cash contributions,Consumer unit characteristics:,1942.0,207.52,2.7,4,Upper_Middle,Other,71899.0,2.701011140627825
+2023,70k_to_100k,Consumer unit characteristics: > Cellular phone service,Cellular phone service,Consumer unit characteristics:,1394.0,37.34,1.9,4,Upper_Middle,Communication,71899.0,1.9388308599563278
+2023,70k_to_100k,Consumer unit characteristics: > Cereals and bakery products,Cereals and bakery products,Consumer unit characteristics:,828.0,37.27,1.2,4,Upper_Middle,Food_at_Home,71899.0,1.1516154605766422
+2023,70k_to_100k,Consumer unit characteristics: > Cereals and cereal products,Cereals and cereal products,Consumer unit characteristics:,244.0,13.61,0.3,4,Upper_Middle,Food_at_Home,71899.0,0.339364942488769
+2023,70k_to_100k,Consumer unit characteristics: > Children under 2,Children under 2,Consumer unit characteristics:,,c/,c/,4,Upper_Middle,Apparel,71899.0,
+2023,70k_to_100k,Consumer unit characteristics: > Dairy products,Dairy products,Consumer unit characteristics:,644.0,31.74,0.9,4,Upper_Middle,Food_at_Home,71899.0,0.8957009137818328
+2023,70k_to_100k,Consumer unit characteristics: > Drugs,Drugs,Consumer unit characteristics:,571.0,43.4,0.8,4,Upper_Middle,Medical_Care,71899.0,0.7941695990208487
+2023,70k_to_100k,Consumer unit characteristics: > Education,Education,Consumer unit characteristics:,1106.0,195.76,1.5,4,Upper_Middle,Education,71899.0,1.5382689606253215
+2023,70k_to_100k,Consumer unit characteristics: > Eggs,Eggs,Consumer unit characteristics:,94.0,4.15,0.1,4,Upper_Middle,Food_at_Home,71899.0,0.13073895325387003
+2023,70k_to_100k,Consumer unit characteristics: > Electricity,Electricity,Consumer unit characteristics:,1789.0,42.15,2.5,4,Upper_Middle,Energy,71899.0,2.4882126316082283
+2023,70k_to_100k,Consumer unit characteristics: > Entertainment,Entertainment,Consumer unit characteristics:,3167.0,197.7,4.4,4,Upper_Middle,Recreation,71899.0,4.404790052712833
+2023,70k_to_100k,Consumer unit characteristics: > Estimated market value of owned home,Estimated market value of owned home,Consumer unit characteristics:,248095.0,9108.35,,4,Upper_Middle,Other,71899.0,345.0604319948817
+2023,70k_to_100k,Consumer unit characteristics: > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Consumer unit characteristics:,1352.0,38.04,,4,Upper_Middle,Other,71899.0,1.880415582970556
+2023,70k_to_100k,Consumer unit characteristics: > Fats and oils,Fats and oils,Consumer unit characteristics:,144.0,10.49,0.2,4,Upper_Middle,Food_at_Home,71899.0,0.200280949665503
+2023,70k_to_100k,Consumer unit characteristics: > Federal income taxes b/,Federal income taxes b/,Consumer unit characteristics:,4445.0,137.44,5.3,4,Upper_Middle,Other,71899.0,6.1822834809941725
+2023,70k_to_100k,Consumer unit characteristics: > Fees and admissions,Fees and admissions,Consumer unit characteristics:,722.0,69.08,1.0,4,Upper_Middle,Recreation,71899.0,1.0041864281839803
+2023,70k_to_100k,Consumer unit characteristics: > Fish and seafood,Fish and seafood,Consumer unit characteristics:,182.0,16.21,0.3,4,Upper_Middle,Food_at_Home,71899.0,0.2531328669383441
+2023,70k_to_100k,Consumer unit characteristics: > Floor coverings,Floor coverings,Consumer unit characteristics:,,c/,c/,4,Upper_Middle,Housing,71899.0,
+2023,70k_to_100k,Consumer unit characteristics: > Food,Food,Consumer unit characteristics:,9705.0,308.2,13.5,4,Upper_Middle,Food,71899.0,13.498101503497962
+2023,70k_to_100k,Consumer unit characteristics: > Food at home,Food at home,Consumer unit characteristics:,6080.0,229.41,8.5,4,Upper_Middle,Food_at_Home,71899.0,8.45630676365457
+2023,70k_to_100k,Consumer unit characteristics: > Food away from home,Food away from home,Consumer unit characteristics:,3624.0,123.17,5.0,4,Upper_Middle,Food_Away,71899.0,5.040403899915159
+2023,70k_to_100k,Consumer unit characteristics: > Food prepared by consumer unit on out of town trips,Food prepared by consumer unit on out of town trips,Consumer unit characteristics:,72.0,7.15,0.1,4,Upper_Middle,Other,71899.0,0.1001404748327515
+2023,70k_to_100k,Consumer unit characteristics: > Footwear,Footwear,Consumer unit characteristics:,455.0,54.33,0.6,4,Upper_Middle,Apparel,71899.0,0.6328321673458602
+2023,70k_to_100k,Consumer unit characteristics: > Fresh fruits,Fresh fruits,Consumer unit characteristics:,389.0,18.84,0.5,4,Upper_Middle,Food_at_Home,71899.0,0.5410367320825047
+2023,70k_to_100k,Consumer unit characteristics: > Fresh milk and cream,Fresh milk and cream,Consumer unit characteristics:,154.0,7.53,0.2,4,Upper_Middle,Food_at_Home,71899.0,0.21418934894782957
+2023,70k_to_100k,Consumer unit characteristics: > Fresh vegetables,Fresh vegetables,Consumer unit characteristics:,400.0,20.85,0.6,4,Upper_Middle,Food_at_Home,71899.0,0.5563359712930639
+2023,70k_to_100k,Consumer unit characteristics: > Fruits and vegetables,Fruits and vegetables,Consumer unit characteristics:,967.0,45.18,1.3,4,Upper_Middle,Food_at_Home,71899.0,1.344942210600982
+2023,70k_to_100k,Consumer unit characteristics: > Fuel oil and other fuels,Fuel oil and other fuels,Consumer unit characteristics:,128.0,16.65,0.2,4,Upper_Middle,Energy,71899.0,0.17802751081378046
+2023,70k_to_100k,Consumer unit characteristics: > Furniture,Furniture,Consumer unit characteristics:,572.0,68.09,0.8,4,Upper_Middle,Housing,71899.0,0.7955604389490812
+2023,70k_to_100k,Consumer unit characteristics: > Gasoline,Gasoline,Consumer unit characteristics:,2681.0,54.63,3.7,4,Upper_Middle,Energy,71899.0,3.728841847591761
+2023,70k_to_100k,Consumer unit characteristics: > Gasoline and other fuels,Gasoline and other fuels,Consumer unit characteristics:,2920.0,56.63,4.1,4,Upper_Middle,Other,71899.0,4.061252590439366
+2023,70k_to_100k,"Consumer unit characteristics: > Girls, 2 to 15","Girls, 2 to 15",Consumer unit characteristics:,74.0,15.19,0.1,4,Upper_Middle,Other,71899.0,0.10292215468921681
+2023,70k_to_100k,Consumer unit characteristics: > Health insurance,Health insurance,Consumer unit characteristics:,4212.0,131.69,5.9,4,Upper_Middle,Medical_Care,71899.0,5.8582177777159625
+2023,70k_to_100k,Consumer unit characteristics: > Healthcare,Healthcare,Consumer unit characteristics:,6028.0,150.6,8.4,4,Upper_Middle,Medical_Care,71899.0,8.383983087386472
+2023,70k_to_100k,Consumer unit characteristics: > Household furnishings and equipment,Household furnishings and equipment,Consumer unit characteristics:,2589.0,240.72,3.6,4,Upper_Middle,Housing,71899.0,3.600884574194356
+2023,70k_to_100k,Consumer unit characteristics: > Household operations,Household operations,Consumer unit characteristics:,1770.0,100.14,2.5,4,Upper_Middle,Housing,71899.0,2.4617866729718076
+2023,70k_to_100k,Consumer unit characteristics: > Household textiles,Household textiles,Consumer unit characteristics:,118.0,14.4,0.2,4,Upper_Middle,Other,71899.0,0.16411911153145384
+2023,70k_to_100k,Consumer unit characteristics: > Housekeeping supplies,Housekeeping supplies,Consumer unit characteristics:,810.0,46.06,1.1,4,Upper_Middle,Housing,71899.0,1.1265803418684543
+2023,70k_to_100k,Consumer unit characteristics: > Housing,Housing,Consumer unit characteristics:,24424.0,467.45,34.0,4,Upper_Middle,Housing,71899.0,33.969874407154485
+2023,70k_to_100k,Consumer unit characteristics: > Income after taxes b/,Income after taxes b/,Consumer unit characteristics:,77472.0,701.68,92.7,4,Upper_Middle,Other,71899.0,107.75115092004062
+2023,70k_to_100k,Consumer unit characteristics: > Income before taxes,Income before taxes,Consumer unit characteristics:,83578.0,680.82,,4,Upper_Middle,Other,71899.0,116.24361952182922
+2023,70k_to_100k,"Consumer unit characteristics: > Interest, dividends, rental income, and other property income","Interest, dividends, rental income, and other property income",Consumer unit characteristics:,1581.0,187.54,1.9,4,Upper_Middle,Other,71899.0,2.198917926535835
+2023,70k_to_100k,Consumer unit characteristics: > Laundry and cleaning products (new UCC Q20231),Laundry and cleaning products (new UCC Q20231),Consumer unit characteristics:,203.0,12.54,0.3,4,Upper_Middle,Other,71899.0,0.2823405054312299
+2023,70k_to_100k,Consumer unit characteristics: > Life and other personal insurance,Life and other personal insurance,Consumer unit characteristics:,471.0,33.34,0.7,4,Upper_Middle,Insurance,71899.0,0.6550856061975827
+2023,70k_to_100k,Consumer unit characteristics: > Maintenance and repairs,Maintenance and repairs,Consumer unit characteristics:,962.0,52.85,1.3,4,Upper_Middle,Transportation,71899.0,1.3379880109598186
+2023,70k_to_100k,"Consumer unit characteristics: > Maintenance, repairs, insurance, and other expenses","Maintenance, repairs, insurance, and other expenses",Consumer unit characteristics:,2428.0,223.54,3.4,4,Upper_Middle,Other,71899.0,3.376959345748898
+2023,70k_to_100k,Consumer unit characteristics: > Major appliances,Major appliances,Consumer unit characteristics:,413.0,40.81,0.6,4,Upper_Middle,Housing,71899.0,0.5744168903600885
+2023,70k_to_100k,"Consumer unit characteristics: > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Consumer unit characteristics:,1172.0,51.75,1.6,4,Upper_Middle,Food_at_Home,71899.0,1.6300643958886771
+2023,70k_to_100k,Consumer unit characteristics: > Medical services,Medical services,Consumer unit characteristics:,1001.0,82.34,1.4,4,Upper_Middle,Medical_Care,71899.0,1.3922307681608923
+2023,70k_to_100k,Consumer unit characteristics: > Medical supplies,Medical supplies,Consumer unit characteristics:,245.0,27.76,0.3,4,Upper_Middle,Medical_Care,71899.0,0.34075578241700166
+2023,70k_to_100k,Consumer unit characteristics: > Men and boys,Men and boys,Consumer unit characteristics:,615.0,86.51,0.9,4,Upper_Middle,Apparel,71899.0,0.8553665558630857
+2023,70k_to_100k,"Consumer unit characteristics: > Men, 16 and over","Men, 16 and over",Consumer unit characteristics:,517.0,87.58,0.7,4,Upper_Middle,Other,71899.0,0.7190642428962851
+2023,70k_to_100k,Consumer unit characteristics: > Miscellaneous,Miscellaneous,Consumer unit characteristics:,1079.0,81.2,1.5,4,Upper_Middle,Other,71899.0,1.5007162825630398
+2023,70k_to_100k,Consumer unit characteristics: > Miscellaneous foods,Miscellaneous foods,Consumer unit characteristics:,1324.0,61.89,1.8,4,Upper_Middle,Food_at_Home,71899.0,1.8414720649800413
+2023,70k_to_100k,Consumer unit characteristics: > Miscellaneous household equipment,Miscellaneous household equipment,Consumer unit characteristics:,1352.0,244.71,1.9,4,Upper_Middle,Housing,71899.0,1.880415582970556
+2023,70k_to_100k,Consumer unit characteristics: > Mortgage interest and charges,Mortgage interest and charges,Consumer unit characteristics:,2846.0,128.52,4.0,4,Upper_Middle,Housing,71899.0,3.9583304357501494
+2023,70k_to_100k,Consumer unit characteristics: > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Consumer unit characteristics:,-2188.0,115.23,,4,Upper_Middle,Other,71899.0,-3.0431577629730597
+2023,70k_to_100k,Consumer unit characteristics: > Natural gas,Natural gas,Consumer unit characteristics:,529.0,25.56,0.7,4,Upper_Middle,Energy,71899.0,0.735754322035077
+2023,70k_to_100k,Consumer unit characteristics: > Nonalcoholic beverages,Nonalcoholic beverages,Consumer unit characteristics:,677.0,35.06,0.9,4,Upper_Middle,Food_at_Home,71899.0,0.9415986314135106
+2023,70k_to_100k,Consumer unit characteristics: > Other apparel products and services,Other apparel products and services,Consumer unit characteristics:,222.0,33.17,0.3,4,Upper_Middle,Apparel,71899.0,0.30876646406765046
+2023,70k_to_100k,Consumer unit characteristics: > Other dairy products,Other dairy products,Consumer unit characteristics:,491.0,27.4,0.7,4,Upper_Middle,Food_at_Home,71899.0,0.682902404762236
+2023,70k_to_100k,"Consumer unit characteristics: > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Consumer unit characteristics:,527.0,124.26,0.7,4,Upper_Middle,Recreation,71899.0,0.7329726421786117
+2023,70k_to_100k,Consumer unit characteristics: > Other food at home,Other food at home,Consumer unit characteristics:,2469.0,106.58,3.4,4,Upper_Middle,Food_at_Home,71899.0,3.4339837828064366
+2023,70k_to_100k,Consumer unit characteristics: > Other household expenses,Other household expenses,Consumer unit characteristics:,1284.0,47.71,1.8,4,Upper_Middle,Other,71899.0,1.7858384678507349
+2023,70k_to_100k,Consumer unit characteristics: > Other household products,Other household products,Consumer unit characteristics:,515.0,42.14,0.7,4,Upper_Middle,Housing,71899.0,0.7162825630398197
+2023,70k_to_100k,Consumer unit characteristics: > Other income,Other income,Consumer unit characteristics:,,c/,c/,4,Upper_Middle,Other,71899.0,
+2023,70k_to_100k,Consumer unit characteristics: > Other lodging,Other lodging,Consumer unit characteristics:,921.0,89.93,1.3,4,Upper_Middle,Housing,71899.0,1.2809635739022796
+2023,70k_to_100k,Consumer unit characteristics: > Other meats,Other meats,Consumer unit characteristics:,149.0,9.74,0.2,4,Upper_Middle,Food_at_Home,71899.0,0.2072351493066663
+2023,70k_to_100k,Consumer unit characteristics: > Other money receipts,Other money receipts,Consumer unit characteristics:,,c/,,4,Upper_Middle,Other,71899.0,
+2023,70k_to_100k,Consumer unit characteristics: > Other taxes,Other taxes,Consumer unit characteristics:,64.0,6.44,0.1,4,Upper_Middle,Other,71899.0,0.08901375540689023
+2023,70k_to_100k,Consumer unit characteristics: > Other vehicle expenses,Other vehicle expenses,Consumer unit characteristics:,3897.0,121.56,5.4,4,Upper_Middle,Transportation,71899.0,5.420103200322675
+2023,70k_to_100k,Consumer unit characteristics: > Other vehicles,Other vehicles,Consumer unit characteristics:,,c/,c/,4,Upper_Middle,Other,71899.0,
+2023,70k_to_100k,Consumer unit characteristics: > Owned dwellings,Owned dwellings,Consumer unit characteristics:,7598.0,344.03,10.6,4,Upper_Middle,Housing,71899.0,10.567601774711749
+2023,70k_to_100k,Consumer unit characteristics: > Pensions and Social Security,Pensions and Social Security,Consumer unit characteristics:,7173.0,162.4,10.0,4,Upper_Middle,Insurance,71899.0,9.976494805212868
+2023,70k_to_100k,Consumer unit characteristics: > Personal care products and services,Personal care products and services,Consumer unit characteristics:,1020.0,72.13,1.4,4,Upper_Middle,Personal_Care,71899.0,1.418656726797313
+2023,70k_to_100k,Consumer unit characteristics: > Personal insurance and pensions,Personal insurance and pensions,Consumer unit characteristics:,7644.0,164.36,10.6,4,Upper_Middle,Insurance,71899.0,10.63158041141045
+2023,70k_to_100k,Consumer unit characteristics: > Personal services,Personal services,Consumer unit characteristics:,485.0,83.25,0.7,4,Upper_Middle,Housing,71899.0,0.6745573651928399
+2023,70k_to_100k,Consumer unit characteristics: > Personal taxes (contains some imputed values) b/,Personal taxes (contains some imputed values) b/,Consumer unit characteristics:,6106.0,186.45,7.3,4,Upper_Middle,Other,71899.0,8.492468601788621
+2023,70k_to_100k,Consumer unit characteristics: > Pets,Pets,Consumer unit characteristics:,794.0,103.21,1.1,4,Upper_Middle,Other,71899.0,1.1043269030167318
+2023,70k_to_100k,"Consumer unit characteristics: > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Consumer unit characteristics:,951.0,103.36,1.3,4,Upper_Middle,Other,71899.0,1.3226887717492595
+2023,70k_to_100k,Consumer unit characteristics: > Pork,Pork,Consumer unit characteristics:,221.0,13.09,0.3,4,Upper_Middle,Food_at_Home,71899.0,0.3073756241394178
+2023,70k_to_100k,Consumer unit characteristics: > Postage and stationery,Postage and stationery,Consumer unit characteristics:,91.0,10.94,0.1,4,Upper_Middle,Housing,71899.0,0.12656643346917204
+2023,70k_to_100k,Consumer unit characteristics: > Poultry,Poultry,Consumer unit characteristics:,217.0,16.57,0.3,4,Upper_Middle,Food_at_Home,71899.0,0.3018122644264872
+2023,70k_to_100k,Consumer unit characteristics: > Processed fruits and vegetables,Processed fruits and vegetables,Consumer unit characteristics:,178.0,15.13,0.2,4,Upper_Middle,Other,71899.0,0.2475695072254134
+2023,70k_to_100k,Consumer unit characteristics: > Property taxes,Property taxes,Consumer unit characteristics:,2324.0,87.83,3.2,4,Upper_Middle,Housing,71899.0,3.232311993212701
+2023,70k_to_100k,Consumer unit characteristics: > Public and other transportation,Public and other transportation,Consumer unit characteristics:,853.0,67.51,1.2,4,Upper_Middle,Transportation,71899.0,1.1863864587824589
+2023,70k_to_100k,"Consumer unit characteristics: > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Consumer unit characteristics:,364.0,50.11,0.4,4,Upper_Middle,Other,71899.0,0.5062657338766882
+2023,70k_to_100k,Consumer unit characteristics: > Reading,Reading,Consumer unit characteristics:,94.0,10.56,0.1,4,Upper_Middle,Recreation,71899.0,0.13073895325387003
+2023,70k_to_100k,Consumer unit characteristics: > Rented dwellings,Rented dwellings,Consumer unit characteristics:,5987.0,246.64,8.3,4,Upper_Middle,Housing,71899.0,8.326958650328933
+2023,70k_to_100k,"Consumer unit characteristics: > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Consumer unit characteristics:,113.0,9.57,0.2,4,Upper_Middle,Other,71899.0,0.15716491189029053
+2023,70k_to_100k,Consumer unit characteristics: > Self-employment income,Self-employment income,Consumer unit characteristics:,3524.0,490.81,4.2,4,Upper_Middle,Other,71899.0,4.901319907091893
+2023,70k_to_100k,Consumer unit characteristics: > Shelter,Shelter,Consumer unit characteristics:,14506.0,381.28,20.2,4,Upper_Middle,Housing,71899.0,20.175523998942964
+2023,70k_to_100k,Consumer unit characteristics: > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Consumer unit characteristics:,115.0,11.19,0.2,4,Upper_Middle,Other,71899.0,0.15994659174675588
+2023,70k_to_100k,"Consumer unit characteristics: > Social Security, private and government retirement","Social Security, private and government retirement",Consumer unit characteristics:,11978.0,671.04,14.3,4,Upper_Middle,Other,71899.0,16.6594806603708
+2023,70k_to_100k,Consumer unit characteristics: > State and local income taxes b/,State and local income taxes b/,Consumer unit characteristics:,1598.0,87.38,1.9,4,Upper_Middle,Other,71899.0,2.22256220531579
+2023,70k_to_100k,Consumer unit characteristics: > Sugar and other sweets,Sugar and other sweets,Consumer unit characteristics:,252.0,14.14,0.4,4,Upper_Middle,Food_at_Home,71899.0,0.35049166191463027
+2023,70k_to_100k,Consumer unit characteristics: > Telephone services,Telephone services,Consumer unit characteristics:,1507.0,38.23,2.1,4,Upper_Middle,Communication,71899.0,2.095995771846618
+2023,70k_to_100k,Consumer unit characteristics: > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Consumer unit characteristics:,432.0,39.39,0.6,4,Upper_Middle,Tobacco,71899.0,0.600842848996509
+2023,70k_to_100k,"Consumer unit characteristics: > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Consumer unit characteristics:,156.0,22.63,0.2,4,Upper_Middle,Other,71899.0,0.21697102880429495
+2023,70k_to_100k,Consumer unit characteristics: > Transportation,Transportation,Consumer unit characteristics:,12634.0,663.83,17.6,4,Upper_Middle,Transportation,71899.0,17.571871653291424
+2023,70k_to_100k,"Consumer unit characteristics: > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Consumer unit characteristics:,605.0,108.39,0.7,4,Upper_Middle,Other,71899.0,0.8414581565807591
+2023,70k_to_100k,"Consumer unit characteristics: > Utilities, fuels, and public services","Utilities, fuels, and public services",Consumer unit characteristics:,4750.0,69.59,6.6,4,Upper_Middle,Energy,71899.0,6.606489659105133
+2023,70k_to_100k,Consumer unit characteristics: > Vehicle finance charges,Vehicle finance charges,Consumer unit characteristics:,377.0,24.27,0.5,4,Upper_Middle,Transportation,71899.0,0.5243466529437127
+2023,70k_to_100k,Consumer unit characteristics: > Vehicle insurance,Vehicle insurance,Consumer unit characteristics:,1926.0,41.82,2.7,4,Upper_Middle,Transportation,71899.0,2.6787577017761026
+2023,70k_to_100k,Consumer unit characteristics: > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Consumer unit characteristics:,4963.0,579.92,6.9,4,Upper_Middle,Transportation,71899.0,6.902738563818691
+2023,70k_to_100k,"Consumer unit characteristics: > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Consumer unit characteristics:,632.0,55.7,0.9,4,Upper_Middle,Transportation,71899.0,0.879010834643041
+2023,70k_to_100k,Consumer unit characteristics: > Wages and salaries,Wages and salaries,Consumer unit characteristics:,65277.0,997.32,78.1,4,Upper_Middle,Other,71899.0,90.78985799524332
+2023,70k_to_100k,Consumer unit characteristics: > Water and other public services,Water and other public services,Consumer unit characteristics:,797.0,20.15,1.1,4,Upper_Middle,Housing,71899.0,1.1084994228014298
+2023,70k_to_100k,Consumer unit characteristics: > Women and girls,Women and girls,Consumer unit characteristics:,745.0,89.88,1.0,4,Upper_Middle,Apparel,71899.0,1.0361757465333314
+2023,70k_to_100k,"Consumer unit characteristics: > Women, 16 and over","Women, 16 and over",Consumer unit characteristics:,671.0,87.0,0.9,4,Upper_Middle,Other,71899.0,0.9332535918441147
+2023,Over_200k,Consumer unit characteristics: > Alcoholic beverages,Alcoholic beverages,Consumer unit characteristics:,1567.0,95.76,0.9,5,Very_High,Alcohol,174993.0,0.8954643900041717
+2023,Over_200k,Consumer unit characteristics: > Apparel and services,Apparel and services,Consumer unit characteristics:,4671.0,360.01,2.7,5,Very_High,Apparel,174993.0,2.6692496271279422
+2023,Over_200k,Consumer unit characteristics: > Audio and visual equipment and services,Audio and visual equipment and services,Consumer unit characteristics:,1662.0,93.01,0.9,5,Very_High,Other,174993.0,0.9497522758053178
+2023,Over_200k,Consumer unit characteristics: > Average annual expenditures,Average annual expenditures,Consumer unit characteristics:,174993.0,3968.96,,5,Very_High,Total,174993.0,100.0
+2023,Over_200k,Consumer unit characteristics: > Bakery products,Bakery products,Consumer unit characteristics:,961.0,47.75,0.5,5,Very_High,Food_at_Home,174993.0,0.5491648237358066
+2023,Over_200k,Consumer unit characteristics: > Beef,Beef,Consumer unit characteristics:,414.0,28.64,0.2,5,Very_High,Food_at_Home,174993.0,0.23658089180710085
+2023,Over_200k,"Consumer unit characteristics: > Boys, 2 to 15","Boys, 2 to 15",Consumer unit characteristics:,,c/,c/,5,Very_High,Other,174993.0,
+2023,Over_200k,"Consumer unit characteristics: > Cars and trucks, new","Cars and trucks, new",Consumer unit characteristics:,9436.0,1145.99,5.4,5,Very_High,Other,174993.0,5.3922156886275445
+2023,Over_200k,"Consumer unit characteristics: > Cars and trucks, used","Cars and trucks, used",Consumer unit characteristics:,4486.0,774.57,2.6,5,Very_High,Other,174993.0,2.563531112673078
+2023,Over_200k,Consumer unit characteristics: > Cash contributions,Cash contributions,Consumer unit characteristics:,6461.0,864.04,3.7,5,Very_High,Other,174993.0,3.692147685907436
+2023,Over_200k,Consumer unit characteristics: > Cellular phone service,Cellular phone service,Consumer unit characteristics:,1769.0,51.8,1.0,5,Very_High,Communication,174993.0,1.0108975787602934
+2023,Over_200k,Consumer unit characteristics: > Cereals and bakery products,Cereals and bakery products,Consumer unit characteristics:,1395.0,58.14,0.8,5,Very_High,Food_at_Home,174993.0,0.7971747441326225
+2023,Over_200k,Consumer unit characteristics: > Cereals and cereal products,Cereals and cereal products,Consumer unit characteristics:,434.0,20.19,0.2,5,Very_High,Food_at_Home,174993.0,0.24800992039681588
+2023,Over_200k,Consumer unit characteristics: > Children under 2,Children under 2,Consumer unit characteristics:,155.0,30.96,0.1,5,Very_High,Apparel,174993.0,0.08857497157029139
+2023,Over_200k,Consumer unit characteristics: > Dairy products,Dairy products,Consumer unit characteristics:,932.0,36.16,0.5,5,Very_High,Food_at_Home,174993.0,0.5325927322807198
+2023,Over_200k,Consumer unit characteristics: > Drugs,Drugs,Consumer unit characteristics:,762.0,51.56,0.4,5,Very_High,Medical_Care,174993.0,0.43544598926814215
+2023,Over_200k,Consumer unit characteristics: > Education,Education,Consumer unit characteristics:,6804.0,699.14,3.9,5,Very_High,Education,174993.0,3.8881555262210488
+2023,Over_200k,Consumer unit characteristics: > Eggs,Eggs,Consumer unit characteristics:,162.0,7.24,0.1,5,Very_High,Food_at_Home,174993.0,0.09257513157669163
+2023,Over_200k,Consumer unit characteristics: > Electricity,Electricity,Consumer unit characteristics:,2430.0,71.84,1.4,5,Very_High,Energy,174993.0,1.3886269736503747
+2023,Over_200k,Consumer unit characteristics: > Entertainment,Entertainment,Consumer unit characteristics:,9526.0,764.04,5.4,5,Very_High,Recreation,174993.0,5.443646317281263
+2023,Over_200k,Consumer unit characteristics: > Estimated market value of owned home,Estimated market value of owned home,Consumer unit characteristics:,697287.0,24962.39,,5,Very_High,Other,174993.0,398.4656529118308
+2023,Over_200k,Consumer unit characteristics: > Estimated monthly rental value of owned home,Estimated monthly rental value of owned home,Consumer unit characteristics:,3127.0,76.77,,5,Very_High,Other,174993.0,1.786928620001943
+2023,Over_200k,Consumer unit characteristics: > Fats and oils,Fats and oils,Consumer unit characteristics:,218.0,12.22,0.1,5,Very_High,Food_at_Home,174993.0,0.1245764116278937
+2023,Over_200k,Consumer unit characteristics: > Federal income taxes b/,Federal income taxes b/,Consumer unit characteristics:,61398.0,4501.11,18.3,5,Very_High,Other,174993.0,35.08597486756614
+2023,Over_200k,Consumer unit characteristics: > Fees and admissions,Fees and admissions,Consumer unit characteristics:,3566.0,562.66,2.0,5,Very_High,Recreation,174993.0,2.037795797546188
+2023,Over_200k,Consumer unit characteristics: > Fish and seafood,Fish and seafood,Consumer unit characteristics:,288.0,26.51,0.2,5,Very_High,Food_at_Home,174993.0,0.16457801169189626
+2023,Over_200k,Consumer unit characteristics: > Floor coverings,Floor coverings,Consumer unit characteristics:,68.0,12.33,d/,5,Very_High,Housing,174993.0,0.03885869720503106
+2023,Over_200k,Consumer unit characteristics: > Food,Food,Consumer unit characteristics:,18525.0,493.89,10.6,5,Very_High,Food,174993.0,10.586137731223534
+2023,Over_200k,Consumer unit characteristics: > Food at home,Food at home,Consumer unit characteristics:,9702.0,291.3,5.5,5,Very_High,Food_at_Home,174993.0,5.544221768870755
+2023,Over_200k,Consumer unit characteristics: > Food away from home,Food away from home,Consumer unit characteristics:,8824.0,299.42,5.0,5,Very_High,Food_Away,174993.0,5.042487413782266
+2023,Over_200k,Consumer unit characteristics: > Food prepared by consumer unit on out of town trips,Food prepared by consumer unit on out of town trips,Consumer unit characteristics:,265.0,22.98,0.2,5,Very_High,Other,174993.0,0.15143462881372396
+2023,Over_200k,Consumer unit characteristics: > Footwear,Footwear,Consumer unit characteristics:,886.0,79.06,0.5,5,Very_High,Apparel,174993.0,0.5063059665243752
+2023,Over_200k,Consumer unit characteristics: > Fresh fruits,Fresh fruits,Consumer unit characteristics:,721.0,34.14,0.4,5,Very_High,Food_at_Home,174993.0,0.41201648065922636
+2023,Over_200k,Consumer unit characteristics: > Fresh milk and cream,Fresh milk and cream,Consumer unit characteristics:,228.0,9.3,0.1,5,Very_High,Food_at_Home,174993.0,0.13029092592275118
+2023,Over_200k,Consumer unit characteristics: > Fresh vegetables,Fresh vegetables,Consumer unit characteristics:,671.0,30.69,0.4,5,Very_High,Food_at_Home,174993.0,0.3834439091849388
+2023,Over_200k,Consumer unit characteristics: > Fruits and vegetables,Fruits and vegetables,Consumer unit characteristics:,1641.0,62.22,0.9,5,Very_High,Food_at_Home,174993.0,0.9377517957861171
+2023,Over_200k,Consumer unit characteristics: > Fuel oil and other fuels,Fuel oil and other fuels,Consumer unit characteristics:,,c/,c/,5,Very_High,Energy,174993.0,
+2023,Over_200k,Consumer unit characteristics: > Furniture,Furniture,Consumer unit characteristics:,1610.0,223.61,0.9,5,Very_High,Housing,174993.0,0.9200368014720588
+2023,Over_200k,Consumer unit characteristics: > Gasoline,Gasoline,Consumer unit characteristics:,3573.0,109.7,2.0,5,Very_High,Energy,174993.0,2.041795957552588
+2023,Over_200k,Consumer unit characteristics: > Gasoline and other fuels,Gasoline and other fuels,Consumer unit characteristics:,4093.0,135.51,2.3,5,Very_High,Other,174993.0,2.3389507008851784
+2023,Over_200k,"Consumer unit characteristics: > Girls, 2 to 15","Girls, 2 to 15",Consumer unit characteristics:,192.0,40.44,0.1,5,Very_High,Other,174993.0,0.10971867446126417
+2023,Over_200k,Consumer unit characteristics: > Health insurance,Health insurance,Consumer unit characteristics:,6792.0,260.66,3.9,5,Very_High,Medical_Care,174993.0,3.8812981090672194
+2023,Over_200k,Consumer unit characteristics: > Healthcare,Healthcare,Consumer unit characteristics:,10711.0,403.33,6.1,5,Very_High,Medical_Care,174993.0,6.1208162612218775
+2023,Over_200k,Consumer unit characteristics: > Household furnishings and equipment,Household furnishings and equipment,Consumer unit characteristics:,5640.0,352.19,3.2,5,Very_High,Housing,174993.0,3.222986062299635
+2023,Over_200k,Consumer unit characteristics: > Household operations,Household operations,Consumer unit characteristics:,4971.0,213.12,2.8,5,Very_High,Housing,174993.0,2.8406850559736676
+2023,Over_200k,Consumer unit characteristics: > Household textiles,Household textiles,Consumer unit characteristics:,,c/,c/,5,Very_High,Other,174993.0,
+2023,Over_200k,Consumer unit characteristics: > Housekeeping supplies,Housekeeping supplies,Consumer unit characteristics:,1351.0,113.74,0.8,5,Very_High,Housing,174993.0,0.7720308812352494
+2023,Over_200k,Consumer unit characteristics: > Housing,Housing,Consumer unit characteristics:,51055.0,1393.07,29.2,5,Very_High,Housing,174993.0,29.17545273239501
+2023,Over_200k,Consumer unit characteristics: > Income after taxes b/,Income after taxes b/,Consumer unit characteristics:,259392.0,7064.8,77.4,5,Very_High,Other,174993.0,148.22992919716788
+2023,Over_200k,Consumer unit characteristics: > Income before taxes,Income before taxes,Consumer unit characteristics:,335248.0,12708.89,,5,Very_High,Other,174993.0,191.577948832239
+2023,Over_200k,"Consumer unit characteristics: > Interest, dividends, rental income, and other property income","Interest, dividends, rental income, and other property income",Consumer unit characteristics:,16849.0,2334.7,5.0,5,Very_High,Other,174993.0,9.628385135405416
+2023,Over_200k,Consumer unit characteristics: > Laundry and cleaning products (new UCC Q20231),Laundry and cleaning products (new UCC Q20231),Consumer unit characteristics:,248.0,26.43,0.1,5,Very_High,Other,174993.0,0.14171995451246622
+2023,Over_200k,Consumer unit characteristics: > Life and other personal insurance,Life and other personal insurance,Consumer unit characteristics:,1496.0,108.83,0.9,5,Very_High,Insurance,174993.0,0.8548913385106833
+2023,Over_200k,Consumer unit characteristics: > Maintenance and repairs,Maintenance and repairs,Consumer unit characteristics:,1764.0,112.14,1.0,5,Very_High,Transportation,174993.0,1.0080403216128644
+2023,Over_200k,"Consumer unit characteristics: > Maintenance, repairs, insurance, and other expenses","Maintenance, repairs, insurance, and other expenses",Consumer unit characteristics:,5893.0,387.3,3.4,5,Very_High,Other,174993.0,3.36756327395953
+2023,Over_200k,Consumer unit characteristics: > Major appliances,Major appliances,Consumer unit characteristics:,752.0,80.96,0.4,5,Very_High,Housing,174993.0,0.4297314749732846
+2023,Over_200k,"Consumer unit characteristics: > Meats, poultry, fish, and eggs","Meats, poultry, fish, and eggs",Consumer unit characteristics:,1689.0,83.53,1.0,5,Very_High,Food_at_Home,174993.0,0.9651814644014332
+2023,Over_200k,Consumer unit characteristics: > Medical services,Medical services,Consumer unit characteristics:,2703.0,205.42,1.5,5,Very_High,Medical_Care,174993.0,1.5446332138999845
+2023,Over_200k,Consumer unit characteristics: > Medical supplies,Medical supplies,Consumer unit characteristics:,454.0,39.44,0.3,5,Very_High,Medical_Care,174993.0,0.25943894898653086
+2023,Over_200k,Consumer unit characteristics: > Men and boys,Men and boys,Consumer unit characteristics:,967.0,137.37,0.6,5,Very_High,Apparel,174993.0,0.5525935323127211
+2023,Over_200k,"Consumer unit characteristics: > Men, 16 and over","Men, 16 and over",Consumer unit characteristics:,801.0,112.49,0.5,5,Very_High,Other,174993.0,0.4577325950180865
+2023,Over_200k,Consumer unit characteristics: > Miscellaneous,Miscellaneous,Consumer unit characteristics:,2375.0,316.47,1.4,5,Very_High,Other,174993.0,1.3571971450286582
+2023,Over_200k,Consumer unit characteristics: > Miscellaneous foods,Miscellaneous foods,Consumer unit characteristics:,2191.0,97.94,1.3,5,Very_High,Food_at_Home,174993.0,1.25205008200328
+2023,Over_200k,Consumer unit characteristics: > Miscellaneous household equipment,Miscellaneous household equipment,Consumer unit characteristics:,2719.0,187.61,1.6,5,Very_High,Housing,174993.0,1.5537764367717566
+2023,Over_200k,Consumer unit characteristics: > Mortgage interest and charges,Mortgage interest and charges,Consumer unit characteristics:,9602.0,348.72,5.5,5,Very_High,Housing,174993.0,5.48707662592218
+2023,Over_200k,Consumer unit characteristics: > Mortgage principal paid on owned property,Mortgage principal paid on owned property,Consumer unit characteristics:,-9366.0,813.74,,5,Very_High,Other,174993.0,-5.352214088563543
+2023,Over_200k,Consumer unit characteristics: > Natural gas,Natural gas,Consumer unit characteristics:,932.0,39.91,0.5,5,Very_High,Energy,174993.0,0.5325927322807198
+2023,Over_200k,Consumer unit characteristics: > Nonalcoholic beverages,Nonalcoholic beverages,Consumer unit characteristics:,976.0,49.02,0.6,5,Very_High,Food_at_Home,174993.0,0.5577365951780928
+2023,Over_200k,Consumer unit characteristics: > Other apparel products and services,Other apparel products and services,Consumer unit characteristics:,693.0,72.19,0.4,5,Very_High,Apparel,174993.0,0.3960158406336254
+2023,Over_200k,Consumer unit characteristics: > Other dairy products,Other dairy products,Consumer unit characteristics:,704.0,32.74,0.4,5,Very_High,Food_at_Home,174993.0,0.40230180635796864
+2023,Over_200k,"Consumer unit characteristics: > Other entertainment supplies, equipment, and services","Other entertainment supplies, equipment, and services",Consumer unit characteristics:,2213.0,402.96,1.3,5,Very_High,Recreation,174993.0,1.2646220134519666
+2023,Over_200k,Consumer unit characteristics: > Other food at home,Other food at home,Consumer unit characteristics:,4044.0,140.97,2.3,5,Very_High,Food_at_Home,174993.0,2.3109495808403766
+2023,Over_200k,Consumer unit characteristics: > Other household expenses,Other household expenses,Consumer unit characteristics:,3172.0,152.05,1.8,5,Very_High,Other,174993.0,1.8126439343288017
+2023,Over_200k,Consumer unit characteristics: > Other household products,Other household products,Consumer unit characteristics:,907.0,97.44,0.5,5,Very_High,Housing,174993.0,0.518306446543576
+2023,Over_200k,Consumer unit characteristics: > Other income,Other income,Consumer unit characteristics:,,c/,c/,5,Very_High,Other,174993.0,
+2023,Over_200k,Consumer unit characteristics: > Other lodging,Other lodging,Consumer unit characteristics:,5774.0,754.44,3.3,5,Very_High,Housing,174993.0,3.2995605538507258
+2023,Over_200k,Consumer unit characteristics: > Other meats,Other meats,Consumer unit characteristics:,219.0,16.43,0.1,5,Very_High,Food_at_Home,174993.0,0.12514786305737943
+2023,Over_200k,Consumer unit characteristics: > Other money receipts,Other money receipts,Consumer unit characteristics:,,c/,,5,Very_High,Other,174993.0,
+2023,Over_200k,Consumer unit characteristics: > Other taxes,Other taxes,Consumer unit characteristics:,183.0,33.3,0.1,5,Very_High,Other,174993.0,0.1045756115958924
+2023,Over_200k,Consumer unit characteristics: > Other vehicle expenses,Other vehicle expenses,Consumer unit characteristics:,6719.0,224.0,3.8,5,Very_High,Transportation,174993.0,3.83958215471476
+2023,Over_200k,Consumer unit characteristics: > Other vehicles,Other vehicles,Consumer unit characteristics:,,c/,c/,5,Very_High,Other,174993.0,
+2023,Over_200k,Consumer unit characteristics: > Owned dwellings,Owned dwellings,Consumer unit characteristics:,22200.0,648.35,12.7,5,Very_High,Housing,174993.0,12.686221734583668
+2023,Over_200k,Consumer unit characteristics: > Pensions and Social Security,Pensions and Social Security,Consumer unit characteristics:,31127.0,616.42,17.8,5,Very_High,Insurance,174993.0,17.787568645602967
+2023,Over_200k,Consumer unit characteristics: > Personal care products and services,Personal care products and services,Consumer unit characteristics:,1905.0,122.26,1.1,5,Very_High,Personal_Care,174993.0,1.0886149731703554
+2023,Over_200k,Consumer unit characteristics: > Personal insurance and pensions,Personal insurance and pensions,Consumer unit characteristics:,32623.0,677.04,18.6,5,Very_High,Insurance,174993.0,18.64245998411365
+2023,Over_200k,Consumer unit characteristics: > Personal services,Personal services,Consumer unit characteristics:,1799.0,167.01,1.0,5,Very_High,Housing,174993.0,1.0280411216448657
+2023,Over_200k,Consumer unit characteristics: > Personal taxes (contains some imputed values) b/,Personal taxes (contains some imputed values) b/,Consumer unit characteristics:,75856.0,6001.49,22.6,5,Very_High,Other,174993.0,43.34801963507112
+2023,Over_200k,Consumer unit characteristics: > Pets,Pets,Consumer unit characteristics:,1625.0,147.39,0.9,5,Very_High,Other,174993.0,0.9286085729143452
+2023,Over_200k,"Consumer unit characteristics: > Pets, toys, hobbies, and playground equipment","Pets, toys, hobbies, and playground equipment",Consumer unit characteristics:,2085.0,152.13,1.2,5,Very_High,Other,174993.0,1.1914762304777904
+2023,Over_200k,Consumer unit characteristics: > Pork,Pork,Consumer unit characteristics:,296.0,29.69,0.2,5,Very_High,Food_at_Home,174993.0,0.16914962312778226
+2023,Over_200k,Consumer unit characteristics: > Postage and stationery,Postage and stationery,Consumer unit characteristics:,197.0,25.8,0.1,5,Very_High,Housing,174993.0,0.11257593160869292
+2023,Over_200k,Consumer unit characteristics: > Poultry,Poultry,Consumer unit characteristics:,311.0,23.38,0.2,5,Very_High,Food_at_Home,174993.0,0.17772139457006852
+2023,Over_200k,Consumer unit characteristics: > Processed fruits and vegetables,Processed fruits and vegetables,Consumer unit characteristics:,249.0,13.07,0.1,5,Very_High,Other,174993.0,0.14229140594195197
+2023,Over_200k,Consumer unit characteristics: > Property taxes,Property taxes,Consumer unit characteristics:,6705.0,219.35,3.8,5,Very_High,Housing,174993.0,3.8315818347019595
+2023,Over_200k,Consumer unit characteristics: > Public and other transportation,Public and other transportation,Consumer unit characteristics:,3407.0,195.17,1.9,5,Very_High,Transportation,174993.0,1.9469350202579534
+2023,Over_200k,"Consumer unit characteristics: > Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)","Public assistance, Supplemental Security Income, Supplementary Nutrition Assistance Program (SNAP)",Consumer unit characteristics:,,c/,c/,5,Very_High,Other,174993.0,
+2023,Over_200k,Consumer unit characteristics: > Reading,Reading,Consumer unit characteristics:,242.0,21.37,0.1,5,Very_High,Recreation,174993.0,0.1382912459355517
+2023,Over_200k,Consumer unit characteristics: > Rented dwellings,Rented dwellings,Consumer unit characteristics:,4392.0,513.93,2.5,5,Very_High,Housing,174993.0,2.5098146783014177
+2023,Over_200k,"Consumer unit characteristics: > Residential phone service, VOIP, and phone cards","Residential phone service, VOIP, and phone cards",Consumer unit characteristics:,157.0,12.94,0.1,5,Very_High,Other,174993.0,0.08971787442926288
+2023,Over_200k,Consumer unit characteristics: > Self-employment income,Self-employment income,Consumer unit characteristics:,41889.0,4616.98,12.5,5,Very_High,Other,174993.0,23.937528929728618
+2023,Over_200k,Consumer unit characteristics: > Shelter,Shelter,Consumer unit characteristics:,32366.0,1080.09,18.5,5,Very_High,Housing,174993.0,18.49559696673581
+2023,Over_200k,Consumer unit characteristics: > Small appliances and miscellaneous housewares,Small appliances and miscellaneous housewares,Consumer unit characteristics:,215.0,37.92,0.1,5,Very_High,Other,174993.0,0.12286205733943642
+2023,Over_200k,"Consumer unit characteristics: > Social Security, private and government retirement","Social Security, private and government retirement",Consumer unit characteristics:,9281.0,1449.54,2.8,5,Very_High,Other,174993.0,5.303640717057253
+2023,Over_200k,Consumer unit characteristics: > State and local income taxes b/,State and local income taxes b/,Consumer unit characteristics:,14275.0,1569.04,4.3,5,Very_High,Other,174993.0,8.157469155909093
+2023,Over_200k,Consumer unit characteristics: > Sugar and other sweets,Sugar and other sweets,Consumer unit characteristics:,395.0,25.27,0.2,5,Very_High,Food_at_Home,174993.0,0.2257233146468716
+2023,Over_200k,Consumer unit characteristics: > Telephone services,Telephone services,Consumer unit characteristics:,1926.0,50.21,1.1,5,Very_High,Communication,174993.0,1.1006154531895562
+2023,Over_200k,Consumer unit characteristics: > Tobacco products and smoking supplies,Tobacco products and smoking supplies,Consumer unit characteristics:,221.0,29.05,0.1,5,Very_High,Tobacco,174993.0,0.12629076591635094
+2023,Over_200k,"Consumer unit characteristics: > Toys, hobbies, and playground equipment","Toys, hobbies, and playground equipment",Consumer unit characteristics:,459.0,76.25,0.3,5,Very_High,Other,174993.0,0.26229620613395965
+2023,Over_200k,Consumer unit characteristics: > Transportation,Transportation,Consumer unit characteristics:,28308.0,1513.29,16.2,5,Very_High,Transportation,174993.0,16.176647065882634
+2023,Over_200k,"Consumer unit characteristics: > Unemployment and workers' compensation, veterans' benefits, and regular contributions for support","Unemployment and workers' compensation, veterans' benefits, and regular contributions for support",Consumer unit characteristics:,544.0,114.0,0.2,5,Very_High,Other,174993.0,0.3108695776402485
+2023,Over_200k,"Consumer unit characteristics: > Utilities, fuels, and public services","Utilities, fuels, and public services",Consumer unit characteristics:,6727.0,151.97,3.8,5,Very_High,Energy,174993.0,3.844153766150646
+2023,Over_200k,Consumer unit characteristics: > Vehicle finance charges,Vehicle finance charges,Consumer unit characteristics:,598.0,47.11,0.3,5,Very_High,Transportation,174993.0,0.34172795483247903
+2023,Over_200k,Consumer unit characteristics: > Vehicle insurance,Vehicle insurance,Consumer unit characteristics:,2682.0,89.86,1.5,5,Very_High,Transportation,174993.0,1.532632733880784
+2023,Over_200k,Consumer unit characteristics: > Vehicle purchases (net outlay),Vehicle purchases (net outlay),Consumer unit characteristics:,14089.0,1461.61,8.1,5,Very_High,Transportation,174993.0,8.051179190024744
+2023,Over_200k,"Consumer unit characteristics: > Vehicle rental, leases, licenses, and other charges","Vehicle rental, leases, licenses, and other charges",Consumer unit characteristics:,1674.0,132.38,1.0,5,Very_High,Transportation,174993.0,0.956609692959147
+2023,Over_200k,Consumer unit characteristics: > Wages and salaries,Wages and salaries,Consumer unit characteristics:,266129.0,10533.08,79.4,5,Very_High,Other,174993.0,152.0797974776134
+2023,Over_200k,Consumer unit characteristics: > Water and other public services,Water and other public services,Consumer unit characteristics:,1235.0,33.38,0.7,5,Very_High,Housing,174993.0,0.7057425154149023
+2023,Over_200k,Consumer unit characteristics: > Women and girls,Women and girls,Consumer unit characteristics:,1971.0,322.31,1.1,5,Very_High,Apparel,174993.0,1.126330767516415
+2023,Over_200k,"Consumer unit characteristics: > Women, 16 and over","Women, 16 and over",Consumer unit characteristics:,1780.0,336.12,1.0,5,Very_High,Other,174993.0,1.0171835444846364
